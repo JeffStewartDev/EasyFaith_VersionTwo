@@ -1,0 +1,26 @@
+﻿
+.verse-card-focus {
+    color: #f90;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.print-only {
+    display: none;
+    visibility: hidden;
+}
+
+@media only print {
+    .hidden-item-on-print {
+        display: none;
+        visibility:hidden;
+    }
+
+    .print-only {
+        display: block;
+        visibility: visible;
+    }
+
+}

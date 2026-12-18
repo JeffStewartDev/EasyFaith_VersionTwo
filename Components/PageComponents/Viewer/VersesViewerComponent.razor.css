@@ -1,0 +1,21 @@
+
+.viewer-scrollspy {
+    margin-top: 0.5rem;
+}
+
+.print-only {
+    display: none;
+    visibility: hidden;
+}
+
+@media only print {
+    .hidden-item-on-print {
+        display: none;
+        visibility: hidden;
+    }
+
+    .print-only {
+        display: block;
+        visibility: visible;
+    }
+}

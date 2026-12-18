@@ -1,0 +1,101 @@
+﻿@inject NavigationManager _navman
+@if ((Verses ?? []).Count() > 0)
+{
+    <div data-bs-spy="scroll"
+         data-bs-smooth-scroll="true"
+         tabindex="0">
+        <div class="container-fluid mx-auto text-start mb-5 my-4 ">
+            <div class="row container mx-auto my-auto  hidden-item-on-print w-75">
+                @if (IsSpeechSupported ?? false)
+                {
+                            
+                    <div class="col col-6 d-flex justify-content-center ">
+                        @if (IsReadingAll)
+                        {
+                            <button class="btn btn-lg btn-warning flex-fill h1 align-middle my-2" @onclick="CancelFileProcessing">
+                                <span class="h2 my-auto">Cancel</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button class="btn btn-lg btn-secondary flex-fill h1 align-middle my-2"
+                                    @onclick="ReadAllVerses">
+                                <span class="h2 my-auto">Read All</span>
+                            </button>
+                        }
+                    </div>
+                }
+                else if (SelectedReligiousTextLanguage != null)
+                {
+                    <div class="col col-6 d-flex justify-content-center ">
+                        <button class="btn btn-secondary btn-sm flex-fill btn-lg align-middle" disabled>
+                            <small class="my-auto">@SelectedReligiousTextLanguage.Name language not currently supported for reading out loud on your machine.</small>
+                        </button>
+                    </div>
+                }
+                <div class="col col-6">
+                    <div class="card my-2">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-evenly">
+                                <h5 class="card-title">Text Size</h5>
+                                <output for="textRange4" id="textRangeValue" aria-hidden="true"></output>
+                            </div>
+                            <input type="Range" class="form-range" min="1" max="6" value="1" step="1" id="textRange4">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            @if (CanPrint ?? false)
+            {
+                <div class="print-only">
+                    <span class="fs-1" style="color:black;">@SelectedToBeReadCollection?.ToString()</span>
+                </div>
+            }
+            else if ((SelectedToBeReadCollection?.SelectedReligiousTextType?.Name ?? string.Empty) == "Zhuan Falun")
+            {
+                <div class="print-only">
+                    <span class="fs-1" style="color:black;">
+                        Please visit <a href="https://www.falundafa.org/">https://www.falundafa.org/</a> to print the <strong>Zhuan Falun</strong>, 2018 English Edition, by Hongzhi Li.
+                    </span>
+                </div>
+            }
+
+            <div class="row justify-content-center">
+                @foreach (var item in Verses ?? [])
+                {
+                    <VerseDetailComponent VerseSize="TextSizeValue"
+                                          SelectedReligiousTextLanguage="SelectedReligiousTextLanguage"
+                                          Verse="item"
+                                          @ref="SelectedDetailItem"
+                                          FocusId="@(GetVerseAnchorString(item))"
+                                          OnSelected="OnSelected"
+                                          OnVerseRead="OnVerseRead"
+                                          OnSpeakingCancelled="OnSpeakingCancelled"
+                                          IsSpeechSupported="@(IsSpeechSupported ?? false)"
+                                          CanPrint="CanPrint" />
+                }
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+    <div id="speechErrorToast"
+         class="toast position-absolute bottom-0 end-0 mb-5 me-5 "
+        role="alert" 
+        aria-live="assertive" 
+        aria-atomic="true">
+        <div class="toast-header bg-primary-subtle">
+            <strong class="me-auto">Easy Faith</strong>
+            <small>Reading</small>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body fs-5  bg-secondary-subtle">
+            @ErrorMessage
+        </div>
+    </div>
+}

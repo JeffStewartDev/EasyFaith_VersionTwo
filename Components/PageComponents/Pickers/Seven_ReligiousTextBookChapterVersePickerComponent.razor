@@ -1,0 +1,126 @@
+﻿@* Verses *@
+@if (SelectedReligiousTextBookChapter != null && IsDisplay)
+{
+    <h1>Seven</h1>
+    <div class="container text-center bg-body-secondary p-5 border border-primary rounded-2">
+        <div class="row">
+            <div class="col-12 m-2">
+                <div>
+                    <div class="container text-center">
+                        @if (!_loadingVerses)
+                        {
+
+                            <div class="row">
+                                <div class="d-grid m-2 p-2 col-12 mx-auto">
+                                    @if (SelectedReligiousTextBookChapterVerses.Count > 0)
+                                    {
+                                        <button class="btn btn-primary fs-1"
+                                                type="button"
+                                                style="border-color: white;"
+                                                disabled="@_loadingVerses"
+                                                @onclick="@(() => DeploySelectedVersesAsync())">
+                                            View selected verses
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <button class="btn btn-secondary fs-1"
+                                                type="button"
+                                                style="border-color: white;"
+                                                disabled="@_loadingVerses"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#viewVerseModal">
+                                            View selected verses
+                                        </button>
+                                    }
+
+                                </div>
+                                <div class="d-grid m-2 p-2 col-md-10 mx-auto">
+                                    <button class="btn btn-success fs-2"
+                                            type="button"
+                                            style="border-color: white;"
+                                            disabled="@_loadingVerses"
+                                            @onclick="@(() => SelectAllVerses())">
+                                        Select all verses
+                                    </button>
+                                </div>
+                                <div class="d-grid m-2 p-2 col-md-2 mx-auto">
+                                    <button class="btn btn-danger fs-2"
+                                            type="button"
+                                            style="border-color: white;"
+                                            disabled="@_loadingVerses"
+                                            @onclick="@(() => ResetSelections())">
+                                        Reset
+                                    </button>
+                                </div>
+                            </div>
+
+                        }
+                        else
+                        {
+                            <div class="row">
+                                <div class="d-grid m-2 p-2 col mx-auto">
+                                    <span class="h1">
+                                        Loading Verse Database
+                                        <span class="spinner-border text-primary h1" role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </span>
+                                    </span>
+                                    <br />
+                                    <span class="h3">
+                                        (The first time will take longer)
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                @for (int i = 0; i < 20; i++)
+                                {
+                                    <div class="d-grid m-2 p-2 col-3 mx-auto">
+                                        <span class="placeholder h1">&nbsp;</span>
+                                    </div>
+                                }
+                            </div>
+                        }
+                        <div class="row">
+                            @foreach (var item in ReligiousTextBookChapterVerses)
+                            {
+                                <ul class="list-group list-unstyled d-grid m-2 p-2 col-sm-12 col-md-5  col-xl-4 col-xxl-3 mx-auto flex-fill ">
+                                    <li>
+                                        <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @((SelectedReligiousTextBookChapterVerses ?? []).Any(x => x.Id == item.Id) ? " active " : "")"
+                                                type="button"
+                                                style="border-color: white;"
+                                                @onclick="@(() => SelectedReligiousTextBookChapterVerseChanged(item))">
+                                            <div>
+                                                <strong class="d-block">@((MarkupString)$"Verse&nbsp;{item.Number}")</strong>
+                                            </div>
+                                        </button>
+                                    </li>
+                                </ul>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="viewVerseModal" tabindex="-1" aria-labelledby="viewVerseModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="viewVerseModalLabel">
+                        View selected verses
+                    </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body h2">
+                    Select at least one verse.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}

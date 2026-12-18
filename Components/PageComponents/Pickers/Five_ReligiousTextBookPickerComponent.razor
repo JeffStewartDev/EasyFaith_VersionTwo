@@ -1,0 +1,27 @@
+﻿@* Books *@
+@if (SelectedReligiousTextLanguage != null && ReligiousTextBooks.Count() > 1 && IsDisplay)
+{
+    <h1>Five</h1>
+    <div class="container text-center  bg-body-secondary p-5 border border-primary rounded-2">
+        <h1>Select book:</h1>
+        <div class=" ">
+            <nav class=" row d-flex">
+                @foreach (var item in ReligiousTextBooks)
+                {
+                    <ul class="list-group list-unstyled m-2 p-2 col-sm-12 col-md-5 col-lg-4 col-xl-3 flex-fill ">
+                        <li>
+                            <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @(SelectedReligiousTextBook?.Id == item.Id ? " active " : "")"
+                                    type="button"
+                                    style="border-color: white;"
+                                    @onclick="@(() => SelectedReligiousTextBookChanged(item))">
+                                <div>
+                                    <strong class="d-block">@item.Name</strong>
+                                </div>
+                            </button>
+                        </li>
+                    </ul>
+                }
+            </nav>
+        </div>
+    </div>
+}

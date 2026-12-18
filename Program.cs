@@ -1,3 +1,4 @@
+using EasyFaith_Bootstrap.Components.Service;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 
@@ -12,6 +13,16 @@ namespace EasyFaith_Bootstrap
             builder.RootComponents.Add<HeadOutlet>("head::after");
 
             builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });
+
+            builder.Services.AddSingleton<ReligiousTextTypeService>();
+            builder.Services.AddSingleton<ReligiousTextCategoryService>();
+            builder.Services.AddSingleton<ReligiousTextVersionService>();
+            builder.Services.AddSingleton<ReligiousTextLanguageService>();
+            builder.Services.AddSingleton<ReligiousTextBookService>();
+            builder.Services.AddSingleton<ReligiousTextBookChapterService>();
+            builder.Services.AddSingleton<ReligiousTextBookChapterVerseService>();
+            builder.Services.AddSingleton<ReligiousTextVersionLanguageBookService>();
+
 
             await builder.Build().RunAsync();
         }

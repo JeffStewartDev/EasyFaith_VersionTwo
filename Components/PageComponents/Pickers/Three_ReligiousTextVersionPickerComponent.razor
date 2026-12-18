@@ -1,0 +1,29 @@
+﻿@* Version *@
+@if (SelectedReligiousTextCategory != null && ReligiousTextVersions.Count() > 1 && IsDisplay)
+{
+    <h1>Three</h1>
+    <div class="container text-center bg-body-secondary p-5 border border-primary rounded-2">
+        <h1>Select version:</h1>
+        <div class=" ">
+            <nav class=" row d-flex">
+                @foreach (var item in ReligiousTextVersions)
+                {
+                    <ul class="list-group list-unstyled m-2 p-2 col-sm-12 col-md-5 col-lg-4 col-xl-3 flex-fill ">
+                        <li>
+                            <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @(SelectedReligiousTextVersion?.Id == item.Id ? " active " : "")"
+                                    type="button"
+                                    style="border-color: white;"
+                                    @onclick="@(() => SelectedReligiousTextVersionChanged(item))">
+                                <div>
+                                    <strong class="d-block">@item.Name</strong>
+                                </div>
+                            </button>
+                        </li>
+                    </ul>
+                }
+            </nav>
+        </div>
+    </div>
+
+}
+        

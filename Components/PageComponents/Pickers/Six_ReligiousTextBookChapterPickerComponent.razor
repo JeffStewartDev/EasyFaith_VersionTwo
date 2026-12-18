@@ -1,0 +1,69 @@
+﻿@* Chapters *@
+@if (SelectedReligiousTextBook != null && SelectedReligiousTextLanguage != null && IsDisplay)
+{
+    <h1>Six</h1>
+    <div class="container text-center bg-body-secondary p-5 border border-primary rounded-2">
+        <h1>Select chapter:</h1>
+        <div class="row ">
+            @if (!_loadingChapters)
+            {
+                
+                <div class=" ">
+                    <nav class=" row d-flex">
+                        @foreach (var item in ReligiousTextBookChapters)
+                        {
+                            <ul class="list-group list-unstyled m-2 p-2 col-sm-12 col-md-5 col-lg-4 col-xl-3 flex-fill ">
+                                <li class="h-100">
+                                    <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg h-100 @(SelectedReligiousTextBookChapter?.Id == item.Id ? " active " : "")"
+                                            type="button"
+                                            style="border-color: white;"
+                                            @onclick="@(() => SelectedReligiousTextBookChapterChanged(item))">
+                                        <div>
+                                            <strong class="d-block">
+                                                @if (item.Name == item.Translation)
+                                                {
+                                                    @item.Name
+                                                }
+                                                else
+                                                {
+                                                    @item.Name
+                                                    @if (!string.IsNullOrWhiteSpace(item.Translation) && item.Translation != item.Name)
+                                                    {
+                                                        <br />@($"({item.Translation})") 
+                                                    }
+                                                }
+
+                                            </strong>
+                                        </div>
+                                    </button>
+                                </li>
+                            </ul>
+                        }
+                    </nav>
+                </div>
+            }
+            else
+            {
+                <div class="row">
+                    <div class="d-grid m-2 p-2 col mx-auto">
+                        <span class="h1">
+                            Loading Chapters
+                            <span class="spinner-border text-primary h1" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="row">
+                    @for (int i = 0; i < 20; i++)
+                    {
+                        <div class="d-grid m-2 p-2 col-3 mx-auto">
+                            <span class="placeholder h1">&nbsp;</span>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+}

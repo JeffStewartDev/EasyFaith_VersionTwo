@@ -1,0 +1,54 @@
+﻿.nav-link {
+    font-size: calc(1.3rem + 0.6vw) !important;
+    text-align: center !important;
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+    cursor: pointer;
+}
+.nav-item {
+    text-align: center !important;
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+}
+
+.fs-1 {
+    font-size: calc(1.375rem + 1.5vw) !important;
+}
+
+.fs-2 {
+    font-size: calc(1.325rem + 0.9vw) !important;
+}
+
+.fs-3 {
+    font-size: calc(1.3rem + 0.6vw) !important;
+}
+
+.fs-4 {
+    font-size: calc(1.275rem + 0.3vw) !important;
+}
+
+.fs-5 {
+    font-size: 1.25rem !important;
+}
+
+.fs-6 {
+    font-size: 1rem !important;
+}
+
+.print-only {
+    display: none;
+    visibility: hidden;
+}
+
+
+@media only print {
+    .hidden-item-on-print {
+        display: none;
+        visibility: hidden;
+    }
+
+    .print-only {
+        display: block;
+        visibility: visible;
+    }
+}

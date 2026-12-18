@@ -1,0 +1,39 @@
+﻿
+<div class="col-9 hidden-item-on-print">
+    <div class="card my-2" id="@FocusId" @ref="DivItem">
+        <div class="card-header d-flex  @(IsReading ? "text-bg-primary " : string.Empty) ">
+            <div @onclick="VerseClicked" class="fs-3 mb-2 my-auto flex-grow-1 @(IsSpeechSupported ? " cursor-pointer " : string.Empty) " aria-disabled="true" aria-hidden="true">
+                <span class="@(IsReading ? "verse-card-focus" : string.Empty)  ">
+                    Verse&nbsp;@Verse.Number
+                </span>
+            </div>
+                @if (IsCopied)
+                {
+                    <div class="btn btn-secondary fs-3 mb-2  " aria-disabled="true" aria-hidden="true">
+                        <span>✅ Copied!</span>
+                    </div>
+                }
+                else
+                {
+                    <div class="btn btn-secondary fs-3 mb-2 " aria-disabled="true" aria-hidden="true" @onclick="CopyVerseToClipboard">
+                        <span>
+                            Copy
+                        </span>
+                    </div>
+                }
+        </div>
+        <div @onclick="VerseClicked" class="card-body @(IsSpeechSupported ? " cursor-pointer " : string.Empty)">
+            <p class="card-text @($"display-{VerseSize} ")">@Verse.Text</p>
+        </div>
+    </div>
+</div>
+
+@if (CanPrint ?? false)
+{
+    <div class="print-only">
+        <span class="@(IsReading ? "verse-card-focus" : string.Empty)  " style="color:black;">
+            Verse&nbsp;@Verse.Number
+        </span>
+        <p class="card-text @($"display-{VerseSize} ")" style="color:black;" >@Verse.Text</p>
+    </div>    
+}
