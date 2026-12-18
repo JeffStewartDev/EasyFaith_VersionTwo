@@ -15,15 +15,21 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         private ReligiousTextLanguageService ReligiousTextLanguageService { get; set; } 
 
         [Inject]
-        private ReligiousTextVersionLanguageBookService ReligiousTextVersionLanguageBookService { get; set; } 
+        private ReligiousTextVersionLanguageBookService ReligiousTextVersionLanguageBookService { get; set; }
+
+        public bool IsSet { get; set; }
+
 
         // Parameters
         public int? ReligiousTextLanguageId { get; set; }
 
-        public bool IsDisplay { get => SelectedReligiousTextLanguage == null; }
+        public bool IsDisplay { get => SelectedToBeReadCollection.SelectedReligiousTextLanguage == null; }
 
         [Parameter]
-        public EventCallback<SelectedToBeReadCollection> OnChanged { get; set; }
+        public EventCallback OnChanged { get; set; }
+
+        [Parameter]
+        public required SelectedToBeReadCollection SelectedToBeReadCollection { get; set; }
 
         // Collections
         public IEnumerable<ReligiousTextLanguage> AllLanguages { get; set; } = [];
@@ -40,10 +46,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         // Selections
 
-        public ReligiousTextVersion? SelectedReligiousTextVersion { get; set; }
+        // public ReligiousTextVersion? SelectedReligiousTextVersion { get; set; }
 
-        public ReligiousTextLanguage? SelectedReligiousTextLanguage { get; set; }
-        public SelectedToBeReadCollection? SelectedToBeReadCollection { get; set; }
+        // public ReligiousTextLanguage? SelectedReligiousTextLanguage { get; set; }
 
 
         protected override async Task OnInitializedAsync()
@@ -54,17 +59,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
 
 
-        protected void CleanReadCollection()
-        {
-            SelectedToBeReadCollection ??= new();
-            SelectedToBeReadCollection.SelectedReligiousTextLanguage = SelectedReligiousTextLanguage;
-            SelectedToBeReadCollection.ReligiousTextBookChapterVerses = [];
-            SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
-            //SelectedToBeReadCollection.SelectedReligiousTextType = null;
-            //SelectedToBeReadCollection.SelectedReligiousTextCategory = null;
-            //SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
-            SelectedToBeReadCollection.SelectedReligiousTextBook = null;
-        }
 
 
 
@@ -77,23 +71,25 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             }
             // START: Religious Text Version Language Book
 
-            if (!ReligiousTextVersionLanguageBooks.Any() && SelectedReligiousTextVersion != null)
+            if (!ReligiousTextVersionLanguageBooks.Any() && SelectedToBeReadCollection.SelectedReligiousTextVersion != null)
             {
                 ReligiousTextVersionLanguageBooks = await ReligiousTextVersionLanguageBookService.GetAsync(
-                    new ReligiousTextVersionLanguageBookFilter() { ReligiousTextVersionId = SelectedReligiousTextVersion?.Id }, Http);
+                    new ReligiousTextVersionLanguageBookFilter() { ReligiousTextVersionId = SelectedToBeReadCollection.SelectedReligiousTextVersion?.Id }, Http);
             }
 
-            if (ReligiousTextLanguageId != null && SelectedReligiousTextLanguage == null)
+            if (ReligiousTextLanguageId != null && SelectedToBeReadCollection.SelectedReligiousTextLanguage == null)
             {
-                SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault(x => x.Id == ReligiousTextLanguageId);
+                SelectedToBeReadCollection.SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault(x => x.Id == ReligiousTextLanguageId);
             }
 
 
-            if (SelectedReligiousTextLanguage == null && VersionLanguages.Count() == 1)
+            if (SelectedToBeReadCollection.SelectedReligiousTextLanguage == null && VersionLanguages.Count() == 1)
             {
-                SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault();
-                CleanReadCollection();
-                await OnChanged.InvokeAsync(SelectedToBeReadCollection);
+                SelectedToBeReadCollection.SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault();
+                // CleanReadCollection();
+                IsSet = SelectedToBeReadCollection.SelectedReligiousTextLanguage != null;
+                StateHasChanged();
+                await OnChanged.InvokeAsync();
             }
             // END: Religious Text Version Language Book
 
@@ -104,34 +100,37 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         {
             AllLanguages = [];
             ReligiousTextVersionLanguageBooks = [];
-            SelectedReligiousTextVersion = null;
-            SelectedReligiousTextLanguage = null;
+            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
+            SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
             ReligiousTextLanguageId = null;
+            IsSet = false;
+            StateHasChanged();
         }
 
 
         public async Task SelectedReligiousTextLanguageChanged(ReligiousTextLanguage? item)
         {
-            SelectedReligiousTextLanguage = item;
-            CleanReadCollection();
-            await OnChanged.InvokeAsync(SelectedToBeReadCollection);
+            SelectedToBeReadCollection.SelectedReligiousTextLanguage = item;
+            // CleanReadCollection();
+            IsSet = SelectedToBeReadCollection.SelectedReligiousTextLanguage != null;
+            StateHasChanged();
+            await OnChanged.InvokeAsync();
         }
 
-        internal async Task Load(SelectedToBeReadCollection selectedVersion)
+        internal async Task Load()
         {
-            SelectedToBeReadCollection = selectedVersion;
             Reset();
-            SelectedReligiousTextVersion = selectedVersion.SelectedReligiousTextVersion;
             await Refresh();
+            StateHasChanged();
         }
 
         public bool GetIsBreadcrumb() { return (
-                SelectedReligiousTextVersion != null && 
+                SelectedToBeReadCollection.SelectedReligiousTextVersion != null && 
                 VersionLanguages.Count() > 1 && 
                 !IsDisplay 
                 ); }
 
-        public string? GetBreadcrumbString() { return GetIsBreadcrumb() ? SelectedReligiousTextLanguage!.Name : null; }
+        public string? GetBreadcrumbString() { return GetIsBreadcrumb() ? SelectedToBeReadCollection.SelectedReligiousTextLanguage!.Name : null; }
 
     }
 }

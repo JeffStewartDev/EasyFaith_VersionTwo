@@ -10,23 +10,26 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
     {
         [Inject]
         public IJSRuntime? JS { get; set; } = default;
-        public ReligiousTextType? SelectedType { get; set; }
-        public ReligiousTextCategory? SelectedCategory { get; set; }
-        public ReligiousTextVersion? SelectedVersion { get; set; }
-        public ReligiousTextLanguage? SelectedLanguage { get; set; }
-        public ReligiousTextBook? SelectedBook { get; set; }
-        public ReligiousTextBookChapter? SelectedChapter { get; set; }
+
+        public bool IsSet { get; set; }
+
+        //public ReligiousTextType? SelectedType { get; set; }
+        //public ReligiousTextCategory? SelectedCategory { get; set; }
+        //public ReligiousTextVersion? SelectedVersion { get; set; }
+        //public ReligiousTextLanguage? SelectedLanguage { get; set; }
+        //public ReligiousTextBook? SelectedBook { get; set; }
+        //public ReligiousTextBookChapter? SelectedChapter { get; set; }
         public VersesViewerComponent? ViewerComponent { get; set; }
-        public IEnumerable<ReligiousTextBookChapterVerse>? SelectedVerses { get; set; }
+        //public IEnumerable<ReligiousTextBookChapterVerse>? SelectedVerses { get; set; }
 
 
         protected One_ReligiousTextTypePickerComponent OneComponent = new();
-        protected Two_ReligiousTextCategoryPickerComponent TwoComponent = new();
-        protected Three_ReligiousTextVersionPickerComponent ThreeComponent = new();
-        protected Four_ReligiousTextLanguagePickerComponent FourComponent = new();
-        protected Five_ReligiousTextBookPickerComponent FiveComponent = new();
-        protected Six_ReligiousTextBookChapterPickerComponent SixComponent = new();
-        protected Seven_ReligiousTextBookChapterVersePickerComponent SevenComponent = new();
+        protected Two_ReligiousTextCategoryPickerComponent TwoComponent;
+        protected Three_ReligiousTextVersionPickerComponent ThreeComponent;
+        protected Four_ReligiousTextLanguagePickerComponent FourComponent;
+        protected Five_ReligiousTextBookPickerComponent FiveComponent;
+        protected Six_ReligiousTextBookChapterPickerComponent SixComponent;
+        protected Seven_ReligiousTextBookChapterVersePickerComponent SevenComponent;
 
         private string pageTitle = "Home";
         private bool isGameVisible;
@@ -69,98 +72,104 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             }
         }
 
-        protected async Task One_Type_Changed(SelectedToBeReadCollection item)
+        protected async Task One_Type_Changed()
         {
-            SelectedCategory = null;
-            SelectedVersion = null;
-            SelectedLanguage = null;
-            SelectedBook = null;
-            SelectedChapter = null;
-            TwoComponent.Reset();
-            ThreeComponent.Reset();
-            FourComponent.Reset();
-            FiveComponent.Reset();
-            SixComponent.Reset();
-            SevenComponent.ResetAsync();
-            SelectedType = item.SelectedReligiousTextType;
-            await TwoComponent.Load(item);
+            //SelectedCategory = null;
+            //SelectedVersion = null;
+            //SelectedLanguage = null;
+            //SelectedBook = null;
+            //SelectedChapter = null;
+            //TwoComponent.Reset();
+            //ThreeComponent.Reset();
+            //FourComponent.Reset();
+            //FiveComponent.Reset();
+            //SixComponent.Reset();
+            //SevenComponent.ResetAsync();
+            //SelectedType = item.SelectedReligiousTextType;
+            await TwoComponent.Load();
             StateHasChanged();
         }
 
-        protected async Task Two_Category_Changed(SelectedToBeReadCollection item)
+        protected async Task Two_Category_Changed()
         {
-            SelectedVersion = null;
-            SelectedLanguage = null;
-            SelectedBook = null;
-            SelectedChapter = null;
-            ThreeComponent.Reset();
-            FourComponent.Reset();
-            FiveComponent.Reset();
-            SixComponent.Reset();
-            SevenComponent.ResetAsync();
-            SelectedCategory = item.SelectedReligiousTextCategory;
-            await ThreeComponent.Load(item);
+            //SelectedVersion = null;
+            //SelectedLanguage = null;
+            //SelectedBook = null;
+            //SelectedChapter = null;
+            //ThreeComponent.Reset();
+            //FourComponent.Reset();
+            //FiveComponent.Reset();
+            //SixComponent.Reset();
+            //SevenComponent.ResetAsync();
+            //SelectedCategory = item.SelectedReligiousTextCategory;
+            await ThreeComponent.Load();
+            StateHasChanged();
         }
 
-        protected async Task Three_Version_Changed(SelectedToBeReadCollection item)
+        protected async Task Three_Version_Changed()
         {
-            SelectedLanguage = null;
-            SelectedBook = null;
-            SelectedChapter = null;
-            FourComponent.Reset();
-            FiveComponent.Reset();
-            SixComponent.Reset();
-            SevenComponent.ResetAsync();
-            SelectedVersion = item.SelectedReligiousTextVersion;
-            await FourComponent.Load(item);
+            //SelectedLanguage = null;
+            //SelectedBook = null;
+            //SelectedChapter = null;
+            //FourComponent.Reset();
+            //FiveComponent.Reset();
+            //SixComponent.Reset();
+            //SevenComponent.ResetAsync();
+            //SelectedVersion = item.SelectedReligiousTextVersion;
+            await FourComponent.Load();
+            StateHasChanged();
         }
 
-        protected async Task Four_Language_Changed(SelectedToBeReadCollection item)
+        protected async Task Four_Language_Changed()
         {
-            SelectedBook = null;
-            SelectedChapter = null;
-            FiveComponent.Reset();
-            SixComponent.Reset();
-            SevenComponent.ResetAsync();
-            SelectedLanguage = item.SelectedReligiousTextLanguage;
-            SevenComponent.SelectedReligiousTextLanguage = item.SelectedReligiousTextLanguage;
+            //SelectedBook = null;
+            //SelectedChapter = null;
+            //FiveComponent.Reset();
+            //SixComponent.Reset();
+            //SevenComponent.ResetAsync();
+            //SelectedLanguage = item.SelectedReligiousTextLanguage;
+            // SevenComponent.SelectedToBeReadCollection.SelectedReligiousTextLanguage = item.SelectedReligiousTextLanguage;
 
-            if (SelectedVersion != null)
-                await FiveComponent.Load(item);
+            if (OneComponent.SelectedToBeReadCollection.SelectedReligiousTextVersion != null)
+                await FiveComponent.Load();
         }
 
-        protected async Task Five_Book_Changed(SelectedToBeReadCollection item)
+        protected async Task Five_Book_Changed()
         {
-            SelectedChapter = null;
-            SixComponent.Reset();
-            SevenComponent.ResetAsync();
-            SelectedBook = item.SelectedReligiousTextBook;
-            if (SelectedVersion != null && SelectedLanguage != null)
-                await SixComponent.Load(item);
+            // SelectedChapter = null;
+            // SixComponent.Reset();
+            // SevenComponent.ResetAsync();
+            // SelectedBook = item.SelectedReligiousTextBook;
+            if (OneComponent.SelectedToBeReadCollection.SelectedReligiousTextVersion != null 
+                && OneComponent.SelectedToBeReadCollection.SelectedReligiousTextLanguage != null)
+                 await SixComponent.Load();
+            StateHasChanged();
         }
 
-        protected async Task Six_Chapter_Changed(SelectedToBeReadCollection item)
+        protected async Task Six_Chapter_Changed()
         {
-            SevenComponent.ResetAsync();
-            SelectedChapter = item.SelectedReligiousTextBookChapter;
-            await SevenComponent.Load(item);
+            // SevenComponent.ResetAsync();
+            // SelectedChapter = item.SelectedReligiousTextBookChapter;
+            await SevenComponent.Load();
+            StateHasChanged();
         }
 
-        protected async Task Seven_Verse_Changed(SelectedToBeReadCollection item)
+        protected async Task Seven_Verse_Changed()
         {
             try
             {
-                SelectedVerses = item.ReligiousTextBookChapterVerses;
+                //SelectedVerses = item.SelectedReligiousTextBookChapterVerses;
                 if (ViewerComponent != null)
                 {
                     ViewerComponent.IsDotNetHelperSet = false;
-                    await ViewerComponent.DisplayVerses(item);
+                    await ViewerComponent.DisplayVerses();
                 }
             }
             catch (Exception)
             {
 
             }
+            StateHasChanged();
         }
 
         protected string GetNavComponentActiveCss(int index)

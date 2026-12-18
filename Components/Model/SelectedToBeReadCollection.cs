@@ -6,7 +6,7 @@ namespace EasyFaith_Bootstrap.Components.Model
     public class SelectedToBeReadCollection
     {
         public ReligiousTextLanguage? SelectedReligiousTextLanguage { get; set; }
-        public IEnumerable<ReligiousTextBookChapterVerse> ReligiousTextBookChapterVerses { get; set; } = [];
+        public List<ReligiousTextBookChapterVerse> SelectedReligiousTextBookChapterVerses { get; set; } = [];
         public ReligiousTextBookChapter? SelectedReligiousTextBookChapter { get; set; }
         public ReligiousTextType? SelectedReligiousTextType { get; set; }
         public ReligiousTextCategory? SelectedReligiousTextCategory { get; set; }

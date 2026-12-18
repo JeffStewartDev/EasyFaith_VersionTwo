@@ -1,5 +1,6 @@
 ﻿@* Category *@
-@if (SelectedReligiousTextType != null && ReligiousTextCategories.Count() > 1 && IsDisplay)
+@SelectedToBeReadCollection.ToString()
+@if ( IsDisplay)
 {
     <h1>Two</h1>
     
@@ -12,7 +13,7 @@
                     {
                         <ul class="list-group list-unstyled m-2 p-2 col-sm-12 col-md-5 col-lg-4 col-xl-3 flex-fill ">
                             <li>
-                                <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @(SelectedReligiousTextCategory?.Id == item.Id ? " active " : "")"
+                                <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @(SelectedToBeReadCollection.SelectedReligiousTextCategory?.Id == item.Id ? " active " : "")"
                                         type="button"
                                         style="border-color: white;"
                                         @onclick="@(() => SelectedReligiousTextCategoryChanged(item))">

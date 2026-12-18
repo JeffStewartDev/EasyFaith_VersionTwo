@@ -1,5 +1,6 @@
 ﻿@* Verses *@
-@if (SelectedReligiousTextBookChapter != null && IsDisplay)
+@SelectedToBeReadCollection.ToString()
+@if (SelectedToBeReadCollection.SelectedReligiousTextBookChapter != null && IsDisplay)
 {
     <h1>Seven</h1>
     <div class="container text-center bg-body-secondary p-5 border border-primary rounded-2">
@@ -12,7 +13,7 @@
 
                             <div class="row">
                                 <div class="d-grid m-2 p-2 col-12 mx-auto">
-                                    @if (SelectedReligiousTextBookChapterVerses.Count > 0)
+                                    @if (SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses.Count > 0)
                                     {
                                         <button class="btn btn-primary fs-1"
                                                 type="button"
@@ -87,7 +88,7 @@
                             {
                                 <ul class="list-group list-unstyled d-grid m-2 p-2 col-sm-12 col-md-5  col-xl-4 col-xxl-3 mx-auto flex-fill ">
                                     <li>
-                                        <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @((SelectedReligiousTextBookChapterVerses ?? []).Any(x => x.Id == item.Id) ? " active " : "")"
+                                        <button class="btn btn-hover fs-1 list-group-item list-group-item-action p-3 rounded-3 shadow-lg @((SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses ?? []).Any(x => x.Id == item.Id) ? " active " : "")"
                                                 type="button"
                                                 style="border-color: white;"
                                                 @onclick="@(() => SelectedReligiousTextBookChapterVerseChanged(item))">

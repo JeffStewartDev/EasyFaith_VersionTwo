@@ -75,9 +75,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         }
 
 
-        public async Task DisplayVerses(SelectedToBeReadCollection? item)
+        public async Task DisplayVerses()
         {
-            SelectedToBeReadCollection = item;
+            // SelectedToBeReadCollection = item;
             if (CurrentlyReadDetailItem != null && (await CurrentlyReadDetailItem.GetIsSpeaking()))
             {
                 await CurrentlyReadDetailItem.CancelSpeaking();
@@ -85,7 +85,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             DetailItems = [];
             TempDetailItems = [];
             IsSpeechSupported = await GetIsLanguageSupported();
-            Verses = SelectedToBeReadCollection?.ReligiousTextBookChapterVerses.OrderBy(x => x.Number).ToList() ?? [];
+            Verses = SelectedToBeReadCollection?.SelectedReligiousTextBookChapterVerses.OrderBy(x => x.Number).ToList() ?? [];
             CanPrint = (SelectedToBeReadCollection?.SelectedReligiousTextType?.Name ?? string.Empty) != "Zhuan Falun";
             StateHasChanged();
             if ((!IsDotNetHelperSet) && Verses.Any())

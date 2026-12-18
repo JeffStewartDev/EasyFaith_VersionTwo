@@ -1,6 +1,6 @@
 ﻿<PageTitle>@pageTitle</PageTitle>
 
-@if (OneComponent.GetIsBreadcrumb())
+@if (OneComponent.IsSet)
 {
     <nav class="navbar navbar-expand-lg  bg-body-tertiary">
         <div class="container-fluid  my-auto">
@@ -20,13 +20,13 @@
             
             <div class="collapse navbar-collapse hidden-item-on-print" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
-                        <li class="nav-item me-4 pe-4 my-auto">
-                            <a class="nav-link @GetNavComponentActiveCss(1) "
-                               @onclick="@(() => OneComponent.SelectedReligiousTextTypeChanged(null))">
-                                @OneComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
-                    @if (TwoComponent.GetIsBreadcrumb())
+                    <li class="nav-item me-4 pe-4 my-auto">
+                        <a class="nav-link @GetNavComponentActiveCss(1) "
+                           @onclick="@(() => OneComponent.SelectedReligiousTextTypeChanged(null))">
+                            @OneComponent.GetBreadcrumbString()
+                        </a>
+                    </li>
+                    @if (TwoComponent.IsSet)
                     {
                         <li class="nav-item me-4 pe-4 my-auto">
                             <a class="nav-link @GetNavComponentActiveCss(2) "
@@ -34,51 +34,51 @@
                                 @TwoComponent.GetBreadcrumbString()
                             </a>
                         </li>
-                    }
-                    @if (ThreeComponent.GetIsBreadcrumb())
-                    {
-                        <li class="nav-item me-4 pe-4 my-auto">
-                            <a class="nav-link @GetNavComponentActiveCss(3) "
-                               @onclick="@(() => ThreeComponent.SelectedReligiousTextVersionChanged(null))">
-                                @ThreeComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
-                    }
-                    @if (FourComponent.GetIsBreadcrumb())
-                    {
-                        <li class="nav-item me-4 pe-4 my-auto ">
-                            <a class="nav-link @GetNavComponentActiveCss(4) "
-                               @onclick="@(() => FourComponent.SelectedReligiousTextLanguageChanged(null))">
-                                @FourComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
-                    }
-                    @if (FiveComponent.GetIsBreadcrumb())
-                    {
-                        <li class="nav-item me-4 pe-4 my-auto ">
-                            <a class="nav-link @GetNavComponentActiveCss(5) "
-                               @onclick="@(() => FiveComponent.SelectedReligiousTextBookChanged(null))">
-                                @FiveComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
-                    }
-                    @if (SixComponent.GetIsBreadcrumb())
-                    {
-                        <li class="nav-item me-4 pe-4 my-auto ">
-                            <a class="nav-link @GetNavComponentActiveCss(6) "
-                               @onclick="@(() => SixComponent.SelectedReligiousTextBookChapterChanged(null))">
-                                @SixComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
-                    }
-                    @if (SevenComponent.GetIsBreadcrumb())
-                    {
-                        <li class="nav-item me-4 pe-4 my-auto ">
-                            <a class="nav-link @GetNavComponentActiveCss(7) "
-                               @onclick="@(() => SevenComponent.SelectedReligiousTextBookChapterVerseChanged(null))">
-                                @SevenComponent.GetBreadcrumbString()
-                            </a>
-                        </li>
+                        @if (ThreeComponent.IsSet)
+                        {
+                            <li class="nav-item me-4 pe-4 my-auto">
+                                <a class="nav-link @GetNavComponentActiveCss(3) "
+                                   @onclick="@(() => ThreeComponent.SelectedReligiousTextVersionChanged(null))">
+                                    @ThreeComponent.GetBreadcrumbString()
+                                </a>
+                            </li>
+                            @if (FourComponent.IsSet)
+                            {
+                                <li class="nav-item me-4 pe-4 my-auto ">
+                                    <a class="nav-link @GetNavComponentActiveCss(4) "
+                                       @onclick="@(() => FourComponent.SelectedReligiousTextLanguageChanged(null))">
+                                        @FourComponent.GetBreadcrumbString()
+                                    </a>
+                                </li>
+                                @if (FiveComponent.IsSet)
+                                {
+                                    <li class="nav-item me-4 pe-4 my-auto ">
+                                        <a class="nav-link @GetNavComponentActiveCss(5) "
+                                           @onclick="@(() => FiveComponent.SelectedReligiousTextBookChanged(null))">
+                                            @FiveComponent.GetBreadcrumbString()
+                                        </a>
+                                    </li>
+                                    @if (SixComponent.IsSet)
+                                    {
+                                        <li class="nav-item me-4 pe-4 my-auto ">
+                                            <a class="nav-link @GetNavComponentActiveCss(6) "
+                                               @onclick="@(() => SixComponent.SelectedReligiousTextBookChapterChanged(null))">
+                                                @SixComponent.GetBreadcrumbString()
+                                            </a>
+                                        </li>
+                                        @if (SevenComponent.IsSet)
+                                        {
+                                            <li class="nav-item me-4 pe-4 my-auto ">
+                                                <a class="nav-link @GetNavComponentActiveCss(7) "
+                                                   @onclick="@(() => SevenComponent.SelectedReligiousTextBookChapterVerseChanged(null))">
+                                                    @SevenComponent.GetBreadcrumbString()
+                                                </a>
+                                            </li>
+                                        }
+                                    }
+                                }
+                            }
+                        }
                     }
                 </ul>
             </div>
@@ -107,12 +107,30 @@ else
 
 <div class=" align-items-center mx-auto  m-5 ">
     <One_ReligiousTextTypePickerComponent @ref="OneComponent" OnChanged="One_Type_Changed" />
-    <Two_ReligiousTextCategoryPickerComponent @ref="TwoComponent" OnChanged="Two_Category_Changed" />
-    <Three_ReligiousTextVersionPickerComponent @ref="ThreeComponent" OnChanged="Three_Version_Changed" />
-    <Four_ReligiousTextLanguagePickerComponent @ref="FourComponent" OnChanged="Four_Language_Changed" />
-    <Five_ReligiousTextBookPickerComponent @ref="FiveComponent" OnChanged="Five_Book_Changed" />
-    <Six_ReligiousTextBookChapterPickerComponent @ref="SixComponent" OnChanged="Six_Chapter_Changed" />
-    <Seven_ReligiousTextBookChapterVersePickerComponent @ref="SevenComponent" OnChanged="Seven_Verse_Changed" />
+    @if (OneComponent.IsSet)
+    {
+        <Two_ReligiousTextCategoryPickerComponent @ref="TwoComponent" OnChanged="Two_Category_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+        @if (TwoComponent.IsSet)
+        {
+            <Three_ReligiousTextVersionPickerComponent @ref="ThreeComponent" OnChanged="Three_Version_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+            @if (ThreeComponent.IsSet)
+            {
+                <Four_ReligiousTextLanguagePickerComponent @ref="FourComponent" OnChanged="Four_Language_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+                @if (FourComponent.IsSet)
+                {
+                    <Five_ReligiousTextBookPickerComponent @ref="FiveComponent" OnChanged="Five_Book_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+                    @if (FiveComponent.IsSet)
+                    {
+                        <Six_ReligiousTextBookChapterPickerComponent @ref="SixComponent" OnChanged="Six_Chapter_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+                        @if (SixComponent.IsSet)
+                        {
+                            <Seven_ReligiousTextBookChapterVersePickerComponent @ref="SevenComponent" OnChanged="Seven_Verse_Changed" SelectedToBeReadCollection="OneComponent.SelectedToBeReadCollection" />
+                        }
+                    }
+                }
+            }
+        }
+    }
 </div>
 
 
@@ -207,7 +225,7 @@ else
                         @if (isGameVisible || JS == null)
                         {
                             <iframe src="/llj/index.html" class="h-100 w-100 figure">
-                            </iframe>                                                    
+                            </iframe>
                         }
                     </div>
                     <figcaption class="figure-caption text-center">

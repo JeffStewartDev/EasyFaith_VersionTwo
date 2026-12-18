@@ -9,24 +9,27 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
     {
         [Inject]
         protected HttpClient Http { get; set; }
+
         // Services
         [Inject]
         private ReligiousTextTypeService ReligiousTextTypeService { get; set; }
 
         // Parameters
-        public int? ReligiousTextTypeId { get; set; }
+        //public int? ReligiousTextTypeId { get; set; }
 
         [Parameter]
-        public EventCallback<SelectedToBeReadCollection> OnChanged { get; set; }
+        public EventCallback OnChanged { get; set; }
 
-        public bool IsDisplay { get => SelectedReligiousTextType == null; }
+        public bool IsSet { get; set; }
+
+        public bool IsDisplay { get => SelectedToBeReadCollection?.SelectedReligiousTextType == null; }
 
         // Collections
         public IEnumerable<ReligiousTextType> ReligiousTextTypes { get; set; } = [];
 
         // Selections
-        public ReligiousTextType? SelectedReligiousTextType { get; set; }
-        public SelectedToBeReadCollection? SelectedToBeReadCollection { get; set; }
+        //public ReligiousTextType? SelectedReligiousTextType { get; set; }
+        public SelectedToBeReadCollection SelectedToBeReadCollection { get; set; } = new();
 
 
 
@@ -38,36 +41,37 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         }
 
-        protected async void CleanReadCollection()
-        {
-            await Refresh();
-            SelectedToBeReadCollection ??= new();
-            SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
-            SelectedToBeReadCollection.ReligiousTextBookChapterVerses = [];
-            SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
-            SelectedToBeReadCollection.SelectedReligiousTextType = SelectedReligiousTextType;
-            SelectedToBeReadCollection.SelectedReligiousTextCategory = null;
-            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
-            SelectedToBeReadCollection.SelectedReligiousTextBook = null;
-        }
+        //protected async void CleanReadCollection()
+        //{
+        //    await Refresh();
+        //    //SelectedToBeReadCollection ??= new();
+        //    //SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
+        //    //SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
+        //    //SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
+        //    ////SelectedToBeReadCollection.SelectedReligiousTextType = SelectedReligiousTextType;
+        //    //SelectedToBeReadCollection.SelectedReligiousTextCategory = null;
+        //    //SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
+        //    //SelectedToBeReadCollection.SelectedReligiousTextBook = null;
+        //}
 
 
         public async Task Refresh()
         {
+            SelectedToBeReadCollection = new();
             // START: Religious Text Types
             if (!ReligiousTextTypes.Any())
             {
                 ReligiousTextTypes = await ReligiousTextTypeService.GetAsync(new ReligiousTextTypeFilter() { }, Http);
             }
 
-            if (SelectedReligiousTextType == null && ReligiousTextTypeId != null)
-            {
-                SelectedReligiousTextType = ReligiousTextTypes.FirstOrDefault(x => x.Id == ReligiousTextTypeId);
-            }
+            //if (SelectedToBeReadCollection.SelectedReligiousTextType == null && ReligiousTextTypeId != null)
+            //{
+            //    SelectedToBeReadCollection.SelectedReligiousTextType = ReligiousTextTypes.FirstOrDefault(x => x.Id == ReligiousTextTypeId);
+            //}
 
-            if (SelectedReligiousTextType == null && ReligiousTextTypes.Count() == 1)
+            if (SelectedToBeReadCollection.SelectedReligiousTextType == null && ReligiousTextTypes.Count() == 1)
             {
-                SelectedReligiousTextType = ReligiousTextTypes.FirstOrDefault();
+                SelectedToBeReadCollection.SelectedReligiousTextType = ReligiousTextTypes.FirstOrDefault();
             }
             // END: Religious Text Types
         }
@@ -75,21 +79,36 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public void Reset()
         {
             ReligiousTextTypes = [];
-            ReligiousTextTypeId = null;
-            SelectedReligiousTextType = null;
+            //ReligiousTextTypeId = null;
+            SelectedToBeReadCollection.SelectedReligiousTextType = null;
+            IsSet = false;
+            StateHasChanged();
         }
 
 
         public async Task SelectedReligiousTextTypeChanged(ReligiousTextType? item)
         {
-            SelectedReligiousTextType = item;
-            CleanReadCollection();
-            await OnChanged.InvokeAsync(SelectedToBeReadCollection);
+            SelectedToBeReadCollection.SelectedReligiousTextType = item;
+            await Refresh();
+            //// CleanReadCollection();
+            IsSet = SelectedToBeReadCollection.SelectedReligiousTextType != null;
+            StateHasChanged();
+            if (IsSet)
+            {
+                try
+                {
+                    await OnChanged.InvokeAsync();
+                }
+                finally
+                {
+                    StateHasChanged();
+                }
+            }
         }
 
         public bool GetIsBreadcrumb() { return !IsDisplay; }
 
-        public string? GetBreadcrumbString() { return GetIsBreadcrumb() ? SelectedReligiousTextType!.Name : null; }
+        public string? GetBreadcrumbString() { return GetIsBreadcrumb() ? SelectedToBeReadCollection.SelectedReligiousTextType!.Name : null; }
 
     }
 }
