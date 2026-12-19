@@ -18,6 +18,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         [Parameter]
         public bool IsSpeechSupported { get; set; }
 
+        [Parameter]
+        public string? FaithTextString { get; set; }
+
         public ElementReference DivItem { get; set; }
 
         [Parameter]
@@ -53,8 +56,16 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             {
                 if (JS != null)
                 {
-                    await JS.InvokeVoidAsync("addToVoiceCollection", $"{FocusId}", $"{SelectedReligiousTextLanguage?.Code}", Verse.Text);
+                    try
+                    {
+                        await JS.InvokeVoidAsync("addToVoiceCollection", $"{FocusId}", $"{SelectedReligiousTextLanguage?.Code}", Verse.Text);
 
+
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"Error: [{ex.Message}]");
+                    }
                     await SetDotNetHelper();
                 }
             }
@@ -65,7 +76,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             if (JS != null)
             {
                 dotNetHelper = DotNetObjectReference.Create(this);
-                await JS.InvokeVoidAsync("setDotNetHelperVerseDetailComponent", dotNetHelper);
+                try
+                {
+                    await JS.InvokeVoidAsync("setDotNetHelperVerseDetailComponent", dotNetHelper);
+
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
         }
 
@@ -75,8 +94,16 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             {
                 try
                 {
-                    string textToCopy = $"Verse {Verse.Number}: {Verse.Text}";
-                    await JS.InvokeVoidAsync("copyTextToClipboard", textToCopy);
+                    string textToCopy = $"{FaithTextString} Verse {Verse.Number}: {Verse.Text}";
+                    try
+                    {
+                        await JS.InvokeVoidAsync("copyTextToClipboard", textToCopy);
+
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"Error: [{ex.Message}]");
+                    }
                     IsCopied = true;
                     StateHasChanged();
                     await Task.Delay(1500);
@@ -91,7 +118,20 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
 
         public async Task VerseClicked()
         {
-            if (!IsSpeechSupported) { return; }
+            if (!IsSpeechSupported) {
+                IsReading = false;
+                return; 
+            }
+
+
+            if (await GetIsSpeaking())
+            {
+                await CancelSpeaking();
+                IsReading = false;
+                return;
+            }
+
+
             await OnSelected.InvokeAsync(this);
         }
 
@@ -102,7 +142,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             {
                 await SetIsReading(true);
                 await SetDotNetHelper();
-                await JS.InvokeVoidAsync("speakVerse", $"{FocusId}");
+                try
+                {
+                    await JS.InvokeVoidAsync("speakVerse", $"{FocusId}");
+
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
         }
 
@@ -112,7 +160,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             if (JS != null)
             {
                 await SetIsReading(false);
-                await JS.InvokeVoidAsync("cancelSpeaking");
+                try
+                {
+                    await JS.InvokeVoidAsync("cancelSpeaking");
+
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
                 await OnSpeakingCancelled.InvokeAsync(this);
             }
         }
@@ -123,7 +179,14 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         {
             if (JS != null)
             {
-                return await JS.InvokeAsync<bool>("getIsSpeaking");
+                try
+                {
+                    return await JS.InvokeAsync<bool>("getIsSpeaking");
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
             return false;
         }
@@ -136,7 +199,14 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         {
             if (JS != null && SelectedReligiousTextLanguage != null)
             {
-                return await JS.InvokeAsync<bool>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
+                try
+                {
+                    return await JS.InvokeAsync<bool>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
             return false;
         }

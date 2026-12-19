@@ -74,7 +74,8 @@
                                           OnVerseRead="OnVerseRead"
                                           OnSpeakingCancelled="OnSpeakingCancelled"
                                           IsSpeechSupported="@(IsSpeechSupported ?? false)"
-                                          CanPrint="CanPrint" />
+                                          CanPrint="CanPrint"
+                                          FaithTextString="@SelectedToBeReadCollection?.ToString()"/>
                 }
             </div>
 

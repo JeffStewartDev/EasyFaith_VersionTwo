@@ -44,12 +44,14 @@ function getIsLanguageSupported(lang) {
 }
 class SpeechVoiceItem {
     constructor(voiceValue) {
-        this.Default = voiceValue.default;
-        this.Lang = voiceValue.lang;
-        this.IsLocalService = voiceValue.localService;
-        this.Name = voiceValue.name;
-        this.VoiceUri = voiceValue.voiceURI;
-        this.VoiceItem = voiceValue;
+        if (voiceValue) {
+            this.Default = voiceValue.default;
+            this.Lang = voiceValue.lang;
+            this.IsLocalService = voiceValue.localService;
+            this.Name = voiceValue.name;
+            this.VoiceUri = voiceValue.voiceURI;
+            this.VoiceItem = voiceValue;
+        }
     }
 }
 

@@ -8,6 +8,10 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
     {
         [Inject]
         public IJSRuntime? JS { get; set; } = default;
+
+        [Parameter]
+        public required SelectedToBeReadCollection? SelectedToBeReadCollection { get; set; }
+
         private List<VerseDetailComponent> DetailItems = [];
         private List<VerseDetailComponent> TempDetailItems = [];
         private VerseDetailComponent? CurrentlyReadDetailItem;
@@ -26,7 +30,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         }
 
         public ReligiousTextLanguage? SelectedReligiousTextLanguage { get => SelectedToBeReadCollection?.SelectedReligiousTextLanguage; }
-        public SelectedToBeReadCollection? SelectedToBeReadCollection { get; set; }
         private DotNetObjectReference<VersesViewerComponent>? dotNetHelperVersesViewer;
         public bool? IsSpeechSupported { get; set; }
 
@@ -60,7 +63,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             if (JS != null)
             {
                 dotNetHelperVersesViewer = DotNetObjectReference.Create(this);
-                await JS.InvokeVoidAsync("setDotNetHelperVerseViewerComponent", dotNetHelperVersesViewer, RangeValue);
+                try
+                {
+                    await JS.InvokeVoidAsync("setDotNetHelperVerseViewerComponent", dotNetHelperVersesViewer, RangeValue);
+
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
         }
 
@@ -68,8 +79,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         {
             if (JS != null && SelectedReligiousTextLanguage != null)
             {
-                SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
-                return SelectedSpeechVoiceItem != null;
+                try
+                {
+                    SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
+                    return !string.IsNullOrWhiteSpace(SelectedSpeechVoiceItem?.Lang);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
             }
             return false;
         }
@@ -82,8 +100,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             {
                 await CurrentlyReadDetailItem.CancelSpeaking();
             }
-            DetailItems = [];
-            TempDetailItems = [];
+            ResetVerseList();
             IsSpeechSupported = await GetIsLanguageSupported();
             Verses = SelectedToBeReadCollection?.SelectedReligiousTextBookChapterVerses.OrderBy(x => x.Number).ToList() ?? [];
             CanPrint = (SelectedToBeReadCollection?.SelectedReligiousTextType?.Name ?? string.Empty) != "Zhuan Falun";
@@ -93,6 +110,14 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 await SetDotNetHelper();
                 IsDotNetHelperSet = true;
             }
+        }
+
+        public async void ResetVerseList()
+        {
+            DetailItems = [];
+            TempDetailItems = [];
+            Verses = [];
+            await CancelFileProcessing();
         }
 
         private async Task ReadAllVerses()
@@ -167,24 +192,32 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 IsReadingAll = false;
                 if (SelectedSpeechVoiceItem?.IsLocalService != null && !SelectedSpeechVoiceItem.IsLocalService.Value)
                 {
-                    ErrorMessage = SelectedSpeechVoiceItem == null 
+                    ErrorMessage = SelectedSpeechVoiceItem == null
                         ? DefaultErrorMessage
                         : $"Speech failed. Selected voice [{SelectedSpeechVoiceItem.Name}] is only available online. Are you online?";
                     if (JS != null)
                     {
-                        await JS.InvokeVoidAsync("performToast");
+                        try
+                        {
+                            await JS.InvokeVoidAsync("performToast");
+
+                        }
+                        catch (Exception ex)
+                        {
+                            Console.WriteLine($"Error: [{ex.Message}]");
+                        }
                     }
                 }
             }
             else
-            if (TempDetailItems.Count > 0)
-            {
-                await SpeakNextVerse();
-            }
-            else
-            {
-                IsReadingAll = false;
-            }
+                if (TempDetailItems.Count > 0)
+                {
+                    await SpeakNextVerse();
+                }
+                else
+                {
+                    IsReadingAll = false;
+                }
 
         }
 

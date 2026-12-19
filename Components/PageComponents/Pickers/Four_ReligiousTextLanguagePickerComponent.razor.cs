@@ -18,6 +18,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         private ReligiousTextVersionLanguageBookService ReligiousTextVersionLanguageBookService { get; set; }
 
         public bool IsSet { get; set; }
+        public bool IsAutoSet { get; set; }
 
 
         // Parameters
@@ -88,6 +89,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 SelectedToBeReadCollection.SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault();
                 // CleanReadCollection();
                 IsSet = SelectedToBeReadCollection.SelectedReligiousTextLanguage != null;
+                IsAutoSet = true;
                 StateHasChanged();
                 await OnChanged.InvokeAsync();
             }
@@ -96,14 +98,18 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         }
 
 
-        public void Reset()
+        public async void Reset()
         {
             AllLanguages = [];
             ReligiousTextVersionLanguageBooks = [];
-            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
             SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBook = null;
+            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
             ReligiousTextLanguageId = null;
             IsSet = false;
+            await Refresh();
             StateHasChanged();
         }
 
@@ -120,7 +126,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         internal async Task Load()
         {
             Reset();
-            await Refresh();
             StateHasChanged();
         }
 

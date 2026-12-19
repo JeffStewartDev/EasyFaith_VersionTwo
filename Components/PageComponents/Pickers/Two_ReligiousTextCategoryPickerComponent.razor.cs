@@ -15,6 +15,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         private ReligiousTextCategoryService ReligiousTextCategoryService { get; set; }
 
         public bool IsSet { get; set; }
+        public bool IsAutoSet { get; set; }
 
 
         // Parameters
@@ -73,6 +74,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 SelectedToBeReadCollection.SelectedReligiousTextCategory = ReligiousTextCategories.FirstOrDefault();
                 // CleanReadCollection();
                 IsSet = SelectedToBeReadCollection.SelectedReligiousTextCategory != null;
+                IsAutoSet = true;
                 StateHasChanged();
                 await OnChanged.InvokeAsync();
             }
@@ -80,13 +82,19 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         }
 
 
-        public void Reset()
+        public async void Reset()
         {
             ReligiousTextCategories = [];
             // SelectedReligiousTextType = null;
             SelectedToBeReadCollection.SelectedReligiousTextCategory = null;
+            SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBook = null;
+            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
             //ReligiousTextCategoryId = null;
             IsSet = false;
+            await Refresh();
             StateHasChanged();
         }
 
@@ -103,7 +111,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         {
             Reset();
             //SelectedReligiousTextType = selectedType.SelectedReligiousTextType;
-            await Refresh();
             StateHasChanged();
         }
 

@@ -7,6 +7,8 @@
                     Verse&nbsp;@Verse.Number
                 </span>
             </div>
+            @if (!(FaithTextString ?? string.Empty).Contains("Zhuan Falun"))
+            {
                 @if (IsCopied)
                 {
                     <div class="btn btn-secondary fs-3 mb-2  " aria-disabled="true" aria-hidden="true">
@@ -21,6 +23,8 @@
                         </span>
                     </div>
                 }
+                            
+            }
         </div>
         <div @onclick="VerseClicked" class="card-body @(IsSpeechSupported ? " cursor-pointer " : string.Empty)">
             <p class="card-text @($"display-{VerseSize} ")">@Verse.Text</p>
@@ -34,6 +38,6 @@
         <span class="@(IsReading ? "verse-card-focus" : string.Empty)  " style="color:black;">
             Verse&nbsp;@Verse.Number
         </span>
-        <p class="card-text @($"display-{VerseSize} ")" style="color:black;" >@Verse.Text</p>
-    </div>    
+        <p class="card-text @($"display-{VerseSize} ")" style="color:black;">@Verse.Text</p>
+    </div>
 }

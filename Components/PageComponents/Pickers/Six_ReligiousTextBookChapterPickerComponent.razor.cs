@@ -33,7 +33,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public bool IsDisplay { get => SelectedToBeReadCollection.SelectedReligiousTextBookChapter == null; }
 
         // Collections
-        public IEnumerable<ReligiousTextBook> ReligiousTextBooks { get; set; } = [];
         public IEnumerable<ReligiousTextBookChapter> ReligiousTextBookChapters { get; set; } = [];
         public IEnumerable<ReligiousTextVersionLanguageBook> ReligiousTextVersionLanguageBooks { get; set; } = [];
 
@@ -114,16 +113,15 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         }
 
 
-        public void Reset()
+        public async void Reset()
         {
-            ReligiousTextBooks = [];
             ReligiousTextBookChapters = [];
             ReligiousTextVersionLanguageBooks = [];
             SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
-            SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
-            SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
+            SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
             ReligiousTextChapterId = null;
             IsSet = false;
+            await Refresh();
             StateHasChanged();
         }
 
@@ -140,7 +138,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         internal async Task Load()
         {
             Reset();
-            await Refresh();
             StateHasChanged();
         }
 

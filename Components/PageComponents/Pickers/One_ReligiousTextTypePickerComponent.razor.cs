@@ -57,7 +57,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         public async Task Refresh()
         {
-            SelectedToBeReadCollection = new();
             // START: Religious Text Types
             if (!ReligiousTextTypes.Any())
             {
@@ -76,12 +75,13 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             // END: Religious Text Types
         }
 
-        public void Reset()
+        public async void Reset()
         {
             ReligiousTextTypes = [];
+            SelectedToBeReadCollection = new();
             //ReligiousTextTypeId = null;
-            SelectedToBeReadCollection.SelectedReligiousTextType = null;
             IsSet = false;
+            await Refresh();
             StateHasChanged();
         }
 
@@ -89,10 +89,8 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public async Task SelectedReligiousTextTypeChanged(ReligiousTextType? item)
         {
             SelectedToBeReadCollection.SelectedReligiousTextType = item;
-            await Refresh();
             //// CleanReadCollection();
             IsSet = SelectedToBeReadCollection.SelectedReligiousTextType != null;
-            StateHasChanged();
             if (IsSet)
             {
                 try
@@ -103,6 +101,10 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 {
                     StateHasChanged();
                 }
+            }
+            else
+            {
+                Reset();
             }
         }
 
