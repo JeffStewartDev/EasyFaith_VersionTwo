@@ -66,7 +66,7 @@ namespace EasyFaith_Bootstrap.Components.Model
 
 
 
-            return (string.IsNullOrWhiteSpace(sb.ToString()) ? base.ToString() : sb.ToString()) ?? string.Empty;
+            return (string.IsNullOrWhiteSpace(sb.ToString()) ? string.Empty : sb.ToString()) ?? string.Empty;
         }
     }
 }

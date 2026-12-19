@@ -12,7 +12,7 @@
     },
     "https": {
       "commandName": "Project",
-      "commandLineArgs": "ms edge --remote-debugging-port=9222 \r\n--user-data-dir=\"C:\\Users\\forsn\\AppData\\Local\\Temp\\blazor-edge-debug\" \r\n--no-first-run https://localhost:5001/\r\n\r\n",
+      "commandLineArgs": "",
       "launchBrowser": true,
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"

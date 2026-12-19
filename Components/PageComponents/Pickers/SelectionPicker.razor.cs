@@ -31,7 +31,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         protected Six_ReligiousTextBookChapterPickerComponent? SixComponent;
         protected Seven_ReligiousTextBookChapterVersePickerComponent? SevenComponent;
 
-        private string pageTitle = "Home";
+        private string pageTitle { get => $"Easy Faith {(string.IsNullOrWhiteSpace(OneComponent.SelectedToBeReadCollection.ToString()) ? string.Empty : $"[{OneComponent.SelectedToBeReadCollection}]")}"; } 
         private bool isGameVisible;
 
         private DotNetObjectReference<SelectionPicker>? dotNetHelper;
