@@ -11,13 +11,13 @@
             {
                 @if (IsCopied)
                 {
-                    <div class="btn btn-secondary fs-3 mb-2  " aria-disabled="true" aria-hidden="true">
+                    <div class="btn btn-secondary fs-3 mb-2 btn-copy " aria-disabled="true" aria-hidden="true">
                         <span>✅ Copied!</span>
                     </div>
                 }
                 else
                 {
-                    <div class="btn btn-secondary fs-3 mb-2 " aria-disabled="true" aria-hidden="true" @onclick="CopyVerseToClipboard">
+                    <div class="btn btn-secondary fs-3 mb-2 btn-copy " aria-disabled="true" aria-hidden="true" @onclick="CopyVerseToClipboard">
                         <span>
                             Copy
                         </span>

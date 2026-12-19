@@ -15,12 +15,16 @@
 @media only print {
     .hidden-item-on-print {
         display: none;
-        visibility:hidden;
+        visibility: hidden;
     }
 
     .print-only {
         display: block;
         visibility: visible;
     }
-
 }
+
+.btn-copy:hover {
+    color: #f90;
+}
+
