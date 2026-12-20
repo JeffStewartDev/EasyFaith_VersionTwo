@@ -9,54 +9,45 @@ namespace EasyFaith_Bootstrap.Components.Service
 {
     public class ReligiousTextBookChapterVerseService
     {
-        public IEnumerable<ReligiousTextBookChapterVerse> Context { get; set; } = [];
-
-        protected async Task LoadContext(HttpClient Http)
+        protected async Task<IEnumerable<ReligiousTextBookChapterVerse>> GetContext(ReligiousTextBookChapterVerseFilter filter, HttpClient Http)
         {
+            return await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapterVerse>>($"assets/data/db-export/Export_RTBCId_{filter.RtbcId}.json") ?? [];
+        }
+
+        public async Task<IEnumerable<ReligiousTextBookChapterVerse>> GetAsync(ReligiousTextBookChapterVerseFilter filter, HttpClient Http)
+        {
+            IEnumerable<ReligiousTextBookChapterVerse> _result = [];
+
             try
             {
-            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapterVerse>>("assets/data/IEnumerable_ReligiousTextBookChapterVerse.json") ?? [];
+                _result = await GetContext(filter, Http);
+
+
+                if (filter.Id != null)
+                {
+                    _result = _result.Where(x => x.Id == filter.Id);
+                }
+
+                if (filter.Ids != null)
+                {
+                    _result = _result.Where(x => filter.Ids.Contains(x.Id));
+                }
+
+                if (filter.Number != null)
+                {
+                    _result = _result.Where(x => x.Number == filter.Number);
+                }
+
+                if (filter.RtbcId != null)
+                {
+                    _result = _result.Where(x => x.RtbcId == filter.RtbcId);
+                }
 
             }
             catch (Exception ex)
             {
                 Console.WriteLine($"Error Loading JSON: {ex.Message}");
             }
-
-        }
-
-        public async Task<IEnumerable<ReligiousTextBookChapterVerse>> GetAsync(ReligiousTextBookChapterVerseFilter filter, HttpClient Http)
-        {
-
-            if (!Context.Any())
-            {
-                await LoadContext(Http);
-            }
-            IEnumerable<ReligiousTextBookChapterVerse> _result = Context;
-
-
-            if (filter.Id != null)
-            {
-                _result = _result.Where(x => x.Id == filter.Id);
-            }
-
-            if (filter.Ids != null)
-            {
-                _result = _result.Where(x => filter.Ids.Contains(x.Id));
-            }
-
-            if (filter.Number != null)
-            {
-                _result = _result.Where(x => x.Number == filter.Number);
-            }
-
-            if (filter.RtbcId != null)
-            {
-                _result = _result.Where(x => x.RtbcId == filter.RtbcId);
-            }
-
-
-
 
             return _result;
         }

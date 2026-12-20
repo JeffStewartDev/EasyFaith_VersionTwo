@@ -1,0 +1,326 @@
+[
+  {
+    "Id": 56043,
+    "Number": 1,
+    "text": "The Lord spoke to Moses in the tent of meeting in the Desert of Sinai on the first day of the second month of the second year after the Israelites came out of Egypt. He said:",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56044,
+    "Number": 2,
+    "text": "“Take a census of the whole Israelite community by their clans and families, listing every man by name, one by one.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56045,
+    "Number": 3,
+    "text": "You and Aaron are to count according to their divisions all the men in Israel who are twenty years old or more and able to serve in the army.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56046,
+    "Number": 4,
+    "text": "One man from each tribe, each of them the head of his family, is to help you.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56047,
+    "Number": 5,
+    "text": "These are the names of the men who are to assist you: from Reuben, Elizur son of Shedeur;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56048,
+    "Number": 6,
+    "text": "from Simeon, Shelumiel son of Zurishaddai;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56049,
+    "Number": 7,
+    "text": "from Judah, Nahshon son of Amminadab;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56050,
+    "Number": 8,
+    "text": "from Issachar, Nethanel son of Zuar;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56051,
+    "Number": 9,
+    "text": "from Zebulun, Eliab son of Helon;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56052,
+    "Number": 10,
+    "text": "from the sons of Joseph: from Ephraim, Elishama son of Ammihud; from Manasseh, Gamaliel son of Pedahzur;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56053,
+    "Number": 11,
+    "text": "from Benjamin, Abidan son of Gideoni;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56054,
+    "Number": 12,
+    "text": "from Dan, Ahiezer son of Ammishaddai;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56055,
+    "Number": 13,
+    "text": "from Asher, Pagiel son of Okran;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56056,
+    "Number": 14,
+    "text": "from Gad, Eliasaph son of Deuel;",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56057,
+    "Number": 15,
+    "text": "from Naphtali, Ahira son of Enan.”",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56058,
+    "Number": 16,
+    "text": "These were the men appointed from the community, the leaders of their ancestral tribes. They were the heads of the clans of Israel.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56059,
+    "Number": 17,
+    "text": "Moses and Aaron took these men whose names had been specified,",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56060,
+    "Number": 18,
+    "text": "and they called the whole community together on the first day of the second month. The people registered their ancestry by their clans and families, and the men twenty years old or more were listed by name, one by one,",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56061,
+    "Number": 19,
+    "text": "as the Lord commanded Moses. And so he counted them in the Desert of Sinai:",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56062,
+    "Number": 20,
+    "text": "From the descendants of Reuben the firstborn son of Israel: All the men twenty years old or more who were able to serve in the army were listed by name, one by one, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56063,
+    "Number": 21,
+    "text": "The number from the tribe of Reuben was 46,500.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56064,
+    "Number": 22,
+    "text": "From the descendants of Simeon: All the men twenty years old or more who were able to serve in the army were counted and listed by name, one by one, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56065,
+    "Number": 23,
+    "text": "The number from the tribe of Simeon was 59,300.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56066,
+    "Number": 24,
+    "text": "From the descendants of Gad: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56067,
+    "Number": 25,
+    "text": "The number from the tribe of Gad was 45,650.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56068,
+    "Number": 26,
+    "text": "From the descendants of Judah: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56069,
+    "Number": 27,
+    "text": "The number from the tribe of Judah was 74,600.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56070,
+    "Number": 28,
+    "text": "From the descendants of Issachar: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56071,
+    "Number": 29,
+    "text": "The number from the tribe of Issachar was 54,400.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56072,
+    "Number": 30,
+    "text": "From the descendants of Zebulun: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56073,
+    "Number": 31,
+    "text": "The number from the tribe of Zebulun was 57,400.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56074,
+    "Number": 32,
+    "text": "From the sons of Joseph: From the descendants of Ephraim: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56075,
+    "Number": 33,
+    "text": "The number from the tribe of Ephraim was 40,500.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56076,
+    "Number": 34,
+    "text": "From the descendants of Manasseh: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56077,
+    "Number": 35,
+    "text": "The number from the tribe of Manasseh was 32,200.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56078,
+    "Number": 36,
+    "text": "From the descendants of Benjamin: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56079,
+    "Number": 37,
+    "text": "The number from the tribe of Benjamin was 35,400.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56080,
+    "Number": 38,
+    "text": "From the descendants of Dan: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56081,
+    "Number": 39,
+    "text": "The number from the tribe of Dan was 62,700.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56082,
+    "Number": 40,
+    "text": "From the descendants of Asher: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56083,
+    "Number": 41,
+    "text": "The number from the tribe of Asher was 41,500.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56084,
+    "Number": 42,
+    "text": "From the descendants of Naphtali: All the men twenty years old or more who were able to serve in the army were listed by name, according to the records of their clans and families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56085,
+    "Number": 43,
+    "text": "The number from the tribe of Naphtali was 53,400.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56086,
+    "Number": 44,
+    "text": "These were the men counted by Moses and Aaron and the twelve leaders of Israel, each one representing his family.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56087,
+    "Number": 45,
+    "text": "All the Israelites twenty years old or more who were able to serve in Israel`s army were counted according to their families.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56088,
+    "Number": 46,
+    "text": "The total number was 603,550.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56089,
+    "Number": 47,
+    "text": "The ancestral tribe of the Levites, however, was not counted along with the others.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56090,
+    "Number": 48,
+    "text": "The Lord had said to Moses:",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56091,
+    "Number": 49,
+    "text": "“You must not count the tribe of Levi or include them in the census of the other Israelites.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56092,
+    "Number": 50,
+    "text": "Instead, appoint the Levites to be in charge of the tabernacle of the covenant law—over all its furnishings and everything belonging to it. They are to carry the tabernacle and all its furnishings; they are to take care of it and encamp around it.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56093,
+    "Number": 51,
+    "text": "Whenever the tabernacle is to move, the Levites are to take it down, and whenever the tabernacle is to be set up, the Levites shall do it. Anyone else who approaches it is to be put to death.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56094,
+    "Number": 52,
+    "text": "The Israelites are to set up their tents by divisions, each of them in their own camp under their standard.",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56095,
+    "Number": 53,
+    "text": "The Levites, however, are to set up their tents around the tabernacle of the covenant law so that my wrath will not fall on the Israelite community. The Levites are to be responsible for the care of the tabernacle of the covenant law.”",
+    "RTBC_Id": 2086
+  },
+  {
+    "Id": 56096,
+    "Number": 54,
+    "text": "The Israelites did all this just as the Lord commanded Moses.",
+    "RTBC_Id": 2086
+  }
+]

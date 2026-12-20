@@ -1,0 +1,284 @@
+[
+  {
+    "Id": 51923,
+    "Number": 1,
+    "text": "The Lord said to Moses and Aaron,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51924,
+    "Number": 2,
+    "text": "“Say to the Israelites: ‘Of all the animals that live on land, these are the ones you may eat:",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51925,
+    "Number": 3,
+    "text": "You may eat any animal that has a divided hoof and that chews the cud.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51926,
+    "Number": 4,
+    "text": "“‘There are some that only chew the cud or only have a divided hoof, but you must not eat them. The camel, though it chews the cud, does not have a divided hoof; it is ceremonially unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51927,
+    "Number": 5,
+    "text": "The hyrax, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51928,
+    "Number": 6,
+    "text": "The rabbit, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51929,
+    "Number": 7,
+    "text": "And the pig, though it has a divided hoof, does not chew the cud; it is unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51930,
+    "Number": 8,
+    "text": "You must not eat their meat or touch their carcasses; they are unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51931,
+    "Number": 9,
+    "text": "“‘Of all the creatures living in the water of the seas and the streams you may eat any that have fins and scales.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51932,
+    "Number": 10,
+    "text": "But all creatures in the seas or streams that do not have fins and scales—whether among all the swarming things or among all the other living creatures in the water—you are to regard as unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51933,
+    "Number": 11,
+    "text": "And since you are to regard them as unclean, you must not eat their meat; you must regard their carcasses as unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51934,
+    "Number": 12,
+    "text": "Anything living in the water that does not have fins and scales is to be regarded as unclean by you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51935,
+    "Number": 13,
+    "text": "“‘These are the birds you are to regard as unclean and not eat because they are unclean: the eagle, the vulture, the black vulture,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51936,
+    "Number": 14,
+    "text": "the red kite, any kind of black kite,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51937,
+    "Number": 15,
+    "text": "any kind of raven,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51938,
+    "Number": 16,
+    "text": "the horned owl, the screech owl, the gull, any kind of hawk,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51939,
+    "Number": 17,
+    "text": "the little owl, the cormorant, the great owl,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51940,
+    "Number": 18,
+    "text": "the white owl, the desert owl, the osprey,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51941,
+    "Number": 19,
+    "text": "the stork, any kind of heron, the hoopoe and the bat.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51942,
+    "Number": 20,
+    "text": "“‘All flying insects that walk on all fours are to be regarded as unclean by you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51943,
+    "Number": 21,
+    "text": "There are, however, some flying insects that walk on all fours that you may eat: those that have jointed legs for hopping on the ground.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51944,
+    "Number": 22,
+    "text": "Of these you may eat any kind of locust, katydid, cricket or grasshopper.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51945,
+    "Number": 23,
+    "text": "But all other flying insects that have four legs you are to regard as unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51946,
+    "Number": 24,
+    "text": "“‘You will make yourselves unclean by these; whoever touches their carcasses will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51947,
+    "Number": 25,
+    "text": "Whoever picks up one of their carcasses must wash their clothes, and they will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51948,
+    "Number": 26,
+    "text": "“‘Every animal that does not have a divided hoof or that does not chew the cud is unclean for you; whoever touches the carcass of any of them will be unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51949,
+    "Number": 27,
+    "text": "Of all the animals that walk on all fours, those that walk on their paws are unclean for you; whoever touches their carcasses will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51950,
+    "Number": 28,
+    "text": "Anyone who picks up their carcasses must wash their clothes, and they will be unclean till evening. These animals are unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51951,
+    "Number": 29,
+    "text": "“‘Of the animals that move along the ground, these are unclean for you: the weasel, the rat, any kind of great lizard,",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51952,
+    "Number": 30,
+    "text": "the gecko, the monitor lizard, the wall lizard, the skink and the chameleon.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51953,
+    "Number": 31,
+    "text": "Of all those that move along the ground, these are unclean for you. Whoever touches them when they are dead will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51954,
+    "Number": 32,
+    "text": "When one of them dies and falls on something, that article, whatever its use, will be unclean, whether it is made of wood, cloth, hide or sackcloth. Put it in water; it will be unclean till evening, and then it will be clean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51955,
+    "Number": 33,
+    "text": "If one of them falls into a clay pot, everything in it will be unclean, and you must break the pot.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51956,
+    "Number": 34,
+    "text": "Any food you are allowed to eat that has come into contact with water from any such pot is unclean, and any liquid that is drunk from such a pot is unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51957,
+    "Number": 35,
+    "text": "Anything that one of their carcasses falls on becomes unclean; an oven or cooking pot must be broken up. They are unclean, and you are to regard them as unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51958,
+    "Number": 36,
+    "text": "A spring, however, or a cistern for collecting water remains clean, but anyone who touches one of these carcasses is unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51959,
+    "Number": 37,
+    "text": "If a carcass falls on any seeds that are to be planted, they remain clean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51960,
+    "Number": 38,
+    "text": "But if water has been put on the seed and a carcass falls on it, it is unclean for you.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51961,
+    "Number": 39,
+    "text": "“‘If an animal that you are allowed to eat dies, anyone who touches its carcass will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51962,
+    "Number": 40,
+    "text": "Anyone who eats some of its carcass must wash their clothes, and they will be unclean till evening. Anyone who picks up the carcass must wash their clothes, and they will be unclean till evening.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51963,
+    "Number": 41,
+    "text": "“‘Every creature that moves along the ground is to be regarded as unclean; it is not to be eaten.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51964,
+    "Number": 42,
+    "text": "You are not to eat any creature that moves along the ground, whether it moves on its belly or walks on all fours or on many feet; it is unclean.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51965,
+    "Number": 43,
+    "text": "Do not defile yourselves by any of these creatures. Do not make yourselves unclean by means of them or be made unclean by them.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51966,
+    "Number": 44,
+    "text": "I am the Lord your God; consecrate yourselves and be holy, because I am holy. Do not make yourselves unclean by any creature that moves along the ground.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51967,
+    "Number": 45,
+    "text": "I am the Lord, who brought you up out of Egypt to be your God; therefore be holy, because I am holy.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51968,
+    "Number": 46,
+    "text": "“‘These are the regulations concerning animals, birds, every living thing that moves about in the water and every creature that moves along the ground.",
+    "RTBC_Id": 1974
+  },
+  {
+    "Id": 51969,
+    "Number": 47,
+    "text": "You must distinguish between the unclean and the clean, between living creatures that may be eaten and those that may not be eaten.`”",
+    "RTBC_Id": 1974
+  }
+]

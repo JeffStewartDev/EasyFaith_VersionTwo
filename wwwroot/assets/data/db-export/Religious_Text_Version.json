@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Name": "King James",
+    "Other": "texts/Bible_KingJames_Version",
+    "Religious_Text_Category_Id": 1
+  },
+  {
+    "Id": 2,
+    "Name": "NIV",
+    "Other": "texts/Bible_NIV_Version",
+    "Religious_Text_Category_Id": 1
+  },
+  {
+    "Id": 3,
+    "Name": "Reina–Valera",
+    "Other": "texts/Bible_Spanish_Version",
+    "Religious_Text_Category_Id": 1
+  },
+  {
+    "Id": 4,
+    "Name": "Quran",
+    "Other": "texts/Quran",
+    "Religious_Text_Category_Id": 2
+  },
+  {
+    "Id": 5,
+    "Name": "Zhuan Falun",
+    "Other": "texts/ZhuanFalun",
+    "Religious_Text_Category_Id": 3
+  }
+]

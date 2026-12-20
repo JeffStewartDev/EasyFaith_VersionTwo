@@ -1,0 +1,326 @@
+[
+  {
+    "Id": 1,
+    "Number": 1,
+    "text": "Adam, Sheth, Enosh,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 2,
+    "Number": 2,
+    "text": "Kenan, Mahalaleel, Jered,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 3,
+    "Number": 3,
+    "text": "Henoch, Methuselah, Lamech,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 4,
+    "Number": 4,
+    "text": "Noah, Shem, Ham, and Japheth.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 5,
+    "Number": 5,
+    "text": "The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 6,
+    "Number": 6,
+    "text": "And the sons of Gomer; Ashchenaz, and Riphath, and Togarmah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 7,
+    "Number": 7,
+    "text": "And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 8,
+    "Number": 8,
+    "text": "The sons of Ham; Cush, and Mizraim, Put, and Canaan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 9,
+    "Number": 9,
+    "text": "And the sons of Cush; Seba, and Havilah, and Sabta, and Raamah, and Sabtecha. And the sons of Raamah; Sheba, and Dedan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 10,
+    "Number": 10,
+    "text": "And Cush begat Nimrod: he began to be mighty upon the earth.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 11,
+    "Number": 11,
+    "text": "And Mizraim begat Ludim, and Anamim, and Lehabim, and Naphtuhim,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 12,
+    "Number": 12,
+    "text": "And Pathrusim, and Casluhim, (of whom came the Philistines,) and Caphthorim.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 13,
+    "Number": 13,
+    "text": "And Canaan begat Zidon his firstborn, and Heth,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 14,
+    "Number": 14,
+    "text": "The Jebusite also, and the Amorite, and the Girgashite,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 15,
+    "Number": 15,
+    "text": "And the Hivite, and the Arkite, and the Sinite,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 16,
+    "Number": 16,
+    "text": "And the Arvadite, and the Zemarite, and the Hamathite.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 17,
+    "Number": 17,
+    "text": "The sons of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram, and Uz, and Hul, and Gether, and Meshech.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 18,
+    "Number": 18,
+    "text": "And Arphaxad begat Shelah, and Shelah begat Eber.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 19,
+    "Number": 19,
+    "text": "And unto Eber were born two sons: the name of the one was Peleg; because in his days the earth was divided: and his brother's name was Joktan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 20,
+    "Number": 20,
+    "text": "And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 21,
+    "Number": 21,
+    "text": "Hadoram also, and Uzal, and Diklah,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 22,
+    "Number": 22,
+    "text": "And Ebal, and Abimael, and Sheba,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 23,
+    "Number": 23,
+    "text": "And Ophir, and Havilah, and Jobab. All these were the sons of Joktan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 24,
+    "Number": 24,
+    "text": "Shem, Arphaxad, Shelah,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 25,
+    "Number": 25,
+    "text": "Eber, Peleg, Reu,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 26,
+    "Number": 26,
+    "text": "Serug, Nahor, Terah,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 27,
+    "Number": 27,
+    "text": "Abram; the same is Abraham.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 28,
+    "Number": 28,
+    "text": "The sons of Abraham; Isaac, and Ishmael.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 29,
+    "Number": 29,
+    "text": "These are their generations: The firstborn of Ishmael, Nebaioth; then Kedar, and Adbeel, and Mibsam,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 30,
+    "Number": 30,
+    "text": "Mishma, and Dumah, Massa, Hadad, and Tema,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 31,
+    "Number": 31,
+    "text": "Jetur, Naphish, and Kedemah. These are the sons of Ishmael.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 32,
+    "Number": 32,
+    "text": "Now the sons of Keturah, Abraham's concubine: she bare Zimran, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah. And the sons of Jokshan; Sheba, and Dedan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 33,
+    "Number": 33,
+    "text": "And the sons of Midian; Ephah, and Epher, and Henoch, and Abida, and Eldaah. All these are the sons of Keturah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 34,
+    "Number": 34,
+    "text": "And Abraham begat Isaac. The sons of Isaac; Esau and Israel.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 35,
+    "Number": 35,
+    "text": "The sons of Esau; Eliphaz, Reuel, and Jeush, and Jaalam, and Korah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 36,
+    "Number": 36,
+    "text": "The sons of Eliphaz; Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 37,
+    "Number": 37,
+    "text": "The sons of Reuel; Nahath, Zerah, Shammah, and Mizzah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 38,
+    "Number": 38,
+    "text": "And the sons of Seir; Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezar, and Dishan.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 39,
+    "Number": 39,
+    "text": "And the sons of Lotan; Hori, and Homam: and Timna was Lotan's sister.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 40,
+    "Number": 40,
+    "text": "The sons of Shobal; Alian, and Manahath, and Ebal, Shephi, and Onam. And the sons of Zibeon; Aiah, and Anah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 41,
+    "Number": 41,
+    "text": "The sons of Anah; Dishon. And the sons of Dishon; Amram, and Eshban, and Ithran, and Cheran.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 42,
+    "Number": 42,
+    "text": "The sons of Ezer; Bilhan, and Zavan, and Jakan. The sons of Dishan; Uz, and Aran.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 43,
+    "Number": 43,
+    "text": "Now these are the kings that reigned in the land of Edom before any king reigned over the children of Israel; Bela the son of Beor: and the name of his city was Dinhabah.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 44,
+    "Number": 44,
+    "text": "And when Bela was dead, Jobab the son of Zerah of Bozrah reigned in his stead.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 45,
+    "Number": 45,
+    "text": "And when Jobab was dead, Husham of the land of the Temanites reigned in his stead.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 46,
+    "Number": 46,
+    "text": "And when Husham was dead, Hadad the son of Bedad, which smote Midian in the field of Moab, reigned in his stead: and the name of his city was Avith.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 47,
+    "Number": 47,
+    "text": "And when Hadad was dead, Samlah of Masrekah reigned in his stead.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 48,
+    "Number": 48,
+    "text": "And when Samlah was dead, Shaul of Rehoboth by the river reigned in his stead.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 49,
+    "Number": 49,
+    "text": "And when Shaul was dead, Baalhanan the son of Achbor reigned in his stead.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 50,
+    "Number": 50,
+    "text": "And when Baalhanan was dead, Hadad reigned in his stead: and the name of his city was Pai; and his wife's name was Mehetabel, the daughter of Matred, the daughter of Mezahab.",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 51,
+    "Number": 51,
+    "text": "Hadad died also. And the dukes of Edom were; duke Timnah, duke Aliah, duke Jetheth,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 52,
+    "Number": 52,
+    "text": "Duke Aholibamah, duke Elah, duke Pinon,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 53,
+    "Number": 53,
+    "text": "Duke Kenaz, duke Teman, duke Mibzar,",
+    "RTBC_Id": 1
+  },
+  {
+    "Id": 54,
+    "Number": 54,
+    "text": "Duke Magdiel, duke Iram. These are the dukes of Edom.",
+    "RTBC_Id": 1
+  }
+]

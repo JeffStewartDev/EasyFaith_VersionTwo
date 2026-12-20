@@ -1,17 +1,23 @@
-﻿namespace EasyFaith_Bootstrap.Components.Model
+﻿using System.Text.Json.Serialization;
+
+namespace EasyFaith_Bootstrap.Components.Model
 {
     public class ReligiousTextVersion : BaseModel
     {
         [BaseModelDataColumn(ReligiousTextVersionColumnConstants.Id)]
+        [JsonPropertyName(ReligiousTextVersionColumnConstants.Id)]
         public int Id { get; set; }
 
         [BaseModelDataColumn(ReligiousTextVersionColumnConstants.Name)]
+        [JsonPropertyName(ReligiousTextVersionColumnConstants.Name)]
         public string Name { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextVersionColumnConstants.Other)]
+        [JsonPropertyName(ReligiousTextVersionColumnConstants.Other)]
         public string Other { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextVersionColumnConstants.ReligiousTextCategoryId)]
+        [JsonPropertyName(ReligiousTextVersionColumnConstants.ReligiousTextCategoryId)]
         public int ReligiousTextCategoryId { get; set; }
 
         public override string GetSelectStatement() => @$"

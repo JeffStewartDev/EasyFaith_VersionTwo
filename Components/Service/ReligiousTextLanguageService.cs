@@ -14,7 +14,7 @@ namespace EasyFaith_Bootstrap.Components.Service
 
             try
             {
-            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextLanguage>>("assets/data/IEnumerable_ReligiousTextLanguage.json") ?? [];
+            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextLanguage>>("assets/data/db-export/Religious_Text_Language.json") ?? [];
 
             }
             catch (Exception ex)

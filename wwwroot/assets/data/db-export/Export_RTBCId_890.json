@@ -1,0 +1,440 @@
+[
+  {
+    "Id": 24658,
+    "Number": 1,
+    "text": "Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24659,
+    "Number": 2,
+    "text": "That I gave my brother Hanani, and Hananiah the ruler of the palace, charge over Jerusalem: for he was a faithful man, and feared God above many.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24660,
+    "Number": 3,
+    "text": "And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar them: and appoint watches of the inhabitants of Jerusalem, every one in his watch, and every one to be over against his house.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24661,
+    "Number": 4,
+    "text": "Now the city was large and great: but the people were few therein, and the houses were not builded.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24662,
+    "Number": 5,
+    "text": "And my God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy. And I found a register of the genealogy of them which came up at the first, and found written therein,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24663,
+    "Number": 6,
+    "text": "These are the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city;",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24664,
+    "Number": 7,
+    "text": "Who came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. The number, I say, of the men of the people of Israel was this;",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24665,
+    "Number": 8,
+    "text": "The children of Parosh, two thousand an hundred seventy and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24666,
+    "Number": 9,
+    "text": "The children of Shephatiah, three hundred seventy and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24667,
+    "Number": 10,
+    "text": "The children of Arah, six hundred fifty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24668,
+    "Number": 11,
+    "text": "The children of Pahathmoab, of the children of Jeshua and Joab, two thousand and eight hundred and eighteen.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24669,
+    "Number": 12,
+    "text": "The children of Elam, a thousand two hundred fifty and four.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24670,
+    "Number": 13,
+    "text": "The children of Zattu, eight hundred forty and five.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24671,
+    "Number": 14,
+    "text": "The children of Zaccai, seven hundred and threescore.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24672,
+    "Number": 15,
+    "text": "The children of Binnui, six hundred forty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24673,
+    "Number": 16,
+    "text": "The children of Bebai, six hundred twenty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24674,
+    "Number": 17,
+    "text": "The children of Azgad, two thousand three hundred twenty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24675,
+    "Number": 18,
+    "text": "The children of Adonikam, six hundred threescore and seven.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24676,
+    "Number": 19,
+    "text": "The children of Bigvai, two thousand threescore and seven.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24677,
+    "Number": 20,
+    "text": "The children of Adin, six hundred fifty and five.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24678,
+    "Number": 21,
+    "text": "The children of Ater of Hezekiah, ninety and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24679,
+    "Number": 22,
+    "text": "The children of Hashum, three hundred twenty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24680,
+    "Number": 23,
+    "text": "The children of Bezai, three hundred twenty and four.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24681,
+    "Number": 24,
+    "text": "The children of Hariph, an hundred and twelve.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24682,
+    "Number": 25,
+    "text": "The children of Gibeon, ninety and five.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24683,
+    "Number": 26,
+    "text": "The men of Bethlehem and Netophah, an hundred fourscore and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24684,
+    "Number": 27,
+    "text": "The men of Anathoth, an hundred twenty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24685,
+    "Number": 28,
+    "text": "The men of Bethazmaveth, forty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24686,
+    "Number": 29,
+    "text": "The men of Kirjathjearim, Chephirah, and Beeroth, seven hundred forty and three.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24687,
+    "Number": 30,
+    "text": "The men of Ramah and Gaba, six hundred twenty and one.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24688,
+    "Number": 31,
+    "text": "The men of Michmas, an hundred and twenty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24689,
+    "Number": 32,
+    "text": "The men of Bethel and Ai, an hundred twenty and three.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24690,
+    "Number": 33,
+    "text": "The men of the other Nebo, fifty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24691,
+    "Number": 34,
+    "text": "The children of the other Elam, a thousand two hundred fifty and four.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24692,
+    "Number": 35,
+    "text": "The children of Harim, three hundred and twenty.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24693,
+    "Number": 36,
+    "text": "The children of Jericho, three hundred forty and five.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24694,
+    "Number": 37,
+    "text": "The children of Lod, Hadid, and Ono, seven hundred twenty and one.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24695,
+    "Number": 38,
+    "text": "The children of Senaah, three thousand nine hundred and thirty.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24696,
+    "Number": 39,
+    "text": "The priests: the children of Jedaiah, of the house of Jeshua, nine hundred seventy and three.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24697,
+    "Number": 40,
+    "text": "The children of Immer, a thousand fifty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24698,
+    "Number": 41,
+    "text": "The children of Pashur, a thousand two hundred forty and seven.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24699,
+    "Number": 42,
+    "text": "The children of Harim, a thousand and seventeen.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24700,
+    "Number": 43,
+    "text": "The Levites: the children of Jeshua, of Kadmiel, and of the children of Hodevah, seventy and four.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24701,
+    "Number": 44,
+    "text": "The singers: the children of Asaph, an hundred forty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24702,
+    "Number": 45,
+    "text": "The porters: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai, an hundred thirty and eight.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24703,
+    "Number": 46,
+    "text": "The Nethinims: the children of Ziha, the children of Hashupha, the children of Tabbaoth,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24704,
+    "Number": 47,
+    "text": "The children of Keros, the children of Sia, the children of Padon,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24705,
+    "Number": 48,
+    "text": "The children of Lebana, the children of Hagaba, the children of Shalmai,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24706,
+    "Number": 49,
+    "text": "The children of Hanan, the children of Giddel, the children of Gahar,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24707,
+    "Number": 50,
+    "text": "The children of Reaiah, the children of Rezin, the children of Nekoda,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24708,
+    "Number": 51,
+    "text": "The children of Gazzam, the children of Uzza, the children of Phaseah,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24709,
+    "Number": 52,
+    "text": "The children of Besai, the children of Meunim, the children of Nephishesim,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24710,
+    "Number": 53,
+    "text": "The children of Bakbuk, the children of Hakupha, the children of Harhur,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24711,
+    "Number": 54,
+    "text": "The children of Bazlith, the children of Mehida, the children of Harsha,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24712,
+    "Number": 55,
+    "text": "The children of Barkos, the children of Sisera, the children of Tamah,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24713,
+    "Number": 56,
+    "text": "The children of Neziah, the children of Hatipha.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24714,
+    "Number": 57,
+    "text": "The children of Solomon's servants: the children of Sotai, the children of Sophereth, the children of Perida,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24715,
+    "Number": 58,
+    "text": "The children of Jaala, the children of Darkon, the children of Giddel,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24716,
+    "Number": 59,
+    "text": "The children of Shephatiah, the children of Hattil, the children of Pochereth of Zebaim, the children of Amon.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24717,
+    "Number": 60,
+    "text": "All the Nethinims, and the children of Solomon's servants, were three hundred ninety and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24718,
+    "Number": 61,
+    "text": "And these were they which went up also from Telmelah, Telharesha, Cherub, Addon, and Immer: but they could not shew their father's house, nor their seed, whether they were of Israel.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24719,
+    "Number": 62,
+    "text": "The children of Delaiah, the children of Tobiah, the children of Nekoda, six hundred forty and two.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24720,
+    "Number": 63,
+    "text": "And of the priests: the children of Habaiah, the children of Koz, the children of Barzillai, which took one of the daughters of Barzillai the Gileadite to wife, and was called after their name.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24721,
+    "Number": 64,
+    "text": "These sought their register among those that were reckoned by genealogy, but it was not found: therefore were they, as polluted, put from the priesthood.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24722,
+    "Number": 65,
+    "text": "And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood up a priest with Urim and Thummim.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24723,
+    "Number": 66,
+    "text": "The whole congregation together was forty and two thousand three hundred and threescore,",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24724,
+    "Number": 67,
+    "text": "Beside their manservants and their maidservants, of whom there were seven thousand three hundred thirty and seven: and they had two hundred forty and five singing men and singing women.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24725,
+    "Number": 68,
+    "text": "Their horses, seven hundred thirty and six: their mules, two hundred forty and five:",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24726,
+    "Number": 69,
+    "text": "Their camels, four hundred thirty and five: six thousand seven hundred and twenty asses.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24727,
+    "Number": 70,
+    "text": "And some of the chief of the fathers gave unto the work. The Tirshatha gave to the treasure a thousand drams of gold, fifty basons, five hundred and thirty priests' garments.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24728,
+    "Number": 71,
+    "text": "And some of the chief of the fathers gave to the treasure of the work twenty thousand drams of gold, and two thousand and two hundred pound of silver.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24729,
+    "Number": 72,
+    "text": "And that which the rest of the people gave was twenty thousand drams of gold, and two thousand pound of silver, and threescore and seven priests' garments.",
+    "RTBC_Id": 890
+  },
+  {
+    "Id": 24730,
+    "Number": 73,
+    "text": "So the priests, and the Levites, and the porters, and the singers, and some of the people, and the Nethinims, and all Israel, dwelt in their cities; and when the seventh month came, the children of Israel were in their cities.",
+    "RTBC_Id": 890
+  }
+]

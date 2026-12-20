@@ -1,0 +1,812 @@
+[
+  {
+    "Id": 146228,
+    "Number": 1,
+    "text": "Taha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146229,
+    "Number": 2,
+    "text": "Ma anzalna AAalayka alqurana litashqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146230,
+    "Number": 3,
+    "text": "Illa tathkiratan liman yakhsha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146231,
+    "Number": 4,
+    "text": "Tanzeelan mimman khalaqa alarda waalssamawati alAAula",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146232,
+    "Number": 5,
+    "text": "Alrrahmanu AAala alAAarshi istawa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146233,
+    "Number": 6,
+    "text": "Lahu ma fee alssamawati wama fee alardi wama baynahuma wama tahta alththara",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146234,
+    "Number": 7,
+    "text": "Wain tajhar bialqawli fainnahu yaAAlamu alssirra waakhfa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146235,
+    "Number": 8,
+    "text": "Allahu la ilaha illa huwa lahu alasmao alhusna",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146236,
+    "Number": 9,
+    "text": "Wahal ataka hadeethu moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146237,
+    "Number": 10,
+    "text": "Ith raa naran faqala liahlihi omkuthoo innee anastu naran laAAallee ateekum minha biqabasin aw ajidu AAala alnnari hudan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146238,
+    "Number": 11,
+    "text": "Falamma ataha noodiya ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146239,
+    "Number": 12,
+    "text": "Innee ana rabbuka faikhlaAA naAAlayka innaka bialwadi almuqaddasi tuwan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146240,
+    "Number": 13,
+    "text": "Waana ikhtartuka faistamiAA lima yooha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146241,
+    "Number": 14,
+    "text": "Innanee ana Allahu la ilaha illa ana faoAAbudnee waaqimi alssalata lithikree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146242,
+    "Number": 15,
+    "text": "Inna alssaAAata atiyatun akadu okhfeeha litujza kullu nafsin bima tasAAa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146243,
+    "Number": 16,
+    "text": "Fala yasuddannaka AAanha man la yuminu biha waittabaAAa hawahu fatarda",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146244,
+    "Number": 17,
+    "text": "Wama tilka biyameenika ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146245,
+    "Number": 18,
+    "text": "Qala hiya AAasaya atawakkao AAalayha waahushshu biha AAala ghanamee waliya feeha maaribu okhra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146246,
+    "Number": 19,
+    "text": "Qala alqiha ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146247,
+    "Number": 20,
+    "text": "Faalqaha faitha hiya hayyatun tasAAa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146248,
+    "Number": 21,
+    "text": "Qala khuthha wala takhaf sanuAAeeduha seerataha aloola",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146249,
+    "Number": 22,
+    "text": "Waodmum yadaka ila janahika takhruj baydaa min ghayri sooin ayatan okhra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146250,
+    "Number": 23,
+    "text": "Linuriyaka min ayatina alkubra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146251,
+    "Number": 24,
+    "text": "Ithhab ila firAAawna innahu tagha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146252,
+    "Number": 25,
+    "text": "Qala rabbi ishrah lee sadree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146253,
+    "Number": 26,
+    "text": "Wayassir lee amree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146254,
+    "Number": 27,
+    "text": "Waohlul AAuqdatan min lisanee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146255,
+    "Number": 28,
+    "text": "Yafqahoo qawlee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146256,
+    "Number": 29,
+    "text": "WaijAAal lee wazeeran min ahlee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146257,
+    "Number": 30,
+    "text": "Haroona akhee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146258,
+    "Number": 31,
+    "text": "Oshdud bihi azree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146259,
+    "Number": 32,
+    "text": "Waashrikhu fee amree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146260,
+    "Number": 33,
+    "text": "Kay nusabbihaka katheeran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146261,
+    "Number": 34,
+    "text": "Wanathkuraka katheeran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146262,
+    "Number": 35,
+    "text": "Innaka kunta bina baseeran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146263,
+    "Number": 36,
+    "text": "Qala qad ooteeta sulaka ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146264,
+    "Number": 37,
+    "text": "Walaqad mananna AAalayka marratan okhra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146265,
+    "Number": 38,
+    "text": "Ith awhayna ila ommika ma yooha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146266,
+    "Number": 39,
+    "text": "Ani iqthifeehi fee alttabooti faiqthifeehi fee alyammi falyulqihi alyammu bialssahili yakhuthhu AAaduwwun lee waAAaduwwun lahu waalqaytu AAalayka mahabbatan minnee walitusnaAAa AAala AAaynee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146267,
+    "Number": 40,
+    "text": "Ith tamshee okhtuka fataqoolu hal adullukum AAala man yakfuluhu farajaAAnaka ila ommika kay taqarra AAaynuha wala tahzana waqatalta nafsan fanajjaynaka mina alghammi wafatannaka futoonan falabithta sineena fee ahli madyana thumma jita AAala qadarin ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146268,
+    "Number": 41,
+    "text": "WaistanaAAtuka linafsee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146269,
+    "Number": 42,
+    "text": "Ithhab anta waakhooka biayatee wala taniya fee thikree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146270,
+    "Number": 43,
+    "text": "Ithhaba ila firAAawna innahu tagha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146271,
+    "Number": 44,
+    "text": "Faqoola lahu qawlan layyinan laAAallahu yatathakkaru aw yakhsha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146272,
+    "Number": 45,
+    "text": "Qala rabbana innana nakhafu an yafruta AAalayna aw an yatgha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146273,
+    "Number": 46,
+    "text": "Qala la takhafa innanee maAAakuma asmaAAu waara",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146274,
+    "Number": 47,
+    "text": "Fatiyahu faqoola inna rasoola rabbika faarsil maAAana banee israeela wala tuAAaththibhum qad jinaka biayatin min rabbika waalssalamu AAala mani ittabaAAa alhuda",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146275,
+    "Number": 48,
+    "text": "Inna qad oohiya ilayna anna alAAathaba AAala man kaththaba watawalla",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146276,
+    "Number": 49,
+    "text": "Qala faman rabbukuma ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146277,
+    "Number": 50,
+    "text": "Qala rabbuna allathee aAAta kulla shayin khalqahu thumma hada",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146278,
+    "Number": 51,
+    "text": "Qala fama balu alqurooni aloola",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146279,
+    "Number": 52,
+    "text": "Qala AAilmuha AAinda rabbee fee kitabin la yadillu rabbee wala yansa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146280,
+    "Number": 53,
+    "text": "Allathee jaAAala lakumu alarda mahdan wasalaka lakum feeha subulan waanzala mina alssamai maan faakhrajna bihi azwajan min nabatin shatta",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146281,
+    "Number": 54,
+    "text": "Kuloo wairAAaw anAAamakum inna fee thalika laayatin liolee alnnuha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146282,
+    "Number": 55,
+    "text": "Minha khalaqnakum wafeeha nuAAeedukum waminha nukhrijukum taratan okhra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146283,
+    "Number": 56,
+    "text": "Walaqad araynahu ayatina kullaha fakaththaba waaba",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146284,
+    "Number": 57,
+    "text": "Qala ajitana litukhrijana min ardina bisihrika ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146285,
+    "Number": 58,
+    "text": "Falanatiyannaka bisihrin mithlihi faijAAal baynana wabaynaka mawAAidan la nukhlifuhu nahnu wala anta makanan suwan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146286,
+    "Number": 59,
+    "text": "Qala mawAAidukum yawmu alzzeenati waan yuhshara alnnasu duhan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146287,
+    "Number": 60,
+    "text": "Fatawalla firAAawnu fajamaAAa kaydahu thumma ata",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146288,
+    "Number": 61,
+    "text": "Qala lahum moosa waylakum la taftaroo AAala Allahi kathiban fayushitakum biAAathabin waqad khaba mani iftara",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146289,
+    "Number": 62,
+    "text": "FatanazaAAoo amrahum baynahum waasarroo alnnajwa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146290,
+    "Number": 63,
+    "text": "Qaloo in hathani lasahirani yureedani an yukhrijakum min ardikum bisihrihima wayathhaba bitareeqatikumu almuthla",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146291,
+    "Number": 64,
+    "text": "FaajmiAAoo kaydakum thumma itoo saffan waqad aflaha alyawma mani istaAAla",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146292,
+    "Number": 65,
+    "text": "Qaloo ya moosa imma an tulqiya waimma an nakoona awwala man alqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146293,
+    "Number": 66,
+    "text": "Qala bal alqoo faitha hibaluhum waAAisiyyuhum yukhayyalu ilayhi min sihrihim annaha tasAAa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146294,
+    "Number": 67,
+    "text": "Faawjasa fee nafsihi kheefatan moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146295,
+    "Number": 68,
+    "text": "Qulna la takhaf innaka anta alaAAla",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146296,
+    "Number": 69,
+    "text": "Waalqi ma fee yameenika talqaf ma sanaAAoo innama sanaAAoo kaydu sahirin wala yuflihu alssahiru haythu ata",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146297,
+    "Number": 70,
+    "text": "Faolqiya alssaharatu sujjadan qaloo amanna birabbi haroona wamoosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146298,
+    "Number": 71,
+    "text": "Qala amantum lahu qabla an athana lakum innahu lakabeerukumu allathee AAallamakumu alssihra falaoqattiAAanna aydiyakum waarjulakum min khilafin walaosallibannakum fee juthooAAi alnnakhli walataAAlamunna ayyuna ashaddu AAathaban waabqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146299,
+    "Number": 72,
+    "text": "Qaloo lan nuthiraka AAala ma jaana mina albayyinati waallathee fatarana faiqdi ma anta qadin innama taqdee hathihi alhayata alddunya",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146300,
+    "Number": 73,
+    "text": "Inna amanna birabbina liyaghfira lana khatayana wama akrahtana AAalayhi mina alssihri waAllahu khayrun waabqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146301,
+    "Number": 74,
+    "text": "Innahu man yati rabbahu mujriman fainna lahu jahannama la yamootu feeha wala yahya",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146302,
+    "Number": 75,
+    "text": "Waman yatihi muminan qad AAamila alssalihati faolaika lahumu alddarajatu alAAula",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146303,
+    "Number": 76,
+    "text": "Jannatu AAadnin tajree min tahtiha alanharu khalideena feeha wathalika jazao man tazakka",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146304,
+    "Number": 77,
+    "text": "Walaqad awhayna ila moosa an asri biAAibadee faidrib lahum tareeqan fee albahri yabasan la takhafu darakan wala takhsha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146305,
+    "Number": 78,
+    "text": "FaatbaAAahum firAAawnu bijunoodihi faghashiyahum mina alyammi ma ghashiyahum",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146306,
+    "Number": 79,
+    "text": "Waadalla firAAawnu qawmahu wama hada",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146307,
+    "Number": 80,
+    "text": "Ya banee israeela qad anjaynakum min AAaduwwikum wawaAAadnakum janiba alttoori alaymana wanazzalna AAalaykumu almanna waalssalwa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146308,
+    "Number": 81,
+    "text": "Kuloo min tayyibati ma razaqnakum wala tatghaw feehi fayahilla AAalaykum ghadabee waman yahlil AAalayhi ghadabee faqad hawa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146309,
+    "Number": 82,
+    "text": "Wainnee laghaffarun liman taba waamana waAAamila salihan thumma ihtada",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146310,
+    "Number": 83,
+    "text": "Wama aAAjalaka AAan qawmika ya moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146311,
+    "Number": 84,
+    "text": "Qala hum olai AAala atharee waAAajiltu ilayka rabbi litarda",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146312,
+    "Number": 85,
+    "text": "Qala fainna qad fatanna qawmaka min baAAdika waadallahumu alssamiriyyu",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146313,
+    "Number": 86,
+    "text": "FarajaAAa moosa ila qawmihi ghadbana asifan qala ya qawmi alam yaAAidkum rabbukum waAAdan hasanan afatala AAalaykumu alAAahdu am aradtum an yahilla AAalaykum ghadabun min rabbikum faakhlaftum mawAAidee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146314,
+    "Number": 87,
+    "text": "Qaloo ma akhlafna mawAAidaka bimalkina walakinna hummilna awzaran min zeenati alqawmi faqathafnaha fakathalika alqa alssamiriyyu",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146315,
+    "Number": 88,
+    "text": "Faakhraja lahum AAijlan jasadan lahu khuwarun faqaloo hatha ilahukum wailahu moosa fanasiya",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146316,
+    "Number": 89,
+    "text": "Afala yarawna alla yarjiAAu ilayhim qawlan wala yamliku lahum darran wala nafAAan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146317,
+    "Number": 90,
+    "text": "Walaqad qala lahum haroonu min qablu ya qawmi innama futintum bihi wainna rabbakumu alrrahmanu faittabiAAoonee waateeAAoo amree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146318,
+    "Number": 91,
+    "text": "Qaloo lan nabraha AAalayhi AAakifeena hatta yarjiAAa ilayna moosa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146319,
+    "Number": 92,
+    "text": "Qala ya haroonu ma manaAAaka ith raaytahum dalloo",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146320,
+    "Number": 93,
+    "text": "Alla tattabiAAani afaAAasayta amree",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146321,
+    "Number": 94,
+    "text": "Qala ya bna omma la takhuth bilihyatee wala birasee innee khasheetu an taqoola farraqta bayna banee israeela walam tarqub qawlee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146322,
+    "Number": 95,
+    "text": "Qala fama khatbuka ya samiriyyu",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146323,
+    "Number": 96,
+    "text": "Qala basurtu bima lam yabsuroo bihi faqabadtu qabdatan min athari alrrasooli fanabathtuha wakathalika sawwalat lee nafsee",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146324,
+    "Number": 97,
+    "text": "Qala faithhab fainna laka fee alhayati an taqoola la misasa wainna laka mawAAidan lan tukhlafahu waonthur ila ilahika allathee thalta AAalayhi AAakifan lanuharriqannahu thumma lanansifannahu fee alyammi nasfan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146325,
+    "Number": 98,
+    "text": "Innama ilahukumu Allahu allathee la ilaha illa huwa wasiAAa kulla shayin AAilman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146326,
+    "Number": 99,
+    "text": "Kathalika naqussu AAalayka min anbai ma qad sabaqa waqad ataynaka min ladunna thikran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146327,
+    "Number": 100,
+    "text": "Man aAArada AAanhu fainnahu yahmilu yawma alqiyamati wizran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146328,
+    "Number": 101,
+    "text": "Khalideena feehi wasaa lahum yawma alqiyamati himlan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146329,
+    "Number": 102,
+    "text": "Yawma yunfakhu fee alssoori wanahshuru almujrimeena yawmaithin zurqan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146330,
+    "Number": 103,
+    "text": "Yatakhafatoona baynahum in labithtum illa AAashran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146331,
+    "Number": 104,
+    "text": "Nahnu aAAlamu bima yaqooloona ith yaqoolu amthaluhum tareeqatan in labithtum illa yawman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146332,
+    "Number": 105,
+    "text": "Wayasaloonaka AAani aljibali faqul yansifuha rabbee nasfan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146333,
+    "Number": 106,
+    "text": "Fayatharuha qaAAan safsafan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146334,
+    "Number": 107,
+    "text": "La tara feeha AAiwajan wala amtan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146335,
+    "Number": 108,
+    "text": "Yawmaithin yattabiAAoona alddaAAiya la AAiwaja lahu wakhashaAAati alaswatu lilrrahmani fala tasmaAAu illa hamsan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146336,
+    "Number": 109,
+    "text": "Yawmaithin la tanfaAAu alshshafaAAatu illa man athina lahu alrrahmanu waradiya lahu qawlan",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146337,
+    "Number": 110,
+    "text": "YaAAlamu ma bayna aydeehim wama khalfahum wala yuheetoona bihi AAilman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146338,
+    "Number": 111,
+    "text": "WaAAanati alwujoohu lilhayyi alqayyoomi waqad khaba man hamala thulman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146339,
+    "Number": 112,
+    "text": "Waman yaAAmal mina alssalihati wahuwa muminun fala yakhafu thulman wala hadman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146340,
+    "Number": 113,
+    "text": "Wakathalika anzalnahu quranan AAarabiyyan wasarrafna feehi mina alwaAAeedi laAAallahum yattaqoona aw yuhdithu lahum thikran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146341,
+    "Number": 114,
+    "text": "FataAAala Allahu almaliku alhaqqu wala taAAjal bialqurani min qabli an yuqda ilayka wahyuhu waqul rabbi zidnee AAilman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146342,
+    "Number": 115,
+    "text": "Walaqad AAahidna ila adama min qablu fanasiya walam najid lahu AAazman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146343,
+    "Number": 116,
+    "text": "Waith qulna lilmalaikati osjudoo liadama fasajadoo illa ibleesa aba",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146344,
+    "Number": 117,
+    "text": "Faqulna ya adamu inna hatha AAaduwwun laka walizawjika fala yukhrijannakuma mina aljannati fatashqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146345,
+    "Number": 118,
+    "text": "Inna laka alla tajooAAa feeha wala taAAra",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146346,
+    "Number": 119,
+    "text": "Waannaka la tathmao feeha wala tadha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146347,
+    "Number": 120,
+    "text": "Fawaswasa ilayhi alshshaytanu qala ya adamu hal adulluka AAala shajarati alkhuldi wamulkin la yabla",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146348,
+    "Number": 121,
+    "text": "Faakala minha fabadat lahuma sawatuhuma watafiqa yakhsifani AAalayhima min waraqi aljannati waAAasa adamu rabbahu faghawa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146349,
+    "Number": 122,
+    "text": "Thumma ijtabahu rabbuhu fataba AAalayhi wahada",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146350,
+    "Number": 123,
+    "text": "Qala ihbita minha jameeAAan baAAdukum libaAAdin AAaduwwun faimma yatiyannakum minnee hudan famani ittabaAAa hudaya fala yadillu wala yashqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146351,
+    "Number": 124,
+    "text": "Waman aAArada AAan thikree fainna lahu maAAeeshatan dankan wanahshuruhu yawma alqiyamati aAAman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146352,
+    "Number": 125,
+    "text": "Qala rabbi lima hashartanee aAAma waqad kuntu baseeran",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146353,
+    "Number": 126,
+    "text": "Qala kathalika atatka ayatuna fanaseetaha wakathalika alyawma tunsa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146354,
+    "Number": 127,
+    "text": "Wakathalika najzee man asrafa walam yumin biayati rabbihi walaAAathabu alakhirati ashaddu waabqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146355,
+    "Number": 128,
+    "text": "Afalam yahdi lahum kam ahlakna qablahum mina alqurooni yamshoona fee masakinihim inna fee thalika laayatin liolee alnnuha",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146356,
+    "Number": 129,
+    "text": "Walawla kalimatun sabaqat min rabbika lakana lizaman waajalun musamman",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146357,
+    "Number": 130,
+    "text": "Faisbir AAala ma yaqooloona wasabbih bihamdi rabbika qabla tulooAAi alshshamsi waqabla ghuroobiha wamin anai allayli fasabbih waatrafa alnnahari laAAallaka tarda",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146358,
+    "Number": 131,
+    "text": "Wala tamuddanna AAaynayka ila ma mattaAAna bihi azwajan minhum zahrata alhayati alddunya linaftinahum feehi warizqu rabbika khayrun waabqa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146359,
+    "Number": 132,
+    "text": "Wamur ahlaka bialssalati waistabir AAalayha la nasaluka rizqan nahnu narzuquka waalAAaqibatu lilttaqwa",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146360,
+    "Number": 133,
+    "text": "Waqaloo lawla yateena biayatin min rabbihi awalam tatihim bayyinatu ma fee alssuhufi aloola",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146361,
+    "Number": 134,
+    "text": "Walaw anna ahlaknahum biAAathabin min qablihi laqaloo rabbana lawla arsalta ilayna rasoolan fanattabiAAa ayatika min qabli an nathilla wanakhza",
+    "RTBC_Id": 4562
+  },
+  {
+    "Id": 146362,
+    "Number": 135,
+    "text": "Qul kullun mutarabbisun fatarabbasoo fasataAAlamoona man ashabu alssirati alssawiyyi wamani ihtada",
+    "RTBC_Id": 4562
+  }
+]

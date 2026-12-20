@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Religious_Text_Type",
+    "seq": 3
+  },
+  {
+    "name": "Religious_Text_Language",
+    "seq": 12
+  },
+  {
+    "name": "Religious_Text_Category",
+    "seq": 3
+  },
+  {
+    "name": "Religious_Text_Version",
+    "seq": 5
+  },
+  {
+    "name": "Religious_Text_Book",
+    "seq": 221
+  },
+  {
+    "name": "Religious_Text_Version_Language_Book",
+    "seq": 221
+  },
+  {
+    "name": "Religious_Text_Book_Chapter",
+    "seq": 4884
+  },
+  {
+    "name": "Religious_Text_Book_Chapter_Verse",
+    "seq": 162587
+  }
+]

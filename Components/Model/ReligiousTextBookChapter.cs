@@ -1,32 +1,43 @@
-﻿namespace EasyFaith_Bootstrap.Components.Model
+﻿using System.Text.Json.Serialization;
+
+namespace EasyFaith_Bootstrap.Components.Model
 {
     public class ReligiousTextBookChapter : BaseModel
     {
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Id)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Id)]
         public int Id { get; set; }
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Name)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Name)]
         public string Name { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Transliteration)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Transliteration)]
         public string Transliteration { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Translation)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Translation)]
         public string Translation { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Type)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Type)]
         public string Type { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.TotalVerses)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.TotalVerses)]
         public int TotalVerses { get; set; }
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.RtvlbId)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.RtvlbId)]
         public int RtvlbId { get; set; }
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Number)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Number)]
         public int Number { get; set; }
 
         [BaseModelDataColumn(ReligiousTextBookChapterColumnConstants.Description)]
+        [JsonPropertyName(ReligiousTextBookChapterColumnConstants.Description)]
         public string Description { get; set; } = string.Empty;
 
         public override string GetSelectStatement() => @$"

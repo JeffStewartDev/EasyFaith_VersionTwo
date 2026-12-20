@@ -1,17 +1,23 @@
-﻿namespace EasyFaith_Bootstrap.Components.Model
+﻿using System.Text.Json.Serialization;
+
+namespace EasyFaith_Bootstrap.Components.Model
 {
     public class ReligiousTextVersionLanguageBook : BaseModel
     {
         [BaseModelDataColumn(ReligiousTextVersionLanguageBookColumnConstants.Id)]
+        [JsonPropertyName(ReligiousTextVersionLanguageBookColumnConstants.Id)]
         public int Id { get; set; }
 
         [BaseModelDataColumn(ReligiousTextVersionLanguageBookColumnConstants.ReligiousTextLanguageId)]
+        [JsonPropertyName(ReligiousTextVersionLanguageBookColumnConstants.ReligiousTextLanguageId)]
         public int ReligiousTextLanguageId { get; set; }
 
         [BaseModelDataColumn(ReligiousTextVersionLanguageBookColumnConstants.ReligiousTextVersionId)]
+        [JsonPropertyName(ReligiousTextVersionLanguageBookColumnConstants.ReligiousTextVersionId)]
         public int ReligiousTextVersionId { get; set; }
 
         [BaseModelDataColumn(ReligiousTextVersionLanguageBookColumnConstants.BookId)]
+        [JsonPropertyName(ReligiousTextVersionLanguageBookColumnConstants.BookId)]
         public int BookId { get; set; }
 
 

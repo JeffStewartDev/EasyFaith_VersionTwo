@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 150101,
+    "Number": 1,
+    "text": "Qul huwa Allahu ahadun",
+    "RTBC_Id": 4654
+  },
+  {
+    "Id": 150102,
+    "Number": 2,
+    "text": "Allahu alssamadu",
+    "RTBC_Id": 4654
+  },
+  {
+    "Id": 150103,
+    "Number": 3,
+    "text": "Lam yalid walam yooladu",
+    "RTBC_Id": 4654
+  },
+  {
+    "Id": 150104,
+    "Number": 4,
+    "text": "Walam yakun lahu kufuwan ahadun",
+    "RTBC_Id": 4654
+  }
+]

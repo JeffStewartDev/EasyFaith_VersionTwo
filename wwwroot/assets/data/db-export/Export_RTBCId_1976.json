@@ -1,0 +1,356 @@
+[
+  {
+    "Id": 51978,
+    "Number": 1,
+    "text": "The Lord said to Moses and Aaron,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51979,
+    "Number": 2,
+    "text": "“When anyone has a swelling or a rash or a shiny spot on their skin that may be a defiling skin disease, they must be brought to Aaron the priest or to one of his sons who is a priest.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51980,
+    "Number": 3,
+    "text": "The priest is to examine the sore on the skin, and if the hair in the sore has turned white and the sore appears to be more than skin deep, it is a defiling skin disease. When the priest examines that person, he shall pronounce them ceremonially unclean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51981,
+    "Number": 4,
+    "text": "If the shiny spot on the skin is white but does not appear to be more than skin deep and the hair in it has not turned white, the priest is to isolate the affected person for seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51982,
+    "Number": 5,
+    "text": "On the seventh day the priest is to examine them, and if he sees that the sore is unchanged and has not spread in the skin, he is to isolate them for another seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51983,
+    "Number": 6,
+    "text": "On the seventh day the priest is to examine them again, and if the sore has faded and has not spread in the skin, the priest shall pronounce them clean; it is only a rash. They must wash their clothes, and they will be clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51984,
+    "Number": 7,
+    "text": "But if the rash does spread in their skin after they have shown themselves to the priest to be pronounced clean, they must appear before the priest again.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51985,
+    "Number": 8,
+    "text": "The priest is to examine that person, and if the rash has spread in the skin, he shall pronounce them unclean; it is a defiling skin disease.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51986,
+    "Number": 9,
+    "text": "“When anyone has a defiling skin disease, they must be brought to the priest.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51987,
+    "Number": 10,
+    "text": "The priest is to examine them, and if there is a white swelling in the skin that has turned the hair white and if there is raw flesh in the swelling,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51988,
+    "Number": 11,
+    "text": "it is a chronic skin disease and the priest shall pronounce them unclean. He is not to isolate them, because they are already unclean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51989,
+    "Number": 12,
+    "text": "“If the disease breaks out all over their skin and, so far as the priest can see, it covers all the skin of the affected person from head to foot,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51990,
+    "Number": 13,
+    "text": "the priest is to examine them, and if the disease has covered their whole body, he shall pronounce them clean. Since it has all turned white, they are clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51991,
+    "Number": 14,
+    "text": "But whenever raw flesh appears on them, they will be unclean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51992,
+    "Number": 15,
+    "text": "When the priest sees the raw flesh, he shall pronounce them unclean. The raw flesh is unclean; they have a defiling disease.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51993,
+    "Number": 16,
+    "text": "If the raw flesh changes and turns white, they must go to the priest.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51994,
+    "Number": 17,
+    "text": "The priest is to examine them, and if the sores have turned white, the priest shall pronounce the affected person clean; then they will be clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51995,
+    "Number": 18,
+    "text": "“When someone has a boil on their skin and it heals,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51996,
+    "Number": 19,
+    "text": "and in the place where the boil was, a white swelling or reddish-white spot appears, they must present themselves to the priest.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51997,
+    "Number": 20,
+    "text": "The priest is to examine it, and if it appears to be more than skin deep and the hair in it has turned white, the priest shall pronounce that person unclean. It is a defiling skin disease that has broken out where the boil was.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51998,
+    "Number": 21,
+    "text": "But if, when the priest examines it, there is no white hair in it and it is not more than skin deep and has faded, then the priest is to isolate them for seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 51999,
+    "Number": 22,
+    "text": "If it is spreading in the skin, the priest shall pronounce them unclean; it is a defiling disease.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52000,
+    "Number": 23,
+    "text": "But if the spot is unchanged and has not spread, it is only a scar from the boil, and the priest shall pronounce them clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52001,
+    "Number": 24,
+    "text": "“When someone has a burn on their skin and a reddish-white or white spot appears in the raw flesh of the burn,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52002,
+    "Number": 25,
+    "text": "the priest is to examine the spot, and if the hair in it has turned white, and it appears to be more than skin deep, it is a defiling disease that has broken out in the burn. The priest shall pronounce them unclean; it is a defiling skin disease.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52003,
+    "Number": 26,
+    "text": "But if the priest examines it and there is no white hair in the spot and if it is not more than skin deep and has faded, then the priest is to isolate them for seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52004,
+    "Number": 27,
+    "text": "On the seventh day the priest is to examine that person, and if it is spreading in the skin, the priest shall pronounce them unclean; it is a defiling skin disease.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52005,
+    "Number": 28,
+    "text": "If, however, the spot is unchanged and has not spread in the skin but has faded, it is a swelling from the burn, and the priest shall pronounce them clean; it is only a scar from the burn.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52006,
+    "Number": 29,
+    "text": "“If a man or woman has a sore on their head or chin,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52007,
+    "Number": 30,
+    "text": "the priest is to examine the sore, and if it appears to be more than skin deep and the hair in it is yellow and thin, the priest shall pronounce them unclean; it is a defiling skin disease on the head or chin.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52008,
+    "Number": 31,
+    "text": "But if, when the priest examines the sore, it does not seem to be more than skin deep and there is no black hair in it, then the priest is to isolate the affected person for seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52009,
+    "Number": 32,
+    "text": "On the seventh day the priest is to examine the sore, and if it has not spread and there is no yellow hair in it and it does not appear to be more than skin deep,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52010,
+    "Number": 33,
+    "text": "then the man or woman must shave themselves, except for the affected area, and the priest is to keep them isolated another seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52011,
+    "Number": 34,
+    "text": "On the seventh day the priest is to examine the sore, and if it has not spread in the skin and appears to be no more than skin deep, the priest shall pronounce them clean. They must wash their clothes, and they will be clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52012,
+    "Number": 35,
+    "text": "But if the sore does spread in the skin after they are pronounced clean,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52013,
+    "Number": 36,
+    "text": "the priest is to examine them, and if he finds that the sore has spread in the skin, he does not need to look for yellow hair; they are unclean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52014,
+    "Number": 37,
+    "text": "If, however, the sore is unchanged so far as the priest can see, and if black hair has grown in it, the affected person is healed. They are clean, and the priest shall pronounce them clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52015,
+    "Number": 38,
+    "text": "“When a man or woman has white spots on the skin,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52016,
+    "Number": 39,
+    "text": "the priest is to examine them, and if the spots are dull white, it is a harmless rash that has broken out on the skin; they are clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52017,
+    "Number": 40,
+    "text": "“A man who has lost his hair and is bald is clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52018,
+    "Number": 41,
+    "text": "If he has lost his hair from the front of his scalp and has a bald forehead, he is clean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52019,
+    "Number": 42,
+    "text": "But if he has a reddish-white sore on his bald head or forehead, it is a defiling disease breaking out on his head or forehead.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52020,
+    "Number": 43,
+    "text": "The priest is to examine him, and if the swollen sore on his head or forehead is reddish-white like a defiling skin disease,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52021,
+    "Number": 44,
+    "text": "the man is diseased and is unclean. The priest shall pronounce him unclean because of the sore on his head.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52022,
+    "Number": 45,
+    "text": "“Anyone with such a defiling disease must wear torn clothes, let their hair be unkempt, cover the lower part of their face and cry out, ‘Unclean! Unclean!`",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52023,
+    "Number": 46,
+    "text": "As long as they have the disease they remain unclean. They must live alone; they must live outside the camp.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52024,
+    "Number": 47,
+    "text": "“As for any fabric that is spoiled with a defiling mold—any woolen or linen clothing,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52025,
+    "Number": 48,
+    "text": "any woven or knitted material of linen or wool, any leather or anything made of leather—",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52026,
+    "Number": 49,
+    "text": "if the affected area in the fabric, the leather, the woven or knitted material, or any leather article, is greenish or reddish, it is a defiling mold and must be shown to the priest.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52027,
+    "Number": 50,
+    "text": "The priest is to examine the affected area and isolate the article for seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52028,
+    "Number": 51,
+    "text": "On the seventh day he is to examine it, and if the mold has spread in the fabric, the woven or knitted material, or the leather, whatever its use, it is a persistent defiling mold; the article is unclean.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52029,
+    "Number": 52,
+    "text": "He must burn the fabric, the woven or knitted material of wool or linen, or any leather article that has been spoiled; because the defiling mold is persistent, the article must be burned.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52030,
+    "Number": 53,
+    "text": "“But if, when the priest examines it, the mold has not spread in the fabric, the woven or knitted material, or the leather article,",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52031,
+    "Number": 54,
+    "text": "he shall order that the spoiled article be washed. Then he is to isolate it for another seven days.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52032,
+    "Number": 55,
+    "text": "After the article has been washed, the priest is to examine it again, and if the mold has not changed its appearance, even though it has not spread, it is unclean. Burn it, no matter which side of the fabric has been spoiled.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52033,
+    "Number": 56,
+    "text": "If, when the priest examines it, the mold has faded after the article has been washed, he is to tear the spoiled part out of the fabric, the leather, or the woven or knitted material.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52034,
+    "Number": 57,
+    "text": "But if it reappears in the fabric, in the woven or knitted material, or in the leather article, it is a spreading mold; whatever has the mold must be burned.",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52035,
+    "Number": 58,
+    "text": "Any fabric, woven or knitted material, or any leather article that has been washed and is rid of the mold, must be washed again. Then it will be clean.”",
+    "RTBC_Id": 1976
+  },
+  {
+    "Id": 52036,
+    "Number": 59,
+    "text": "These are the regulations concerning defiling molds in woolen or linen clothing, woven or knitted material, or any leather article, for pronouncing them clean or unclean.",
+    "RTBC_Id": 1976
+  }
+]

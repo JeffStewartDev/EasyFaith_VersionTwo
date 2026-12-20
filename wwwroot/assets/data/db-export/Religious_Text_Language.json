@@ -1,0 +1,74 @@
+[
+  {
+    "Id": 1,
+    "Name": "Arabic",
+    "Other": "",
+    "code": "ar"
+  },
+  {
+    "Id": 2,
+    "Name": "Bengali",
+    "Other": "",
+    "code": "bn"
+  },
+  {
+    "Id": 3,
+    "Name": "Chinese",
+    "Other": "",
+    "code": "zh"
+  },
+  {
+    "Id": 4,
+    "Name": "English",
+    "Other": "",
+    "code": "en"
+  },
+  {
+    "Id": 5,
+    "Name": "Spanish",
+    "Other": "",
+    "code": "es"
+  },
+  {
+    "Id": 6,
+    "Name": "French",
+    "Other": "",
+    "code": "fr"
+  },
+  {
+    "Id": 7,
+    "Name": "Indonesian",
+    "Other": "",
+    "code": "id"
+  },
+  {
+    "Id": 8,
+    "Name": "Russian",
+    "Other": "",
+    "code": "ru"
+  },
+  {
+    "Id": 9,
+    "Name": "Swedish",
+    "Other": "",
+    "code": "sv"
+  },
+  {
+    "Id": 10,
+    "Name": "Turkish",
+    "Other": "",
+    "code": "tr"
+  },
+  {
+    "Id": 11,
+    "Name": "Urdu",
+    "Other": "",
+    "code": "ur"
+  },
+  {
+    "Id": 12,
+    "Name": "Transliteration",
+    "Other": "",
+    "code": "transliteration"
+  }
+]

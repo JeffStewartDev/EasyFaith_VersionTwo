@@ -1,0 +1,206 @@
+[
+  {
+    "Id": 56097,
+    "Number": 1,
+    "text": "The Lord said to Moses and Aaron:",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56098,
+    "Number": 2,
+    "text": "“The Israelites are to camp around the tent of meeting some distance from it, each of them under their standard and holding the banners of their family.”",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56099,
+    "Number": 3,
+    "text": "On the east, toward the sunrise, the divisions of the camp of Judah are to encamp under their standard. The leader of the people of Judah is Nahshon son of Amminadab.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56100,
+    "Number": 4,
+    "text": "His division numbers 74,600.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56101,
+    "Number": 5,
+    "text": "The tribe of Issachar will camp next to them. The leader of the people of Issachar is Nethanel son of Zuar.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56102,
+    "Number": 6,
+    "text": "His division numbers 54,400.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56103,
+    "Number": 7,
+    "text": "The tribe of Zebulun will be next. The leader of the people of Zebulun is Eliab son of Helon.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56104,
+    "Number": 8,
+    "text": "His division numbers 57,400.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56105,
+    "Number": 9,
+    "text": "All the men assigned to the camp of Judah, according to their divisions, number 186,400. They will set out first.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56106,
+    "Number": 10,
+    "text": "On the south will be the divisions of the camp of Reuben under their standard. The leader of the people of Reuben is Elizur son of Shedeur.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56107,
+    "Number": 11,
+    "text": "His division numbers 46,500.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56108,
+    "Number": 12,
+    "text": "The tribe of Simeon will camp next to them. The leader of the people of Simeon is Shelumiel son of Zurishaddai.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56109,
+    "Number": 13,
+    "text": "His division numbers 59,300.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56110,
+    "Number": 14,
+    "text": "The tribe of Gad will be next. The leader of the people of Gad is Eliasaph son of Deuel.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56111,
+    "Number": 15,
+    "text": "His division numbers 45,650.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56112,
+    "Number": 16,
+    "text": "All the men assigned to the camp of Reuben, according to their divisions, number 151,450. They will set out second.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56113,
+    "Number": 17,
+    "text": "Then the tent of meeting and the camp of the Levites will set out in the middle of the camps. They will set out in the same order as they encamp, each in their own place under their standard.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56114,
+    "Number": 18,
+    "text": "On the west will be the divisions of the camp of Ephraim under their standard. The leader of the people of Ephraim is Elishama son of Ammihud.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56115,
+    "Number": 19,
+    "text": "His division numbers 40,500.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56116,
+    "Number": 20,
+    "text": "The tribe of Manasseh will be next to them. The leader of the people of Manasseh is Gamaliel son of Pedahzur.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56117,
+    "Number": 21,
+    "text": "His division numbers 32,200.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56118,
+    "Number": 22,
+    "text": "The tribe of Benjamin will be next. The leader of the people of Benjamin is Abidan son of Gideoni.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56119,
+    "Number": 23,
+    "text": "His division numbers 35,400.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56120,
+    "Number": 24,
+    "text": "All the men assigned to the camp of Ephraim, according to their divisions, number 108,100. They will set out third.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56121,
+    "Number": 25,
+    "text": "On the north will be the divisions of the camp of Dan under their standard. The leader of the people of Dan is Ahiezer son of Ammishaddai.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56122,
+    "Number": 26,
+    "text": "His division numbers 62,700.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56123,
+    "Number": 27,
+    "text": "The tribe of Asher will camp next to them. The leader of the people of Asher is Pagiel son of Okran.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56124,
+    "Number": 28,
+    "text": "His division numbers 41,500.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56125,
+    "Number": 29,
+    "text": "The tribe of Naphtali will be next. The leader of the people of Naphtali is Ahira son of Enan.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56126,
+    "Number": 30,
+    "text": "His division numbers 53,400.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56127,
+    "Number": 31,
+    "text": "All the men assigned to the camp of Dan number 157,600. They will set out last, under their standards.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56128,
+    "Number": 32,
+    "text": "These are the Israelites, counted according to their families. All the men in the camps, by their divisions, number 603,550.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56129,
+    "Number": 33,
+    "text": "The Levites, however, were not counted along with the other Israelites, as the Lord commanded Moses.",
+    "RTBC_Id": 2087
+  },
+  {
+    "Id": 56130,
+    "Number": 34,
+    "text": "So the Israelites did everything the Lord commanded Moses; that is the way they encamped under their standards, and that is the way they set out, each of them with their clan and family.",
+    "RTBC_Id": 2087
+  }
+]

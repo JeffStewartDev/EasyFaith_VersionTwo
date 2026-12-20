@@ -1,0 +1,17 @@
+[
+  {
+    "Id": 1,
+    "Name": "Bible",
+    "Religious_Text_Type_Id": 1
+  },
+  {
+    "Id": 2,
+    "Name": "Quran",
+    "Religious_Text_Type_Id": 2
+  },
+  {
+    "Id": 3,
+    "Name": "Zhuan Falun",
+    "Religious_Text_Type_Id": 3
+  }
+]

@@ -1,20 +1,26 @@
-﻿namespace EasyFaith_Bootstrap.Components.Model
+﻿using System.Text.Json.Serialization;
+
+namespace EasyFaith_Bootstrap.Components.Model
 {
     public class ReligiousTextBookChapterVerse : BaseModel
     {
         [BaseModelDataColumn(ReligiousTextBookChapterVerseColumnConstants.Id)]
+        [JsonPropertyName(ReligiousTextBookChapterVerseColumnConstants.Id)]
         public int Id { get; set; }
 
 
         [BaseModelDataColumn(ReligiousTextBookChapterVerseColumnConstants.Number)]
+        [JsonPropertyName(ReligiousTextBookChapterVerseColumnConstants.Number)]
         public int Number { get; set; }
 
         [BaseModelDataColumn(ReligiousTextBookChapterVerseColumnConstants.Text)]
+        [JsonPropertyName(ReligiousTextBookChapterVerseColumnConstants.Text)]
         public string Text { get; set; } = string.Empty;
 
         [BaseModelDataColumn(ReligiousTextBookChapterVerseColumnConstants.RtbcId)]
+        [JsonPropertyName(ReligiousTextBookChapterVerseColumnConstants.RtbcId)]
         public int RtbcId { get; set; }
-
+        
         public override string GetSelectStatement() => @$"
 SELECT
 [{ReligiousTextBookChapterVerseColumnConstants.Id}],

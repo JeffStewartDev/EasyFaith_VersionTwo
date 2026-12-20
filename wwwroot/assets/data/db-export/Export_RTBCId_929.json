@@ -1,0 +1,338 @@
+[
+  {
+    "Id": 26096,
+    "Number": 1,
+    "text": "These are the journeys of the children of Israel, which went forth out of the land of Egypt with their armies under the hand of Moses and Aaron.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26097,
+    "Number": 2,
+    "text": "And Moses wrote their goings out according to their journeys by the commandment of the LORD: and these are their journeys according to their goings out.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26098,
+    "Number": 3,
+    "text": "And they departed from Rameses in the first month, on the fifteenth day of the first month; on the morrow after the passover the children of Israel went out with an high hand in the sight of all the Egyptians.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26099,
+    "Number": 4,
+    "text": "For the Egyptians buried all their firstborn, which the LORD had smitten among them: upon their gods also the LORD executed judgments.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26100,
+    "Number": 5,
+    "text": "And the children of Israel removed from Rameses, and pitched in Succoth.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26101,
+    "Number": 6,
+    "text": "And they departed from Succoth, and pitched in Etham, which is in the edge of the wilderness.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26102,
+    "Number": 7,
+    "text": "And they removed from Etham, and turned again unto Pihahiroth, which is before Baalzephon: and they pitched before Migdol.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26103,
+    "Number": 8,
+    "text": "And they departed from before Pihahiroth, and passed through the midst of the sea into the wilderness, and went three days' journey in the wilderness of Etham, and pitched in Marah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26104,
+    "Number": 9,
+    "text": "And they removed from Marah, and came unto Elim: and in Elim were twelve fountains of water, and threescore and ten palm trees; and they pitched there.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26105,
+    "Number": 10,
+    "text": "And they removed from Elim, and encamped by the Red sea.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26106,
+    "Number": 11,
+    "text": "And they removed from the Red sea, and encamped in the wilderness of Sin.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26107,
+    "Number": 12,
+    "text": "And they took their journey out of the wilderness of Sin, and encamped in Dophkah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26108,
+    "Number": 13,
+    "text": "And they departed from Dophkah, and encamped in Alush.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26109,
+    "Number": 14,
+    "text": "And they removed from Alush, and encamped at Rephidim, where was no water for the people to drink.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26110,
+    "Number": 15,
+    "text": "And they departed from Rephidim, and pitched in the wilderness of Sinai.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26111,
+    "Number": 16,
+    "text": "And they removed from the desert of Sinai, and pitched at Kibrothhattaavah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26112,
+    "Number": 17,
+    "text": "And they departed from Kibrothhattaavah, and encamped at Hazeroth.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26113,
+    "Number": 18,
+    "text": "And they departed from Hazeroth, and pitched in Rithmah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26114,
+    "Number": 19,
+    "text": "And they departed from Rithmah, and pitched at Rimmonparez.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26115,
+    "Number": 20,
+    "text": "And they departed from Rimmonparez, and pitched in Libnah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26116,
+    "Number": 21,
+    "text": "And they removed from Libnah, and pitched at Rissah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26117,
+    "Number": 22,
+    "text": "And they journeyed from Rissah, and pitched in Kehelathah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26118,
+    "Number": 23,
+    "text": "And they went from Kehelathah, and pitched in mount Shapher.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26119,
+    "Number": 24,
+    "text": "And they removed from mount Shapher, and encamped in Haradah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26120,
+    "Number": 25,
+    "text": "And they removed from Haradah, and pitched in Makheloth.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26121,
+    "Number": 26,
+    "text": "And they removed from Makheloth, and encamped at Tahath.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26122,
+    "Number": 27,
+    "text": "And they departed from Tahath, and pitched at Tarah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26123,
+    "Number": 28,
+    "text": "And they removed from Tarah, and pitched in Mithcah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26124,
+    "Number": 29,
+    "text": "And they went from Mithcah, and pitched in Hashmonah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26125,
+    "Number": 30,
+    "text": "And they departed from Hashmonah, and encamped at Moseroth.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26126,
+    "Number": 31,
+    "text": "And they departed from Moseroth, and pitched in Benejaakan.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26127,
+    "Number": 32,
+    "text": "And they removed from Benejaakan, and encamped at Horhagidgad.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26128,
+    "Number": 33,
+    "text": "And they went from Horhagidgad, and pitched in Jotbathah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26129,
+    "Number": 34,
+    "text": "And they removed from Jotbathah, and encamped at Ebronah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26130,
+    "Number": 35,
+    "text": "And they departed from Ebronah, and encamped at Eziongaber.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26131,
+    "Number": 36,
+    "text": "And they removed from Eziongaber, and pitched in the wilderness of Zin, which is Kadesh.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26132,
+    "Number": 37,
+    "text": "And they removed from Kadesh, and pitched in mount Hor, in the edge of the land of Edom.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26133,
+    "Number": 38,
+    "text": "And Aaron the priest went up into mount Hor at the commandment of the LORD, and died there, in the fortieth year after the children of Israel were come out of the land of Egypt, in the first day of the fifth month.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26134,
+    "Number": 39,
+    "text": "And Aaron was an hundred and twenty and three years old when he died in mount Hor.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26135,
+    "Number": 40,
+    "text": "And king Arad the Canaanite, which dwelt in the south in the land of Canaan, heard of the coming of the children of Israel.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26136,
+    "Number": 41,
+    "text": "And they departed from mount Hor, and pitched in Zalmonah.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26137,
+    "Number": 42,
+    "text": "And they departed from Zalmonah, and pitched in Punon.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26138,
+    "Number": 43,
+    "text": "And they departed from Punon, and pitched in Oboth.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26139,
+    "Number": 44,
+    "text": "And they departed from Oboth, and pitched in Ijeabarim, in the border of Moab.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26140,
+    "Number": 45,
+    "text": "And they departed from Iim, and pitched in Dibongad.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26141,
+    "Number": 46,
+    "text": "And they removed from Dibongad, and encamped in Almondiblathaim.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26142,
+    "Number": 47,
+    "text": "And they removed from Almondiblathaim, and pitched in the mountains of Abarim, before Nebo.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26143,
+    "Number": 48,
+    "text": "And they departed from the mountains of Abarim, and pitched in the plains of Moab by Jordan near Jericho.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26144,
+    "Number": 49,
+    "text": "And they pitched by Jordan, from Bethjesimoth even unto Abelshittim in the plains of Moab.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26145,
+    "Number": 50,
+    "text": "And the LORD spake unto Moses in the plains of Moab by Jordan near Jericho, saying,",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26146,
+    "Number": 51,
+    "text": "Speak unto the children of Israel, and say unto them, When ye are passed over Jordan into the land of Canaan;",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26147,
+    "Number": 52,
+    "text": "Then ye shall drive out all the inhabitants of the land from before you, and destroy all their pictures, and destroy all their molten images, and quite pluck down all their high places:",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26148,
+    "Number": 53,
+    "text": "And ye shall dispossess the inhabitants of the land, and dwell therein: for I have given you the land to possess it.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26149,
+    "Number": 54,
+    "text": "And ye shall divide the land by lot for an inheritance among your families: and to the more ye shall give the more inheritance, and to the fewer ye shall give the less inheritance: every man's inheritance shall be in the place where his lot falleth; according to the tribes of your fathers ye shall inherit.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26150,
+    "Number": 55,
+    "text": "But if ye will not drive out the inhabitants of the land from before you; then it shall come to pass, that those which ye let remain of them shall be pricks in your eyes, and thorns in your sides, and shall vex you in the land wherein ye dwell.",
+    "RTBC_Id": 929
+  },
+  {
+    "Id": 26151,
+    "Number": 56,
+    "text": "Moreover it shall come to pass, that I shall do unto you, as I thought to do unto them.",
+    "RTBC_Id": 929
+  }
+]

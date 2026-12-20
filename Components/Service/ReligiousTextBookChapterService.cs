@@ -13,7 +13,7 @@ namespace EasyFaith_Bootstrap.Components.Service
         {
             try
             {
-            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>("assets/data/IEnumerable_ReligiousTextBookChapter.json") ?? [];
+            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>("assets/data/db-export/Religious_Text_Book_Chapter.json") ?? [];
 
             }
             catch (Exception ex)
