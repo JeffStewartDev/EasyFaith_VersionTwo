@@ -66,7 +66,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 try
                 {
                     await JS.InvokeVoidAsync("setDotNetHelperVerseViewerComponent", dotNetHelperVersesViewer, RangeValue);
-
                 }
                 catch (Exception ex)
                 {
@@ -102,6 +101,18 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             }
             ResetVerseList();
             IsSpeechSupported = await GetIsLanguageSupported();
+            if (IsSpeechSupported ?? false)
+            {
+                try
+                {
+                    // Note: JS is checked in the GetIsLanguageSupported() call.
+                    await JS!.InvokeVoidAsync("setVoiceLanguage", $"{SelectedReligiousTextLanguage?.Code}");
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
+            }
             Verses = SelectedToBeReadCollection?.SelectedReligiousTextBookChapterVerses.OrderBy(x => x.Number).ToList() ?? [];
             CanPrint = (SelectedToBeReadCollection?.SelectedReligiousTextType?.Name ?? string.Empty) != "Zhuan Falun";
             StateHasChanged();
@@ -200,7 +211,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                         try
                         {
                             await JS.InvokeVoidAsync("performToast");
-
                         }
                         catch (Exception ex)
                         {
