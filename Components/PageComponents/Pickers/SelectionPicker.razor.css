@@ -42,6 +42,25 @@
 
 
 @media only print {
+    .show {
+        display: none;
+        visibility: hidden;
+        opacity: 0.0;
+    }
+    
+    .offcanvas-backdrop {
+        display: none;
+        visibility: hidden;
+        opacity: 0.0;
+    }
+    
+    
+    .fade {
+        display: none;
+        visibility: hidden;
+        opacity: 0.0;
+    }
+    
     .hidden-item-on-print {
         display: none;
         visibility: hidden;

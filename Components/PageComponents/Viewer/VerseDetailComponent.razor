@@ -34,10 +34,14 @@
 
 @if (CanPrint ?? false)
 {
-    <div class="print-only">
-        <span class="@(IsReading ? "verse-card-focus" : string.Empty)  " style="color:black;">
-            Verse&nbsp;@Verse.Number
-        </span>
-        <p class="card-text @($"display-{VerseSize} ")" style="color:black;">@Verse.Text</p>
+    <div class="print-only col-12  m-0 p-1">
+        <div class="card m-0 p-1 ">
+            <div class="card-body m-0 p-1">
+                <span class=" " style="">
+                    <strong>Verse&nbsp;@(Verse.Number): &nbsp;</strong>
+                </span>
+                <span class=" @($"fs-{VerseSize} ")" style="">@Verse.Text</span>
+            </div>
+        </div>
     </div>
 }
