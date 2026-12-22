@@ -68,7 +68,7 @@ function setLanguageDefaultVoices() {
 
     for (var i = 0; i < speech_voice_collection.length; i++) {
         if (speech_voice_collection[i].voice.default) {
-            selectedLang = speech_voice_collection[i].voiceLang;
+            // selectedLang = speech_voice_collection[i].voiceLang;
             selected_language_speech_voice_collection.push(new voice_item(speech_voice_collection[i].voiceLang, speech_voice_collection[i].voice.voiceURI));
         }
     }
