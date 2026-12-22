@@ -22,7 +22,22 @@ class verse_to_speak {
     }
 }
 
-
+class SpeechVoiceItem {
+    constructor(voiceValue) {
+        if (voiceValue) {
+            if (voiceValue.default == undefined) {
+                this.Default = voiceValue.Default;
+            } else {
+                this.Default = voiceValue.default;
+            }
+            this.lang = voiceValue.lang;
+            this.localService = voiceValue.localService;
+            this.name = voiceValue.name;
+            this.voiceURI = voiceValue.voiceURI;
+            this.voiceValue = JSON.stringify(voiceValue);
+        }
+    }
+}
 
 
 const get_selected_language_speech_voice_collection = () => JSON.parse(localStorage.getItem('selected_language_speech_voice_collection'));
@@ -51,19 +66,59 @@ window.onError = (value) => {
 
 
 
+function getAllVoices() {
+    let collection = [];
+    let voices = synth.getVoices();
+    if (!voices) { return; }
+    for (var i = 0; i < voices.length; i++) {
+        collection.push(new SpeechVoiceItem(voices[i]));
+    }
+    // return JSON.stringify(collection);
+    return collection;
+};
+
+
+
+
+
+function getSelectedLanguageVoice(lang = "en") {
+    let voiceItm = getSpeakingVoice(lang);
+    let result = new SpeechVoiceItem(voiceItm.voice);
+    return result;
+};
+
+
+
+
 
 
 // set_selected_language_speech_voice_collection([]);
 // set_speech_voice_collection([]);
 // set_selectedLang("en");
 var verseCollection = [];
-var utterPitch = 1;
-var utterRate = 1;
+var utterPitch = 1.0;
+var utterRate = 1.0;
 var dotNetHelperVerseDetailComponent;
 const synth = window.speechSynthesis;
 
 
+function setSpeechSpeed(speed) {
+    utterRate = speed;
+};
 
+
+function setSpeechPitch(pitch) {
+    utterPitch = pitch;
+};
+
+
+function getSpeechPitch() {
+    return utterPitch;
+}
+
+function getSpeechSpeed() {
+    return utterRate;
+}
 
 function setDotNetHelperVerseDetailComponent(value) {
     dotNetHelperVerseDetailComponent = value;
@@ -120,6 +175,39 @@ function setLanguageDefaultVoices() {
 }
 
 
+function setDefaultLanguageVoiceNet(lang, voiceItem) {
+    // if (!get_selected_language_speech_voice_collection()) {
+    //     set_selected_language_speech_voice_collection([]);
+    // }
+
+    let collection = get_selected_language_speech_voice_collection();
+    if (!collection) {
+        collection = [];
+    }
+
+    for (var i = 0; i < collection.length; i++) {
+        if (collection[i] && collection[i].lang.toLowerCase().startsWith(lang.toLowerCase())) {
+            delete collection[i];
+        }
+    }
+
+    if (voiceItem) {
+        collection.push(new voice_item(voiceItem.lang, voiceItem.voiceURI));
+    }
+
+
+    let result = [];
+
+    for (var i = 0; i < collection.length; i++) {
+        if (collection[i]) {
+            result.push(collection[i]);
+        }
+    }
+
+    set_selected_language_speech_voice_collection(result);
+}
+
+
 function setDefaultLanguageVoice(lang, voiceItem) {
     // if (!get_selected_language_speech_voice_collection()) {
     //     set_selected_language_speech_voice_collection([]);
@@ -131,7 +219,7 @@ function setDefaultLanguageVoice(lang, voiceItem) {
     }
 
     for (var i = 0; i < collection.length; i++) {
-        if (collection[i].lang.toLowerCase().startsWith(lang.toLowerCase())) {
+        if (collection[i] && collection[i].lang.toLowerCase().startsWith(lang.toLowerCase())) {
             delete collection[i];
         }
     }
@@ -139,7 +227,16 @@ function setDefaultLanguageVoice(lang, voiceItem) {
     if (voiceItem) {
         collection.push(new voice_item(voiceItem.voice.lang, voiceItem.voice.voiceURI));
     }
-    set_selected_language_speech_voice_collection(collection);
+
+    let result = [];
+
+    for (var i = 0; i < collection.length; i++) {
+        if (collection[i]) {
+            result.push(collection[i]);
+        }
+    }
+
+    set_selected_language_speech_voice_collection(result);
 }
 
 function getLanguageDefaultVoice(lang = 'en') {
@@ -351,3 +448,25 @@ function readVerse(verseValue) {
 }
 
 
+
+function getIsLanguageSupported(lang) {
+    let voices = getAllVoices();
+    if (!voices) {
+        return false;
+    }
+
+    let voiceValue = voices.find(function (e) {
+        //return e.lang.toLowerCase().startsWith(lang.toLowerCase())
+        return e.lang.toLowerCase().startsWith(lang.toLowerCase())
+    });
+    var result = new SpeechVoiceItem(voiceValue);
+    return result;
+}
+
+function performToast() {
+    let toastElList = document.querySelectorAll('#speechErrorToast');
+    if (toastElList && toastElList.length > 0) {
+        let toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastElList[0]);
+        toastBootstrap.show();
+    }
+}

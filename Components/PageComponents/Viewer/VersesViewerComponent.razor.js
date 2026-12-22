@@ -1,9 +1,12 @@
 ﻿
 var dotNetHelperVerseViewerComponent;
-const verseViewerComponentSynth = window.speechSynthesis;
 
 var rangeInput;
 var rangeOutput;
+var textRangeSpeed;
+var textSpeedRangeValue;
+var textRangePitch;
+var textPitchRangeValue;
 
 function setDotNetHelperVerseViewerComponent(value, defaultvalue) {
     dotNetHelperVerseViewerComponent = value;
@@ -23,43 +26,48 @@ function setDotNetHelperVerseViewerComponent(value, defaultvalue) {
             }
         });
     }
+
+    textRangeSpeed = document.querySelector('#textRangeSpeed');
+    textSpeedRangeValue = document.querySelector('#textSpeedRangeValue');
+
+    if (textRangeSpeed && textSpeedRangeValue) {
+        textRangeSpeed.value = getSpeechSpeed();
+        textSpeedRangeValue.textContent = textRangeSpeed.value;
+
+        textRangeSpeed.addEventListener('input', function () {
+            textSpeedRangeValue.textContent = this.value;
+            try {
+                setSpeechSpeed(this.valueAsNumber);
+            } catch (e) {
+
+            }
+        });
+    }
+
+
+    textRangePitch = document.querySelector('#textRangePitch');
+    textPitchRangeValue = document.querySelector('#textPitchRangeValue');
+
+
+    if (textRangePitch && textPitchRangeValue) {
+        textRangePitch.value = getSpeechPitch();
+        textPitchRangeValue.textContent = textRangePitch.value;
+
+        textRangePitch.addEventListener('input', function () {
+            textPitchRangeValue.textContent = this.value;
+            try {
+                setSpeechPitch(this.valueAsNumber);
+            } catch (e) {
+
+            }
+        });
+    }
+
 }
 
 window.setSizeRange = (val) => {
     return dotNetHelperVerseViewerComponent.invokeMethodAsync('SetSizeRange', val);
 };
 
-function getIsLanguageSupported(lang) {
-    let voices = window.speechSynthesis.getVoices();
-    if (!voices) {
-        return false;
-    }
 
-    let voiceValue = voices.find(function (e) {
-        //return e.lang.toLowerCase().startsWith(lang.toLowerCase())
-        return e.lang.toLowerCase().startsWith(lang.toLowerCase())
-    });
-    var result = new SpeechVoiceItem(voiceValue);
-    return result;
-}
-class SpeechVoiceItem {
-    constructor(voiceValue) {
-        if (voiceValue) {
-            this.Default = voiceValue.default;
-            this.Lang = voiceValue.lang;
-            this.IsLocalService = voiceValue.localService;
-            this.Name = voiceValue.name;
-            this.VoiceUri = voiceValue.voiceURI;
-            this.VoiceItem = voiceValue;
-        }
-    }
-}
-
-function performToast() {
-    let toastElList = document.querySelectorAll('#speechErrorToast');
-    if (toastElList && toastElList.length > 0) {
-        let toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastElList[0]);
-        toastBootstrap.show();
-    }
-}
 

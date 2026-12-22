@@ -16,6 +16,7 @@
 		<AssemblyVersion>2.0</AssemblyVersion>
 		<FileVersion>2.0</FileVersion>
 		<AssemblyTitle>Easy Faith</AssemblyTitle>
+		<PublishAot>False</PublishAot>
 	</PropertyGroup>
 
 	<ItemGroup>

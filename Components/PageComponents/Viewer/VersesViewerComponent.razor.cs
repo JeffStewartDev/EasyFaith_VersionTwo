@@ -30,6 +30,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         }
 
         public ReligiousTextLanguage? SelectedReligiousTextLanguage { get => SelectedToBeReadCollection?.SelectedReligiousTextLanguage; }
+        public string SelectedLanguageString { get => SelectedReligiousTextLanguage?.Code ?? string.Empty; }
         private DotNetObjectReference<VersesViewerComponent>? dotNetHelperVersesViewer;
         public bool? IsSpeechSupported { get; set; }
 
@@ -48,6 +49,8 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
 
         public bool IsDotNetHelperSet { get; set; } = false;
         public SpeechVoiceItem? SelectedSpeechVoiceItem { get; set; }
+        public List<SpeechVoiceItem> AllVoices { get; set; } = [];
+
         private const string DefaultErrorMessage = "Speech failed. Selected voice is only available online. Are you online?";
         private string ErrorMessage = DefaultErrorMessage;
 
@@ -57,6 +60,10 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         protected override async Task OnAfterRenderAsync(bool firstRender)
         {
             await base.OnAfterRenderAsync(firstRender);
+            if (firstRender)
+            {
+                await SetAllVoices();
+            }
         }
         protected async Task SetDotNetHelper()
         {
@@ -80,8 +87,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             {
                 try
                 {
-                    SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
-                    return !string.IsNullOrWhiteSpace(SelectedSpeechVoiceItem?.Lang);
+                    SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getSelectedLanguageVoice", SelectedReligiousTextLanguage.Code);
+                    // SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
+                    return !string.IsNullOrWhiteSpace(SelectedSpeechVoiceItem?.lang);
                 }
                 catch (Exception ex)
                 {
@@ -90,6 +98,23 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             }
             return false;
         }
+
+        public async Task SetAllVoices()
+        {
+            if (JS != null)
+            {
+                try
+                {
+                    AllVoices = (await JS.InvokeAsync<List<SpeechVoiceItem>>("getAllVoices")) ?? [];
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
+            }
+        }
+
+
 
 
         public async Task DisplayVerses()
@@ -201,11 +226,11 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
             if (!verseItem.IsSuccessfulRead)
             {
                 IsReadingAll = false;
-                if (SelectedSpeechVoiceItem?.IsLocalService != null && !SelectedSpeechVoiceItem.IsLocalService.Value)
+                if (SelectedSpeechVoiceItem?.localService != null && !SelectedSpeechVoiceItem.localService.Value)
                 {
                     ErrorMessage = SelectedSpeechVoiceItem == null
                         ? DefaultErrorMessage
-                        : $"Speech failed. Selected voice [{SelectedSpeechVoiceItem.Name}] is only available online. Are you online?";
+                        : $"Speech failed. Selected voice [{SelectedSpeechVoiceItem.name}] is only available online. Are you online?";
                     if (JS != null)
                     {
                         try
@@ -236,6 +261,24 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
         {
             RangeValue = value;
             StateHasChanged();
+        }
+
+
+        private async Task SetDefaultLanguageVoice(SpeechVoiceItem item)
+        {
+            // setDefaultLanguageVoice(lang, voiceItem)
+            if (JS != null && SelectedReligiousTextLanguage != null)
+            {
+                try
+                {
+                    await JS.InvokeVoidAsync("setDefaultLanguageVoiceNet", SelectedReligiousTextLanguage.Code, item);
+                    SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getSelectedLanguageVoice", SelectedReligiousTextLanguage.Code);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error: [{ex.Message}]");
+                }
+            }
         }
 
         public void Dispose() => dotNetHelperVersesViewer?.Dispose();

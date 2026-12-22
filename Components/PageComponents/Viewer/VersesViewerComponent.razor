@@ -1,4 +1,5 @@
-﻿@inject NavigationManager _navman
+﻿@using EasyFaith_Bootstrap.Components.Model
+@inject NavigationManager _navman
 @if ((Verses ?? []).Count() > 0)
 {
     <div data-bs-spy="scroll"
@@ -8,7 +9,7 @@
             <div class="row container mx-auto my-auto  hidden-item-on-print w-75">
                 @if (IsSpeechSupported ?? false)
                 {
-                            
+
                     <div class="col col-6 d-flex justify-content-center ">
                         @if (IsReadingAll)
                         {
@@ -41,24 +42,68 @@
                             aria-expanded="true"
                             aria-controls="VerseViewerSettingsAccordioncollapseOne">
                         <span class="h2 my-auto">Settings</span>
-                        
+
                     </button>
-
-
-
                 </div>
                 <div class="col-12">
                     <div class="accordion accordion-flush" id="VerseViewerSettingsAccordion">
                         <div class="accordion-item">
                             <div id="VerseViewerSettingsAccordioncollapseOne" class="accordion-collapse collapse " data-bs-parent="#VerseViewerSettingsAccordion">
                                 <div class="accordion-body">
-                                    <div class="card my-2">
+                                    <div class="card my-2 col-12">
                                         <div class="card-body">
                                             <div class="d-flex justify-content-evenly">
-                                                <h5 class="card-title">Text Size</h5>
-                                                <output for="textRange4" id="textRangeValue" aria-hidden="true"></output>
+                                                <span class="card-title h2">Text Size</span>
+                                                <output class=" h2" for="textRange4" id="textRangeValue" aria-hidden="true"></output>
                                             </div>
                                             <input type="Range" class="form-range" min="1" max="6" value="1" step="1" id="textRange4">
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="card my-2">
+                                                <div class="card-body">
+                                                    <div class="d-flex justify-content-evenly">
+                                                        <span class="card-title h2">Speed</span>
+                                                        <output class=" h2" for="textRangeSpeed" id="textSpeedRangeValue" aria-hidden="true"></output>
+                                                    </div>
+                                                    <input type="Range" class="form-range" min="0" max="2" value="1" step="0.25" id="textRangeSpeed">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="card my-2">
+                                                <div class="card-body">
+                                                    <div class="d-flex justify-content-evenly">
+                                                        <span class="card-title h2">Pitch</span>
+                                                        <output class=" h2" for="textRangePitch" id="textPitchRangeValue" aria-hidden="true"></output>
+                                                    </div>
+                                                    <input type="Range" class="form-range" min="0" max="2" value="1" step="0.25" id="textRangePitch">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card my-2 col-12 overflo">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-evenly">
+                                                <span class="card-title h2">Voice</span>
+                                            </div>
+                                            <div class="btn-group col-12">
+                                                <button class="btn btn-lg btn-secondary flex-fill h1 align-middle my-2 dropdown-toggle"
+                                                        type="button"
+                                                        data-bs-toggle="dropdown"
+                                                        aria-expanded="false">
+                                                    <span class="h2 my-auto">
+                                                        @(SelectedSpeechVoiceItem?.name ?? "Select Voice")
+                                                    </span>
+                                                </button>
+                                                <ul class="dropdown-menu  col-12">
+                                                    @foreach (var item in AllVoices.Where(x => (x.lang ?? string.Empty).StartsWith(SelectedLanguageString)))
+                                                    {
+                                                        <li><div class="btn btn-lg dropdown-item @( SelectedSpeechVoiceItem?.voiceURI == item.voiceURI ? " active " : string.Empty ) " @onclick="async () => await SetDefaultLanguageVoice(item)"><h2>@item.ToString()</h2></div></li>
+                                                    }
+                                                </ul>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
@@ -73,13 +118,13 @@
             @if (CanPrint ?? false)
             {
                 <div class="print-only">
-                    <span class="fs-3" style="color:black;">@SelectedToBeReadCollection?.ToString()</span>
+                    <span class="fs-3" style="">@SelectedToBeReadCollection?.ToString()</span>
                 </div>
             }
             else if ((SelectedToBeReadCollection?.SelectedReligiousTextType?.Name ?? string.Empty) == "Zhuan Falun")
             {
                 <div class="print-only">
-                    <span class="fs-1" style="color:black;">
+                    <span class="fs-1" style="">
                         Please visit <a href="https://www.falundafa.org/">https://www.falundafa.org/</a> to print the <strong>Zhuan Falun</strong>, 2018 English Edition, by Hongzhi Li.
                     </span>
                 </div>
@@ -101,12 +146,8 @@
                                           FaithTextString="@SelectedToBeReadCollection?.ToString()" />
                 }
             </div>
-
         </div>
     </div>
-
-
-
 
     <div id="speechErrorToast"
          class="toast position-absolute bottom-0 end-0 mb-5 me-5 "
