@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 3114,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 179,
+    "Number": 1,
+    "Description": "Chapter 1: Spanish language version of the book of Nahum, in the Reina–Valera version of the Bible."
+  },
+  {
+    "Id": 3115,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 179,
+    "Number": 2,
+    "Description": "Chapter 2: Spanish language version of the book of Nahum, in the Reina–Valera version of the Bible."
+  },
+  {
+    "Id": 3116,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 179,
+    "Number": 3,
+    "Description": "Chapter 3: Spanish language version of the book of Nahum, in the Reina–Valera version of the Bible."
+  }
+]

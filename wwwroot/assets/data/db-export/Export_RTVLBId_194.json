@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 3498,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 194,
+    "Number": 1,
+    "Description": "Chapter 1: Spanish language version of the book of Sofonías, in the Reina–Valera version of the Bible."
+  },
+  {
+    "Id": 3499,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 194,
+    "Number": 2,
+    "Description": "Chapter 2: Spanish language version of the book of Sofonías, in the Reina–Valera version of the Bible."
+  },
+  {
+    "Id": 3500,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 194,
+    "Number": 3,
+    "Description": "Chapter 3: Spanish language version of the book of Sofonías, in the Reina–Valera version of the Bible."
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 1885,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 105,
+    "Number": 1,
+    "Description": "Chapter 1: English language version of the book of Joel, in the NIV version of the Bible."
+  },
+  {
+    "Id": 1886,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 105,
+    "Number": 2,
+    "Description": "Chapter 2: English language version of the book of Joel, in the NIV version of the Bible."
+  },
+  {
+    "Id": 1887,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 105,
+    "Number": 3,
+    "Description": "Chapter 3: English language version of the book of Joel, in the NIV version of the Bible."
+  }
+]

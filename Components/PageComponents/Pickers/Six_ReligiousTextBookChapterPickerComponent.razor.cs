@@ -77,6 +77,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 try
                 {
                     _loadingChapters = true;
+                    StateHasChanged();
                     ReligiousTextVersionLanguageBooks = await ReligiousTextVersionLanguageBookService.GetAsync(
                         new ReligiousTextVersionLanguageBookFilter() { ReligiousTextVersionId = SelectedToBeReadCollection.SelectedReligiousTextVersion?.Id }, Http);
                 }
@@ -92,6 +93,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 try
                 {
                     _loadingChapters = true;
+                    StateHasChanged();
                     var selectedBooks = ReligiousTextVersionLanguageBooks.Where(x => x.ReligiousTextVersionId == SelectedToBeReadCollection.SelectedReligiousTextVersion.Id &&
                 x.ReligiousTextLanguageId == SelectedToBeReadCollection.SelectedReligiousTextLanguage.Id &&
                 x.BookId == SelectedToBeReadCollection.SelectedReligiousTextBook.Id

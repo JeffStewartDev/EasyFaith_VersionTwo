@@ -16,6 +16,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         public bool IsSet { get; set; }
         public bool IsAutoSet { get; set; }
+        public bool IsLoading { get; set; }
 
 
         // Parameters
@@ -26,11 +27,12 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         [Parameter]
         public required SelectedToBeReadCollection SelectedToBeReadCollection { get; set; }
 
-        public bool IsDisplay { 
-            get => 
-                    SelectedToBeReadCollection.SelectedReligiousTextType != null 
-                    && ReligiousTextCategories.Count() > 1 
-                    && SelectedToBeReadCollection.SelectedReligiousTextCategory == null; 
+        public bool IsDisplay
+        {
+            get =>
+                    SelectedToBeReadCollection.SelectedReligiousTextType != null
+                    && ReligiousTextCategories.Count() > 1
+                    && SelectedToBeReadCollection.SelectedReligiousTextCategory == null;
         }
 
         //public int? ReligiousTextCategoryId { get; set; }
@@ -53,32 +55,41 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         public async Task Refresh()
         {
-            // START: Religious Text Categories
-            if (
-                !ReligiousTextCategories.Any() 
-                && 
+            try
+            {
+                IsLoading = true;
+                StateHasChanged();
+                // START: Religious Text Categories
+                if (
+                !ReligiousTextCategories.Any()
+                &&
                 SelectedToBeReadCollection.SelectedReligiousTextType != null
                 )
-            {
-                ReligiousTextCategories = await ReligiousTextCategoryService.GetAsync(
-                    new ReligiousTextCategoryFilter() { ReligiousTextTypeId = SelectedToBeReadCollection.SelectedReligiousTextType.Id }, Http);
-            }
+                {
+                    ReligiousTextCategories = await ReligiousTextCategoryService.GetAsync(
+                        new ReligiousTextCategoryFilter() { ReligiousTextTypeId = SelectedToBeReadCollection.SelectedReligiousTextType.Id }, Http);
+                }
 
-            //if (SelectedToBeReadCollection.SelectedReligiousTextCategory == null && ReligiousTextCategoryId != null)
-            //{
-            //    SelectedToBeReadCollection.SelectedReligiousTextCategory = ReligiousTextCategories.FirstOrDefault(x => x.Id == ReligiousTextCategoryId);
-            //}
+                //if (SelectedToBeReadCollection.SelectedReligiousTextCategory == null && ReligiousTextCategoryId != null)
+                //{
+                //    SelectedToBeReadCollection.SelectedReligiousTextCategory = ReligiousTextCategories.FirstOrDefault(x => x.Id == ReligiousTextCategoryId);
+                //}
 
-            if (SelectedToBeReadCollection.SelectedReligiousTextCategory == null && ReligiousTextCategories.Count() == 1)
-            {
-                SelectedToBeReadCollection.SelectedReligiousTextCategory = ReligiousTextCategories.FirstOrDefault();
-                // CleanReadCollection();
-                IsSet = SelectedToBeReadCollection.SelectedReligiousTextCategory != null;
-                IsAutoSet = true;
-                StateHasChanged();
-                await OnChanged.InvokeAsync();
+                if (SelectedToBeReadCollection.SelectedReligiousTextCategory == null && ReligiousTextCategories.Count() == 1)
+                {
+                    SelectedToBeReadCollection.SelectedReligiousTextCategory = ReligiousTextCategories.FirstOrDefault();
+                    // CleanReadCollection();
+                    IsSet = SelectedToBeReadCollection.SelectedReligiousTextCategory != null;
+                    IsAutoSet = true;
+                    StateHasChanged();
+                    await OnChanged.InvokeAsync();
+                }
+                // END: Religious Text Categories
             }
-            // END: Religious Text Categories
+            finally
+            {
+                IsLoading = false;
+            }
         }
 
 

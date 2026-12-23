@@ -83,6 +83,9 @@ function getAllVoices() {
 
 function getSelectedLanguageVoice(lang = "en") {
     let voiceItm = getSpeakingVoice(lang);
+    if (!voiceItm) {
+        return;
+    }
     let result = new SpeechVoiceItem(voiceItm.voice);
     return result;
 };
@@ -350,7 +353,7 @@ function addToVerseCollection(verseId, verseText) {
     });
 
     if (!verseValue) {
-        verseCollection.push(new verse_to_speak(verseId, verseText));
+        verseCollection.push(new verse_to_speak(verseId, verseText.replace("\`","\'")));
     }
 
 }

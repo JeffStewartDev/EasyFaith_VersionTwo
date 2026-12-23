@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 2376,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 132,
+    "Number": 1,
+    "Description": "Chapter 1: English language version of the book of Zephaniah, in the NIV version of the Bible."
+  },
+  {
+    "Id": 2377,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 132,
+    "Number": 2,
+    "Description": "Chapter 2: English language version of the book of Zephaniah, in the NIV version of the Bible."
+  },
+  {
+    "Id": 2378,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 132,
+    "Number": 3,
+    "Description": "Chapter 3: English language version of the book of Zephaniah, in the NIV version of the Bible."
+  }
+]

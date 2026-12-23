@@ -1,5 +1,5 @@
 ﻿@* Version *@
-@if ( IsDisplay)
+@if (IsDisplay)
 {
     <div class="container text-center bg-body-secondary p-5 border border-primary rounded-2">
         <h1>Select version:</h1>
@@ -23,6 +23,33 @@
             </nav>
         </div>
     </div>
+}
+else if (IsLoading)
+{
+    <div class="container">
+        <div class="row">
+            <div class="d-grid m-2 p-2 col mx-auto">
+                <span class="h1">
+                    Loading Versions
+                    <span class="spinner-border text-primary h1" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </span>
+                </span>
+                <br />
+                <span class="h3">
+                    (The first time will take longer)
+                </span>
+            </div>
+        </div>
 
+        <div class="row">
+            @for (int i = 0; i < 20; i++)
+            {
+                <div class="d-grid m-2 p-2 col-3 mx-auto">
+                    <span class="placeholder h1">&nbsp;</span>
+                </div>
+            }
+        </div>
+    </div>
 }
         

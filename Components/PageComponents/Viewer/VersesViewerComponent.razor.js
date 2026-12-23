@@ -15,10 +15,10 @@ function setDotNetHelperVerseViewerComponent(value, defaultvalue) {
     // Set initial value
     if (rangeInput && rangeOutput) {
         rangeInput.value = defaultvalue;
-        rangeOutput.textContent = rangeInput.value;
+        rangeOutput.textContent = `[${rangeInput.value}]`;
 
         rangeInput.addEventListener('input', function () {
-            rangeOutput.textContent = this.value;
+            rangeOutput.textContent = `[${this.value}]`;
             try {
                 window.setSizeRange(this.valueAsNumber);
             } catch (e) {
@@ -32,10 +32,10 @@ function setDotNetHelperVerseViewerComponent(value, defaultvalue) {
 
     if (textRangeSpeed && textSpeedRangeValue) {
         textRangeSpeed.value = getSpeechSpeed();
-        textSpeedRangeValue.textContent = textRangeSpeed.value;
+        textSpeedRangeValue.textContent = `[${textRangeSpeed.value}]`; 
 
         textRangeSpeed.addEventListener('input', function () {
-            textSpeedRangeValue.textContent = this.value;
+            textSpeedRangeValue.textContent = `[${this.value}]`;
             try {
                 setSpeechSpeed(this.valueAsNumber);
             } catch (e) {
@@ -51,10 +51,10 @@ function setDotNetHelperVerseViewerComponent(value, defaultvalue) {
 
     if (textRangePitch && textPitchRangeValue) {
         textRangePitch.value = getSpeechPitch();
-        textPitchRangeValue.textContent = textRangePitch.value;
+        textPitchRangeValue.textContent = `[${textRangePitch.value}]`;
 
         textRangePitch.addEventListener('input', function () {
-            textPitchRangeValue.textContent = this.value;
+            textPitchRangeValue.textContent = `[${this.value}]`;
             try {
                 setSpeechPitch(this.valueAsNumber);
             } catch (e) {

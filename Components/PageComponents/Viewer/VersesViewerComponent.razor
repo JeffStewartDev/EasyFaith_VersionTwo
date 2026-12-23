@@ -6,7 +6,7 @@
          data-bs-smooth-scroll="true"
          tabindex="0">
         <div class="container-fluid mx-auto text-start mb-5 my-4 ">
-            <div class="row container mx-auto my-auto  hidden-item-on-print w-75">
+            <div class="row container mx-auto my-auto  hidden-item-on-print">
                 @if (IsSpeechSupported ?? false)
                 {
 
@@ -45,65 +45,79 @@
 
                     </button>
                 </div>
-                <div class="col-12">
+                <div class="col-12 mx-auto p-0  ">
                     <div class="accordion accordion-flush" id="VerseViewerSettingsAccordion">
                         <div class="accordion-item">
                             <div id="VerseViewerSettingsAccordioncollapseOne" class="accordion-collapse collapse " data-bs-parent="#VerseViewerSettingsAccordion">
                                 <div class="accordion-body">
-                                    <div class="card my-2 col-12">
+                                    <div class="card">
                                         <div class="card-body">
-                                            <div class="d-flex justify-content-evenly">
-                                                <span class="card-title h2">Text Size</span>
-                                                <output class=" h2" for="textRange4" id="textRangeValue" aria-hidden="true"></output>
-                                            </div>
-                                            <input type="Range" class="form-range" min="1" max="6" value="1" step="1" id="textRange4">
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-6">
-                                            <div class="card my-2">
-                                                <div class="card-body">
-                                                    <div class="d-flex justify-content-evenly">
-                                                        <span class="card-title h2">Speed</span>
-                                                        <output class=" h2" for="textRangeSpeed" id="textSpeedRangeValue" aria-hidden="true"></output>
+                                            <div class="row">
+                                                <div class=" my-2 col-12">
+                                                    <div class="">
+                                                        <div class="d-flex justify-content-evenly">
+                                                            <span class="card-title settings-text">Text Size</span>
+                                                            <output class=" mx-1 settings-text" for="textRange4" id="textRangeValue" aria-hidden="true"></output>
+                                                        </div>
+                                                        <input type="Range" class="form-range settings-text" min="1" max="6" value="1" step="1" id="textRange4">
                                                     </div>
-                                                    <input type="Range" class="form-range" min="0" max="2" value="1" step="0.25" id="textRangeSpeed">
                                                 </div>
                                             </div>
-                                        </div>
-                                        <div class="col-6">
-                                            <div class="card my-2">
-                                                <div class="card-body">
-                                                    <div class="d-flex justify-content-evenly">
-                                                        <span class="card-title h2">Pitch</span>
-                                                        <output class=" h2" for="textRangePitch" id="textPitchRangeValue" aria-hidden="true"></output>
+                                            @if (IsSpeechSupported ?? false)
+                                            {
+                                                <div class="row">
+                                                    <div class="col-6">
+                                                        <div class="card my-2">
+                                                            <div class="card-body">
+                                                                <div class="d-flex justify-content-evenly">
+                                                                    <span class="card-title settings-text">Speed</span>
+                                                                    <output class=" mx-1 settings-text " for="textRangeSpeed" id="textSpeedRangeValue" aria-hidden="true"></output>
+                                                                </div>
+                                                                <input type="Range" class="form-range settings-text" min="0" max="2" value="1" step="0.25" id="textRangeSpeed">
+                                                            </div>
+                                                        </div>
                                                     </div>
-                                                    <input type="Range" class="form-range" min="0" max="2" value="1" step="0.25" id="textRangePitch">
+                                                    <div class="col-6">
+                                                        <div class="card my-2">
+                                                            <div class="card-body">
+                                                                <div class="d-flex justify-content-evenly">
+                                                                    <span class="card-title settings-text">Pitch</span>
+                                                                    <output class=" mx-1 settings-text " for="textRangePitch" id="textPitchRangeValue" aria-hidden="true"></output>
+                                                                </div>
+                                                                <input type="Range" class="form-range settings-text" min="0" max="2" value="1" step="0.25" id="textRangePitch">
+                                                            </div>
+                                                        </div>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="card my-2 col-12 overflo">
-                                        <div class="card-body">
-                                            <div class="d-flex justify-content-evenly">
-                                                <span class="card-title h2">Voice</span>
-                                            </div>
-                                            <div class="btn-group col-12">
-                                                <button class="btn btn-lg btn-secondary flex-fill h1 align-middle my-2 dropdown-toggle"
-                                                        type="button"
-                                                        data-bs-toggle="dropdown"
-                                                        aria-expanded="false">
-                                                    <span class="h2 my-auto">
-                                                        @(SelectedSpeechVoiceItem?.name ?? "Select Voice")
-                                                    </span>
-                                                </button>
-                                                <ul class="dropdown-menu  col-12">
-                                                    @foreach (var item in AllVoices.Where(x => (x.lang ?? string.Empty).StartsWith(SelectedLanguageString)))
-                                                    {
-                                                        <li><div class="btn btn-lg dropdown-item @( SelectedSpeechVoiceItem?.voiceURI == item.voiceURI ? " active " : string.Empty ) " @onclick="async () => await SetDefaultLanguageVoice(item)"><h2>@item.ToString()</h2></div></li>
-                                                    }
-                                                </ul>
-                                            </div>
+                                                <div class=" my-2 col-12 overflo">
+                                                    <div class="">
+                                                        <div class="d-flex justify-content-evenly">
+                                                            <span class="settings-text ">Voice</span>
+                                                        </div>
+                                                        <div class="btn-group col-12">
+                                                            <button class="btn  btn-secondary  flex-fill align-middle my-2 dropdown-toggle position-relative start-50 translate-middle-x voice-drop"
+                                                                    type="button"
+                                                                    data-bs-toggle="dropdown"
+                                                                    aria-expanded="false">
+                                                                <span class="my-auto voice-dropdown">
+                                                                    @(SelectedSpeechVoiceItem?.name ?? "Select Voice")
+                                                                </span>
+                                                            </button>
+                                                            <ul class="dropdown-menu ">
+                                                                @foreach (var item in AllVoices.Where(x => (x.lang ?? string.Empty).StartsWith(SelectedLanguageString)))
+                                                                {
+                                                                    <li>
+                                                                        <div class="btn dropdown-item h3 @( SelectedSpeechVoiceItem?.voiceURI == item.voiceURI ? " active " : string.Empty )  "
+                                                                             @onclick="async () => await SetDefaultLanguageVoice(item)">
+                                                                            <span class=" voice-dropdown">@item.ToString()</span>
+                                                                        </div>
+                                                                    </li>
+                                                                }
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
                                         </div>
                                     </div>
                                 </div>

@@ -1,6 +1,7 @@
 ﻿using EasyFaith_Bootstrap.Components.Filter;
 using EasyFaith_Bootstrap.Components.Model;
 using System.Net.Http.Json;
+using static System.Net.WebRequestMethods;
 
 namespace EasyFaith_Bootstrap.Components.Service
 {
@@ -9,11 +10,12 @@ namespace EasyFaith_Bootstrap.Components.Service
 
         public IEnumerable<ReligiousTextBookChapter> Context { get; set; } = [];
 
-        protected async Task LoadContext(HttpClient Http)
+        protected async Task LoadContext(ReligiousTextBookChapterFilter filter, HttpClient Http)
         {
             try
             {
-            Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>("assets/data/db-export/Religious_Text_Book_Chapter.json") ?? [];
+                //Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>("assets/data/db-export/Religious_Text_Book_Chapter.json") ?? [];
+                Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>($"assets/data/db-export/Export_RTVLBId_{filter.RtvlbId}.json") ?? [];
 
             }
             catch (Exception ex)
@@ -26,10 +28,7 @@ namespace EasyFaith_Bootstrap.Components.Service
         public async Task<IEnumerable<ReligiousTextBookChapter>> GetAsync(ReligiousTextBookChapterFilter filter, HttpClient Http)
         {
 
-            if (!Context.Any())
-            {
-                await LoadContext(Http);
-            }
+            await LoadContext(filter, Http);
             IEnumerable<ReligiousTextBookChapter> _result = Context;
 
 

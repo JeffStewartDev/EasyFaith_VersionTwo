@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 881,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 52,
+    "Number": 1,
+    "Description": "Chapter 1: English language version of the book of Nahum, in the King James version of the Bible."
+  },
+  {
+    "Id": 882,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 52,
+    "Number": 2,
+    "Description": "Chapter 2: English language version of the book of Nahum, in the King James version of the Bible."
+  },
+  {
+    "Id": 883,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 52,
+    "Number": 3,
+    "Description": "Chapter 3: English language version of the book of Nahum, in the King James version of the Bible."
+  }
+]

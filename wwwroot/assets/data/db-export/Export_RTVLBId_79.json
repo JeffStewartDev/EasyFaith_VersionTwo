@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 1384,
+    "Name": "Chapter 1",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 79,
+    "Number": 1,
+    "Description": "Chapter 1: English language version of the book of 2 Peter, in the NIV version of the Bible."
+  },
+  {
+    "Id": 1385,
+    "Name": "Chapter 2",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 79,
+    "Number": 2,
+    "Description": "Chapter 2: English language version of the book of 2 Peter, in the NIV version of the Bible."
+  },
+  {
+    "Id": 1386,
+    "Name": "Chapter 3",
+    "transliteration": "",
+    "translation": "",
+    "type": "",
+    "total_verses": 1,
+    "RTVLB_Id": 79,
+    "Number": 3,
+    "Description": "Chapter 3: English language version of the book of 2 Peter, in the NIV version of the Bible."
+  }
+]
