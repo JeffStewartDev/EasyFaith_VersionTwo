@@ -88,7 +88,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 try
                 {
                     SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getSelectedLanguageVoice", SelectedReligiousTextLanguage.Code);
-                    // SelectedSpeechVoiceItem = await JS.InvokeAsync<SpeechVoiceItem>("getIsLanguageSupported", SelectedReligiousTextLanguage.Code);
                     return !string.IsNullOrWhiteSpace(SelectedSpeechVoiceItem?.lang);
                 }
                 catch (Exception ex)
@@ -119,7 +118,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
 
         public async Task DisplayVerses()
         {
-            // SelectedToBeReadCollection = item;
             if (CurrentlyReadDetailItem != null && (await CurrentlyReadDetailItem.GetIsSpeaking()))
             {
                 await CurrentlyReadDetailItem.CancelSpeaking();
@@ -266,7 +264,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
 
         private async Task SetDefaultLanguageVoice(SpeechVoiceItem item)
         {
-            // setDefaultLanguageVoice(lang, voiceItem)
             if (JS != null && SelectedReligiousTextLanguage != null)
             {
                 try

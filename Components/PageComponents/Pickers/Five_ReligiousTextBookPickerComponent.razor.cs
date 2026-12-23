@@ -38,11 +38,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public IEnumerable<ReligiousTextBook> ReligiousTextBooks { get; set; } = [];
         public IEnumerable<ReligiousTextVersionLanguageBook> ReligiousTextVersionLanguageBooks { get; set; } = [];
 
-        // Selections
-
-        // public ReligiousTextLanguage? SelectedReligiousTextLanguage { get; set; }
-        // public ReligiousTextBook? SelectedReligiousTextBook { get; set; }
-        // public ReligiousTextVersion? SelectedReligiousTextVersion { get; set; }
 
 
         protected override async Task OnInitializedAsync()
@@ -115,9 +110,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         {
             ReligiousTextBooks = [];
             ReligiousTextVersionLanguageBooks = [];
-            //SelectedToBeReadCollection.SelectedReligiousTextLanguage = null;
-            //SelectedToBeReadCollection.SelectedReligiousTextBook = null;
-            //SelectedToBeReadCollection.SelectedReligiousTextVersion = null;
             SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
             SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
             ReligiousTextBookId = null;
@@ -130,7 +122,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public async Task SelectedReligiousTextBookChanged(ReligiousTextBook? item)
         {
             SelectedToBeReadCollection.SelectedReligiousTextBook = item;
-            // CleanReadCollection();
             IsSet = SelectedToBeReadCollection.SelectedReligiousTextBook != null;
             StateHasChanged();
             await OnChanged.InvokeAsync();

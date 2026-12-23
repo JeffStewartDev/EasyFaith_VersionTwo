@@ -14,7 +14,6 @@ namespace EasyFaith_Bootstrap.Components.Service
         {
             try
             {
-                //Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>("assets/data/db-export/Religious_Text_Book_Chapter.json") ?? [];
                 Context = await Http.GetFromJsonAsync<IEnumerable<ReligiousTextBookChapter>>($"assets/data/db-export/Export_RTVLBId_{filter.RtvlbId}.json") ?? [];
 
             }

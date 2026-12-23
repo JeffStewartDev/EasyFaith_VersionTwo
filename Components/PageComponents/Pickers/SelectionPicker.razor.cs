@@ -13,14 +13,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         public bool IsSet { get; set; }
 
-        //public ReligiousTextType? SelectedType { get; set; }
-        //public ReligiousTextCategory? SelectedCategory { get; set; }
-        //public ReligiousTextVersion? SelectedVersion { get; set; }
-        //public ReligiousTextLanguage? SelectedLanguage { get; set; }
-        //public ReligiousTextBook? SelectedBook { get; set; }
-        //public ReligiousTextBookChapter? SelectedChapter { get; set; }
         public VersesViewerComponent? ViewerComponent { get; set; }
-        //public IEnumerable<ReligiousTextBookChapterVerse>? SelectedVerses { get; set; }
 
 
         protected One_ReligiousTextTypePickerComponent OneComponent = new();
@@ -77,111 +70,28 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
 
         protected async Task One_Type_Changed()
         {
-            //SelectedCategory = null;
-            //SelectedVersion = null;
-            //SelectedLanguage = null;
-            //SelectedBook = null;
-            //SelectedChapter = null;
-            //TwoComponent.Reset();
-            //ThreeComponent.Reset();
-            //FourComponent.Reset();
-            //FiveComponent.Reset();
-            //SixComponent.Reset();
-            //SevenComponent.ResetAsync();
-            //SelectedType = item.SelectedReligiousTextType;
-            // await TwoComponent.Load();
-            //if (TwoComponent?.IsSet ?? false)
-            //{
-            //    TwoComponent.Reset();
-            //}
-            // StateHasChanged();
         }
 
         protected async Task Two_Category_Changed()
         {
-            //SelectedVersion = null;
-            //SelectedLanguage = null;
-            //SelectedBook = null;
-            //SelectedChapter = null;
-            //ThreeComponent.Reset();
-            //FourComponent.Reset();
-            //FiveComponent.Reset();
-            //SixComponent.Reset();
-            //SevenComponent.ResetAsync();
-            //SelectedCategory = item.SelectedReligiousTextCategory;
-            // await ThreeComponent.Load();
-            //if (ThreeComponent?.IsSet ?? false)
-            //{
-            //    ThreeComponent.Reset();
-            //}
-            // StateHasChanged();
         }
 
         protected async Task Three_Version_Changed()
         {
-            //SelectedLanguage = null;
-            //SelectedBook = null;
-            //SelectedChapter = null;
-            //FourComponent.Reset();
-            //FiveComponent.Reset();
-            //SixComponent.Reset();
-            //SevenComponent.ResetAsync();
-            //SelectedVersion = item.SelectedReligiousTextVersion;
-            // await FourComponent.Load();
-            //if (FourComponent?.IsSet ?? false)
-            //{
-            //    FourComponent.Reset();
-            //}
-            // StateHasChanged();
         }
 
         protected async Task Four_Language_Changed()
         {
-            //SelectedBook = null;
-            //SelectedChapter = null;
-            //FiveComponent.Reset();
-            //SixComponent.Reset();
-            //SevenComponent.ResetAsync();
-            //SelectedLanguage = item.SelectedReligiousTextLanguage;
-            // SevenComponent.SelectedToBeReadCollection.SelectedReligiousTextLanguage = item.SelectedReligiousTextLanguage;
-
-            // if (OneComponent.SelectedToBeReadCollection.SelectedReligiousTextVersion != null)
-            // await FiveComponent.Load();
-
-            //if (FiveComponent?.IsSet ?? false)
-            //{
-            //    FiveComponent.Reset();
-            //}
              StateHasChanged();
         }
 
         protected async Task Five_Book_Changed()
         {
-            // SelectedChapter = null;
-            // SixComponent.Reset();
-            // SevenComponent.ResetAsync();
-            // SelectedBook = item.SelectedReligiousTextBook;
-            //if (OneComponent.SelectedToBeReadCollection.SelectedReligiousTextVersion != null 
-            //    && OneComponent.SelectedToBeReadCollection.SelectedReligiousTextLanguage != null)
-            //     await SixComponent.Load();
-            //if (SixComponent?.IsSet ?? false)
-            //{
-            //    SixComponent.Reset();
-            //}
-            // StateHasChanged();
             StateHasChanged();
         }
 
         protected async Task Six_Chapter_Changed()
         {
-            // SevenComponent.ResetAsync();
-            // SelectedChapter = item.SelectedReligiousTextBookChapter;
-            // await SevenComponent.Load();
-            //if (SevenComponent?.IsSet ?? false)
-            //{
-            //    SevenComponent.ResetAsync();
-            //}
-            // StateHasChanged();
             StateHasChanged();
         }
 
@@ -189,7 +99,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         {
             try
             {
-                //SelectedVerses = item.SelectedReligiousTextBookChapterVerses;
                 if (ViewerComponent != null)
                 {
                     ViewerComponent.IsDotNetHelperSet = false;
@@ -199,7 +108,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             catch (Exception)
             {
             }
-            // StateHasChanged();
         }
 
         protected string GetNavComponentActiveCss(int index)
@@ -277,18 +185,12 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             OneComponent.SelectedToBeReadCollection.SelectedReligiousTextBookChapter = null;
             // 7
             OneComponent.SelectedToBeReadCollection.SelectedReligiousTextBookChapterVerses = [];
-            //OneComponent.IsSet = false;
 
             OneComponent.Reset();
             ViewerComponent?.ResetVerseList();
-            // StateHasChanged();
         }
         private async void TwoComponentBreadcrumbClicked()
         {
-            //if (TwoComponent != null)
-            //{
-            //    TwoComponent = null;
-            //}
             if (ThreeComponent != null)
             {
                 ThreeComponent = null;
@@ -332,18 +234,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 await TwoComponent.Refresh();
             }
 
-            // StateHasChanged();
         }
         private async void ThreeComponentBreadcrumbClicked()
         {
-            //if (TwoComponent != null)
-            //{
-            //    TwoComponent = null;
-            //}
-            //if (ThreeComponent != null)
-            //{
-            //    ThreeComponent = null;
-            //}
             if (FourComponent != null)
             {
                 FourComponent = null;
@@ -380,18 +273,9 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 await ThreeComponent.Refresh();
             }
 
-            // StateHasChanged();
         }
         private async void FourComponentBreadcrumbClicked()
         {
-            //if (ThreeComponent != null)
-            //{
-            //    ThreeComponent = null;
-            //}
-            //if (FourComponent != null)
-            //{
-            //    FourComponent = null;
-            //}
             if (FiveComponent != null)
             {
                 FiveComponent = null;
@@ -423,7 +307,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 await FourComponent.Refresh();
             }
 
-            // StateHasChanged();
         }
         private async void FiveComponentBreadcrumbClicked()
         {
@@ -453,7 +336,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 await FiveComponent.Refresh();
             }
 
-            // StateHasChanged();
         }
         private async void SixComponentBreadcrumbClicked()
         {
@@ -476,12 +358,10 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 await SixComponent.Refresh();
             }
 
-            // StateHasChanged();
         }
         private async void SevenComponentBreadcrumbClicked()
         {
             SevenComponent?.ResetAsync();
-            // StateHasChanged();
         }
 
         [JSInvokable]

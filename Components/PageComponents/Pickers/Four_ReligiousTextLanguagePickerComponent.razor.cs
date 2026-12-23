@@ -46,11 +46,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
             }
         }
 
-        // Selections
-
-        // public ReligiousTextVersion? SelectedReligiousTextVersion { get; set; }
-
-        // public ReligiousTextLanguage? SelectedReligiousTextLanguage { get; set; }
 
 
         protected override async Task OnInitializedAsync()
@@ -92,7 +87,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
                 if (SelectedToBeReadCollection.SelectedReligiousTextLanguage == null && VersionLanguages.Count() == 1)
                 {
                     SelectedToBeReadCollection.SelectedReligiousTextLanguage = VersionLanguages.FirstOrDefault();
-                    // CleanReadCollection();
                     IsSet = SelectedToBeReadCollection.SelectedReligiousTextLanguage != null;
                     IsAutoSet = true;
                     StateHasChanged();
@@ -127,7 +121,6 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Pickers
         public async Task SelectedReligiousTextLanguageChanged(ReligiousTextLanguage? item)
         {
             SelectedToBeReadCollection.SelectedReligiousTextLanguage = item;
-            // CleanReadCollection();
             IsSet = SelectedToBeReadCollection.SelectedReligiousTextLanguage != null;
             StateHasChanged();
             await OnChanged.InvokeAsync();

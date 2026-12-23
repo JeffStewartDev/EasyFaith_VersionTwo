@@ -1,11 +1,4 @@
-﻿// window.IEnumerable_ReligiousTextBookChapterVerse = {
-//     get
-//         : () => window.localStorage['IEnumerable_ReligiousTextBookChapterVerse'],
-//     set
-//         : (value) => window.localStorage['IEnumerable_ReligiousTextBookChapterVerse'] = value
-// };
-
-const getStoredTheme = () => localStorage.getItem('theme');
+﻿const getStoredTheme = () => localStorage.getItem('theme');
 const setStoredTheme = theme => localStorage.setItem('theme', theme);
 
 const getPreferredTheme = () => {
@@ -16,8 +9,6 @@ const getPreferredTheme = () => {
 
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
 };
-
-
 
 const setTheme = theme => {
     if (theme === 'auto') {
@@ -50,7 +41,6 @@ const showActiveTheme = (theme, focus = false) => {
     if (focus) {
         themeActiveButton.focus();
     }
-
 
 };
 

@@ -58,10 +58,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 {
                     try
                     {
-                        await JS.InvokeVoidAsync("addToVerseCollection", $"{FocusId}",  Verse.Text); // $"{SelectedReligiousTextLanguage?.Code}",
-                        //await JS.InvokeVoidAsync("setVoiceLanguage", $"{SelectedReligiousTextLanguage?.Code}"); // $"{SelectedReligiousTextLanguage?.Code}",
-
-
+                        await JS.InvokeVoidAsync("addToVerseCollection", $"{FocusId}",  Verse.Text); 
                     }
                     catch (Exception ex)
                     {
@@ -145,9 +142,7 @@ namespace EasyFaith_Bootstrap.Components.PageComponents.Viewer
                 await SetDotNetHelper();
                 try
                 {
-                    // await JS.InvokeVoidAsync("setVoiceLanguage", $"{SelectedReligiousTextLanguage?.Code}");
                     await JS.InvokeVoidAsync("speakVerse", $"{FocusId}");
-
                 }
                 catch (Exception ex)
                 {

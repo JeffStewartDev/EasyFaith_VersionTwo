@@ -73,7 +73,6 @@ function getAllVoices() {
     for (var i = 0; i < voices.length; i++) {
         collection.push(new SpeechVoiceItem(voices[i]));
     }
-    // return JSON.stringify(collection);
     return collection;
 };
 
@@ -95,9 +94,6 @@ function getSelectedLanguageVoice(lang = "en") {
 
 
 
-// set_selected_language_speech_voice_collection([]);
-// set_speech_voice_collection([]);
-// set_selectedLang("en");
 var verseCollection = [];
 var utterPitch = 1.0;
 var utterRate = 1.0;
@@ -129,11 +125,6 @@ function setDotNetHelperVerseDetailComponent(value) {
 
 
 function setAllVoices() {
-    //set_speech_voice_collection([]);
-    // let collection = get_speech_voice_collection();
-    // if (!collection) {
-    //     collection = [];
-    // }
     let collection = [];
     let voices = synth.getVoices();
     if (!voices) { return; }
@@ -145,7 +136,6 @@ function setAllVoices() {
 }
 
 function setLanguageDefaultVoices() {
-    //set_selected_language_speech_voice_collection([]);
 
     let collection = get_selected_language_speech_voice_collection();
     if (!collection) {
@@ -156,15 +146,10 @@ function setLanguageDefaultVoices() {
         setAllVoices();
     }
     get_speech_voice_collection_item = get_speech_voice_collection();
-    // collection = get_selected_language_speech_voice_collection();
-    // if (!collection) {
-    //     collection = [];
-    // }
 
     if (get_speech_voice_collection_item && get_speech_voice_collection_item.length > 0) {
         for (var i = 0; i < get_speech_voice_collection_item.length; i++) {
             if (get_speech_voice_collection_item[i].voice.default) {
-                // selectedLang = speech_voice_collection[i].voiceLang;
                 let defaultLangAlreadySet = collection.find(function (speechVoiceItem) {
                     return speechVoiceItem.lang.toLowerCase().startsWith(get_speech_voice_collection_item[i].lang.toLowerCase());
                 });
@@ -179,9 +164,6 @@ function setLanguageDefaultVoices() {
 
 
 function setDefaultLanguageVoiceNet(lang, voiceItem) {
-    // if (!get_selected_language_speech_voice_collection()) {
-    //     set_selected_language_speech_voice_collection([]);
-    // }
 
     let collection = get_selected_language_speech_voice_collection();
     if (!collection) {
@@ -212,9 +194,6 @@ function setDefaultLanguageVoiceNet(lang, voiceItem) {
 
 
 function setDefaultLanguageVoice(lang, voiceItem) {
-    // if (!get_selected_language_speech_voice_collection()) {
-    //     set_selected_language_speech_voice_collection([]);
-    // }
 
     let collection = get_selected_language_speech_voice_collection();
     if (!collection) {
@@ -242,12 +221,7 @@ function setDefaultLanguageVoice(lang, voiceItem) {
     set_selected_language_speech_voice_collection(result);
 }
 
-function getLanguageDefaultVoice(lang = 'en') {
-    // set_selected_language_speech_voice_collection([]);
-    // if (!get_selected_language_speech_voice_collection()) {
-    //     set_selected_language_speech_voice_collection([]);
-    // }
-
+function getLanguageDefaultVoice() {
 
     let collection = get_selected_language_speech_voice_collection();
     if (!collection) {
@@ -434,8 +408,8 @@ function readVerse(verseValue) {
 
         let voiceItemTmp = getSpeakingVoice(get_selectedLang());
         utterThis.voice = voiceItemTmp.voice;
-        utterThis.pitch = utterPitch; // pitch.value;
-        utterThis.rate = utterRate; // rate.value;
+        utterThis.pitch = utterPitch;
+        utterThis.rate = utterRate; 
         if (utterThis.voice) {
             try {
                 synth.speak(utterThis);
@@ -459,7 +433,6 @@ function getIsLanguageSupported(lang) {
     }
 
     let voiceValue = voices.find(function (e) {
-        //return e.lang.toLowerCase().startsWith(lang.toLowerCase())
         return e.lang.toLowerCase().startsWith(lang.toLowerCase())
     });
     var result = new SpeechVoiceItem(voiceValue);
