@@ -1,6 +1,6 @@
 {
-  "name": "EasyFaith_Bootstrap",
-  "short_name": "EasyFaith_Bootstrap",
+  "name": "EasyFaith",
+  "short_name": "EasyFaith",
   "id": "./",
   "start_url": "./",
   "display": "standalone",
